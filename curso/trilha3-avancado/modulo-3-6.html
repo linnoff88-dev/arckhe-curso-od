@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MÃ³dulo 3.6 Â· Daemon, Sidecar IPC & Multi-namespace | Curso Open Design</title>
+  <title>MêÂ³dulo 3.6 êÂ· Daemon, Sidecar IPC & Multi-namespace | Curso Open Design</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }</script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -24,37 +24,37 @@
 </head>
 <body class="bg-dark-900 text-neutral-100 min-h-screen">
 
-  <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex justify-between items-center h-14"><div class="flex items-center space-x-4"><a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300"><span class="text-2xl">ðŸŽ¨</span><span class="font-bold text-lg hidden sm:inline">Curso Open Design</span></a><span class="text-neutral-600">|</span><a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a></div><div class="flex items-center space-x-1 sm:space-x-2"><a href="../trilha1-fundamentos/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a><a href="../trilha2-exemplos/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Exemplos</span></a><a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-purple-400 bg-purple-500/10"><span class="sm:hidden">T3</span><span class="hidden sm:inline">AvanÃ§ado</span></a><button id="theme-toggle" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2"><svg id="theme-toggle-dark-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg><svg id="theme-toggle-light-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd" clip-rule="evenodd"></path></svg></button></div></div></div></nav>
+  <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex justify-between items-center h-14"><div class="flex items-center space-x-4"><a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300"><span class="text-2xl">ê°Å¸Å½Â¨</span><span class="font-bold text-lg hidden sm:inline">Curso Open Design</span></a><span class="text-neutral-600">|</span><a href="https://ARCKHê AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHê AI</a></div><div class="flex items-center space-x-1 sm:space-x-2"><a href="../trilha1-fundamentos/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a><a href="../trilha2-exemplos/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Exemplos</span></a><a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-purple-400 bg-purple-500/10"><span class="sm:hidden">T3</span><span class="hidden sm:inline">AvanêÂ§ado</span></a><button id="theme-toggle" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2"><svg id="theme-toggle-dark-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg><svg id="theme-toggle-light-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd" clip-rule="evenodd"></path></svg></button></div></div></div></nav>
 
-  <div class="border-b border-dark-700"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-3 text-sm text-neutral-400"><a href="../../index.html" class="hover:text-purple-400">InÃ­cio</a><span class="mx-2 text-neutral-600">/</span><a href="index.html" class="hover:text-purple-400">Trilha 3 Â· TÃ©cnicas AvanÃ§adas</a><span class="mx-2 text-neutral-600">/</span><span class="text-neutral-300">MÃ³dulo 3.6</span></div></div>
+  <div class="border-b border-dark-700"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-3 text-sm text-neutral-400"><a href="../../index.html" class="hover:text-purple-400">InêÂ­cio</a><span class="mx-2 text-neutral-600">/</span><a href="index.html" class="hover:text-purple-400">Trilha 3 êÂ· TêÂ©cnicas AvanêÂ§adas</a><span class="mx-2 text-neutral-600">/</span><span class="text-neutral-300">MêÂ³dulo 3.6</span></div></div>
 
   <header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-    <span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">MÃ“DULO 3.6</span>
-    <h1 class="text-2xl font-bold mb-3">âš™ï¸ Daemon, Sidecar IPC & Multi-namespace</h1>
+    <span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">MêâDULO 3.6</span>
+    <h1 class="text-2xl font-bold mb-3">ê¢Å¡â¢ê¯Â¸Â Daemon, Sidecar IPC & Multi-namespace</h1>
     <p class="text-lg text-neutral-400 max-w-3xl">A engenharia do daemon. Multi-namespace em paralelo, sidecar IPC, debug via inspect tools.</p>
     <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-8 max-w-2xl">
-      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">9</div><div class="text-xs text-neutral-400">TÃ³picos</div></div>
-      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">~70 min</div><div class="text-xs text-neutral-400">DuraÃ§Ã£o</div></div>
-      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">AvanÃ§ado</div><div class="text-xs text-neutral-400">NÃ­vel</div></div>
+      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">9</div><div class="text-xs text-neutral-400">TêÂ³picos</div></div>
+      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">~70 min</div><div class="text-xs text-neutral-400">DuraêÂ§êÂ£o</div></div>
+      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">AvanêÂ§ado</div><div class="text-xs text-neutral-400">NêÂ­vel</div></div>
       <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">Eng</div><div class="text-xs text-neutral-400">Foco</div></div>
     </div>
-    <div class="mt-6 bg-purple-500/10 border border-purple-500/30 rounded-lg p-4 max-w-3xl"><p class="text-sm text-neutral-300"><strong class="text-purple-400">ðŸ Resultado:</strong> VocÃª opera mÃºltiplos namespaces em paralelo (Playwright + dev + projetos reais), debuga via inspect tools e entende a arquitetura interna do daemon.</p></div>
+    <div class="mt-6 bg-purple-500/10 border border-purple-500/30 rounded-lg p-4 max-w-3xl"><p class="text-sm text-neutral-300"><strong class="text-purple-400">ê°Å¸ÂÂ Resultado:</strong> VocêÂª opera mêÂºltiplos namespaces em paralelo (Playwright + dev + projetos reais), debuga via inspect tools e entende a arquitetura interna do daemon.</p></div>
   </div></header>
 
   <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
 
-    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-purple-500/20 text-purple-400 text-xl font-bold flex items-center justify-center flex-shrink-0">1</div><div><h2 class="text-2xl font-bold mb-2">ðŸŽ›ï¸ <code>pnpm tools-dev</code> â€” Ãºnico entrypoint de lifecycle</h2><p class="text-neutral-400">start/stop/run/status/logs/inspect/check.</p></div></div>
+    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-purple-500/20 text-purple-400 text-xl font-bold flex items-center justify-center flex-shrink-0">1</div><div><h2 class="text-2xl font-bold mb-2">ê°Å¸Å½âºê¯Â¸Â <code>pnpm tools-dev</code> ê¢â¬â êÂºnico entrypoint de lifecycle</h2><p class="text-neutral-400">start/stop/run/status/logs/inspect/check.</p></div></div>
       <div class="space-y-4 ml-0 sm:ml-16">
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">O que Ã©</h3><p class="text-neutral-300">Um Ãºnico comando padrÃ£o para gerenciar tudo:</p>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">O que êÂ©</h3><p class="text-neutral-300">Um êÂºnico comando padrêÂ£o para gerenciar tudo:</p>
           <pre class="code-block mt-3">pnpm tools-dev start --namespace default
 pnpm tools-dev stop --namespace experiments
 pnpm tools-dev status              # lista todos
 pnpm tools-dev logs --namespace default --json
 pnpm tools-dev inspect desktop screenshot
 pnpm tools-dev check                # health check global</pre>
-          <p class="text-neutral-300 mt-3">Subcomandos cobrem todo o lifecycle. NÃ£o hÃ¡ "outros scripts shell mÃ¡gicos" â€” uma porta de entrada.</p>
+          <p class="text-neutral-300 mt-3">Subcomandos cobrem todo o lifecycle. NêÂ£o hêÂ¡ "outros scripts shell mêÂ¡gicos" ê¢â¬â uma porta de entrada.</p>
         </div>
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">Sem entrypoint Ãºnico, time inventa scripts paralelos, README desatualiza, dev novo perde dia 1 entendendo "qual comando usar". Com um ponto, onboarding Ã© trivial. <strong class="text-neutral-100">ConvergÃªncia operacional.</strong></p></div>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">Sem entrypoint êÂºnico, time inventa scripts paralelos, README desatualiza, dev novo perde dia 1 entendendo "qual comando usar". Com um ponto, onboarding êÂ© trivial. <strong class="text-neutral-100">ConvergêÂªncia operacional.</strong></p></div>
         <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">Conceitos-chave</h3>
           <ul class="text-neutral-300 space-y-2 text-sm">
             <li><strong class="text-purple-400">tools/dev/:</strong> source code do CLI</li>
@@ -66,9 +66,9 @@ pnpm tools-dev check                # health check global</pre>
       </div>
     </section>
 
-    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-purple-500/20 text-purple-400 text-xl font-bold flex items-center justify-center flex-shrink-0">2</div><div><h2 class="text-2xl font-bold mb-2">ðŸ“› Stamps tipados de 5 campos</h2><p class="text-neutral-400"><code>app Â· mode Â· namespace Â· ipc Â· source</code>.</p></div></div>
+    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-purple-500/20 text-purple-400 text-xl font-bold flex items-center justify-center flex-shrink-0">2</div><div><h2 class="text-2xl font-bold mb-2">ê°Å¸ââº Stamps tipados de 5 campos</h2><p class="text-neutral-400"><code>app êÂ· mode êÂ· namespace êÂ· ipc êÂ· source</code>.</p></div></div>
       <div class="space-y-4 ml-0 sm:ml-16">
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">O que Ã©</h3><p class="text-neutral-300">Cada processo do OD tem um "stamp" tipado:</p>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">O que êÂ©</h3><p class="text-neutral-300">Cada processo do OD tem um "stamp" tipado:</p>
           <pre class="code-block mt-3">{
   app: "daemon" | "web" | "desktop" | "playwright",
   mode: "dev" | "prod" | "test",
@@ -76,9 +76,9 @@ pnpm tools-dev check                # health check global</pre>
   ipc: "/tmp/open-design/ipc/&lt;ns&gt;/&lt;app&gt;.sock",
   source: "tools-dev" | "manual" | "ci"
 }</pre>
-          <p class="text-neutral-300 mt-3">Stamp Ã© serializado em logs, environment vars, e display. VocÃª sempre sabe <em>qual processo</em> emitiu uma mensagem.</p>
+          <p class="text-neutral-300 mt-3">Stamp êÂ© serializado em logs, environment vars, e display. VocêÂª sempre sabe <em>qual processo</em> emitiu uma mensagem.</p>
         </div>
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">Multi-namespace = mÃºltiplos processos paralelos. Sem stamp, logs viram "qual daemon escreveu isso?". Com stamp, debug Ã© trivial: <code>grep "namespace=experiments"</code>.</p></div>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">Multi-namespace = mêÂºltiplos processos paralelos. Sem stamp, logs viram "qual daemon escreveu isso?". Com stamp, debug êÂ© trivial: <code>grep "namespace=experiments"</code>.</p></div>
         <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">Conceitos-chave</h3>
           <ul class="text-neutral-300 space-y-2 text-sm">
             <li><strong class="text-purple-400">5 fields:</strong> app, mode, namespace, ipc, source</li>
@@ -90,85 +90,85 @@ pnpm tools-dev check                # health check global</pre>
       </div>
     </section>
 
-    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-purple-500/20 text-purple-400 text-xl font-bold flex items-center justify-center flex-shrink-0">3</div><div><h2 class="text-2xl font-bold mb-2">ðŸ”Œ Sidecar IPC em <code>/tmp/open-design/ipc/&lt;ns&gt;/&lt;app&gt;.sock</code></h2><p class="text-neutral-400">STATUS, EVAL, SCREENSHOT, CONSOLE, CLICK, SHUTDOWN.</p></div></div>
+    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-purple-500/20 text-purple-400 text-xl font-bold flex items-center justify-center flex-shrink-0">3</div><div><h2 class="text-2xl font-bold mb-2">ê°Å¸âÅ Sidecar IPC em <code>/tmp/open-design/ipc/&lt;ns&gt;/&lt;app&gt;.sock</code></h2><p class="text-neutral-400">STATUS, EVAL, SCREENSHOT, CONSOLE, CLICK, SHUTDOWN.</p></div></div>
       <div class="space-y-4 ml-0 sm:ml-16">
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">O que Ã©</h3><p class="text-neutral-300">Cada processo expÃµe um Unix socket em <code>/tmp/open-design/ipc/&lt;namespace&gt;/&lt;app&gt;.sock</code>. Outro processo (ou tools-dev) pode mandar comandos:</p>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">O que êÂ©</h3><p class="text-neutral-300">Cada processo expêÂµe um Unix socket em <code>/tmp/open-design/ipc/&lt;namespace&gt;/&lt;app&gt;.sock</code>. Outro processo (ou tools-dev) pode mandar comandos:</p>
           <ul class="text-neutral-300 mt-3 space-y-1 text-sm list-disc ml-5">
-            <li><strong>STATUS</strong> â€” devolve estado atual</li>
-            <li><strong>EVAL</strong> â€” executa JS no contexto do app web</li>
-            <li><strong>SCREENSHOT</strong> â€” devolve PNG</li>
-            <li><strong>CONSOLE</strong> â€” captura logs do console.log</li>
-            <li><strong>CLICK</strong> â€” automaÃ§Ã£o bÃ¡sica</li>
-            <li><strong>SHUTDOWN</strong> â€” graceful termination</li>
+            <li><strong>STATUS</strong> ê¢â¬â devolve estado atual</li>
+            <li><strong>EVAL</strong> ê¢â¬â executa JS no contexto do app web</li>
+            <li><strong>SCREENSHOT</strong> ê¢â¬â devolve PNG</li>
+            <li><strong>CONSOLE</strong> ê¢â¬â captura logs do console.log</li>
+            <li><strong>CLICK</strong> ê¢â¬â automaêÂ§êÂ£o bêÂ¡sica</li>
+            <li><strong>SHUTDOWN</strong> ê¢â¬â graceful termination</li>
           </ul>
         </div>
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">Sidecar IPC Ã© a ponte que torna o desktop "inspetÃ¡vel" sem dev tools manuais. <strong>tools-dev pode pedir screenshot</strong>, capturar console, automatizar click â€” sem testing harness prÃ³prio.</p></div>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">Sidecar IPC êÂ© a ponte que torna o desktop "inspetêÂ¡vel" sem dev tools manuais. <strong>tools-dev pode pedir screenshot</strong>, capturar console, automatizar click ê¢â¬â sem testing harness prêÂ³prio.</p></div>
         <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">Conceitos-chave</h3>
           <ul class="text-neutral-300 space-y-2 text-sm">
             <li><strong class="text-purple-400">Unix domain socket:</strong> /tmp path por namespace</li>
-            <li><strong class="text-purple-400">Comando JSON:</strong> {type: "STATUS"} â†’ resposta JSON</li>
+            <li><strong class="text-purple-400">Comando JSON:</strong> {type: "STATUS"} ê¢â â resposta JSON</li>
             <li><strong class="text-purple-400">packages/sidecar-proto:</strong> tipos compartilhados</li>
-            <li><strong class="text-purple-400">packages/sidecar:</strong> implementaÃ§Ã£o cliente/server</li>
+            <li><strong class="text-purple-400">packages/sidecar:</strong> implementaêÂ§êÂ£o cliente/server</li>
             <li><strong class="text-purple-400">Reload-safe:</strong> socket recriado em cada start</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-purple-500/20 text-purple-400 text-xl font-bold flex items-center justify-center flex-shrink-0">4</div><div><h2 class="text-2xl font-bold mb-2">ðŸŒ³ <code>OD_DATA_DIR</code> e <code>--namespace</code></h2><p class="text-neutral-400">Isolamento de Ã¡rvore <code>.od/</code>.</p></div></div>
+    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-purple-500/20 text-purple-400 text-xl font-bold flex items-center justify-center flex-shrink-0">4</div><div><h2 class="text-2xl font-bold mb-2">ê°Å¸ÅÂ³ <code>OD_DATA_DIR</code> e <code>--namespace</code></h2><p class="text-neutral-400">Isolamento de êÂ¡rvore <code>.od/</code>.</p></div></div>
       <div class="space-y-4 ml-0 sm:ml-16">
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">O que Ã©</h3><p class="text-neutral-300">VariÃ¡vel <code>OD_DATA_DIR</code> aponta pra raiz do estado. Combinada com <code>--namespace foo</code>, vira <code>$OD_DATA_DIR/.od-foo/</code>:</p>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">O que êÂ©</h3><p class="text-neutral-300">VariêÂ¡vel <code>OD_DATA_DIR</code> aponta pra raiz do estado. Combinada com <code>--namespace foo</code>, vira <code>$OD_DATA_DIR/.od-foo/</code>:</p>
           <pre class="code-block mt-3">$OD_DATA_DIR/
-â”œâ”€â”€ .od/                    # namespace 'default'
-â”‚   â””â”€â”€ app.sqlite
-â”œâ”€â”€ .od-experiments/        # namespace 'experiments'
-â”‚   â””â”€â”€ app.sqlite
-â””â”€â”€ .od-playwright/         # namespace 'playwright' (CI/test)
-    â””â”€â”€ app.sqlite</pre>
+ê¢âÅê¢ââ¬ê¢ââ¬ .od/                    # namespace 'default'
+ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ app.sqlite
+ê¢âÅê¢ââ¬ê¢ââ¬ .od-experiments/        # namespace 'experiments'
+ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ app.sqlite
+ê¢ââê¢ââ¬ê¢ââ¬ .od-playwright/         # namespace 'playwright' (CI/test)
+    ê¢ââê¢ââ¬ê¢ââ¬ app.sqlite</pre>
         </div>
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">Sem isolamento, Playwright sobrescreve seus dados reais. Com isolamento, CI roda em paralelo sem conflito. <strong>Multi-namespace = multi-projeto sem fricÃ§Ã£o.</strong></p></div>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">Sem isolamento, Playwright sobrescreve seus dados reais. Com isolamento, CI roda em paralelo sem conflito. <strong>Multi-namespace = multi-projeto sem fricêÂ§êÂ£o.</strong></p></div>
         <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">Conceitos-chave</h3>
           <ul class="text-neutral-300 space-y-2 text-sm">
             <li><strong class="text-purple-400">OD_DATA_DIR:</strong> root path (default: cwd)</li>
-            <li><strong class="text-purple-400">--namespace flag:</strong> sufixo da Ã¡rvore</li>
-            <li><strong class="text-purple-400">.od-&lt;ns&gt;/ pattern:</strong> visÃ­vel no fs</li>
+            <li><strong class="text-purple-400">--namespace flag:</strong> sufixo da êÂ¡rvore</li>
+            <li><strong class="text-purple-400">.od-&lt;ns&gt;/ pattern:</strong> visêÂ­vel no fs</li>
             <li><strong class="text-purple-400">SQLite separado por ns:</strong> sem race condition</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-purple-500/20 text-purple-400 text-xl font-bold flex items-center justify-center flex-shrink-0">5</div><div><h2 class="text-2xl font-bold mb-2">ðŸ§¬ Por que namespaces</h2><p class="text-neutral-400">Playwright, beta, projetos reais sem colisÃ£o.</p></div></div>
+    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-purple-500/20 text-purple-400 text-xl font-bold flex items-center justify-center flex-shrink-0">5</div><div><h2 class="text-2xl font-bold mb-2">ê°Å¸Â§Â¬ Por que namespaces</h2><p class="text-neutral-400">Playwright, beta, projetos reais sem colisêÂ£o.</p></div></div>
       <div class="space-y-4 ml-0 sm:ml-16">
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">O que Ã©</h3><p class="text-neutral-300">3 namespaces canÃ´nicos:</p>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">O que êÂ©</h3><p class="text-neutral-300">3 namespaces canêÂ´nicos:</p>
           <div class="grid sm:grid-cols-3 gap-3 mt-4 text-sm">
             <div class="bg-dark-700/50 rounded p-3"><strong class="text-purple-400">default</strong><p class="text-neutral-300 mt-1">Seu trabalho real</p></div>
-            <div class="bg-dark-700/50 rounded p-3"><strong class="text-purple-400">playwright</strong><p class="text-neutral-300 mt-1">Tests E2E sem colisÃ£o</p></div>
+            <div class="bg-dark-700/50 rounded p-3"><strong class="text-purple-400">playwright</strong><p class="text-neutral-300 mt-1">Tests E2E sem colisêÂ£o</p></div>
             <div class="bg-dark-700/50 rounded p-3"><strong class="text-purple-400">experiments</strong><p class="text-neutral-300 mt-1">Tente algo arriscado sem afetar real</p></div>
           </div>
         </div>
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">Cada uma tem propÃ³sito. Playwright em namespace separado = test nÃ£o polui SQLite. Experiments separado = vocÃª pode ir agressivo sem perder trabalho. <strong>ConvenÃ§Ã£o de namespaces salva pesadelos.</strong></p></div>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">Cada uma tem propêÂ³sito. Playwright em namespace separado = test nêÂ£o polui SQLite. Experiments separado = vocêÂª pode ir agressivo sem perder trabalho. <strong>ConvenêÂ§êÂ£o de namespaces salva pesadelos.</strong></p></div>
         <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">Conceitos-chave</h3>
           <ul class="text-neutral-300 space-y-2 text-sm">
             <li><strong class="text-purple-400">Naming convention:</strong> snake_case ou kebab-case</li>
             <li><strong class="text-purple-400">Sem limite:</strong> crie quantos quiser</li>
             <li><strong class="text-purple-400">Cleanup manual:</strong> <code>rm -rf .od-foo/</code></li>
-            <li><strong class="text-purple-400">Cross-ns reference:</strong> impossÃ­vel por design</li>
+            <li><strong class="text-purple-400">Cross-ns reference:</strong> impossêÂ­vel por design</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-purple-500/20 text-purple-400 text-xl font-bold flex items-center justify-center flex-shrink-0">6</div><div><h2 class="text-2xl font-bold mb-2">ðŸ“¸ <code>tools-dev inspect desktop screenshot</code></h2><p class="text-neutral-400">E2E sem harness prÃ³prio.</p></div></div>
+    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-purple-500/20 text-purple-400 text-xl font-bold flex items-center justify-center flex-shrink-0">6</div><div><h2 class="text-2xl font-bold mb-2">ê°Å¸âÂ¸ <code>tools-dev inspect desktop screenshot</code></h2><p class="text-neutral-400">E2E sem harness prêÂ³prio.</p></div></div>
       <div class="space-y-4 ml-0 sm:ml-16">
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">O que Ã©</h3><p class="text-neutral-300">tools-dev tem subcomandos <code>inspect</code> que falam com sidecar IPC para automaÃ§Ã£o:</p>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">O que êÂ©</h3><p class="text-neutral-300">tools-dev tem subcomandos <code>inspect</code> que falam com sidecar IPC para automaêÂ§êÂ£o:</p>
           <pre class="code-block mt-3">pnpm tools-dev inspect desktop screenshot --output ss.png
 pnpm tools-dev inspect web eval "document.title"
 pnpm tools-dev inspect web console --since 5m
 pnpm tools-dev inspect daemon health</pre>
-          <p class="text-neutral-300 mt-3">Sem Playwright, sem Cypress, sem dev tools manuais â€” tudo via CLI.</p>
+          <p class="text-neutral-300 mt-3">Sem Playwright, sem Cypress, sem dev tools manuais ê¢â¬â tudo via CLI.</p>
         </div>
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">Ã‰ como o sidecar IPC vira Ãºtil de fato. Inspect = "eu quero saber o que estÃ¡ rolando, sem abrir DevTools manualmente". Ãštil em debug, CI, demo automatizada.</p></div>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">êâ° como o sidecar IPC vira êÂºtil de fato. Inspect = "eu quero saber o que estêÂ¡ rolando, sem abrir DevTools manualmente". êÅ¡til em debug, CI, demo automatizada.</p></div>
         <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">Conceitos-chave</h3>
           <ul class="text-neutral-300 space-y-2 text-sm">
             <li><strong class="text-purple-400">screenshot:</strong> PNG do desktop atual</li>
@@ -181,70 +181,70 @@ pnpm tools-dev inspect daemon health</pre>
       </div>
     </section>
 
-    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-purple-500/20 text-purple-400 text-xl font-bold flex items-center justify-center flex-shrink-0">7</div><div><h2 class="text-2xl font-bold mb-2">ðŸ–¥ï¸ <code>apps/desktop</code> Electron shell</h2><p class="text-neutral-400">Discovery de URL via IPC, sem adivinhar porta.</p></div></div>
+    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-purple-500/20 text-purple-400 text-xl font-bold flex items-center justify-center flex-shrink-0">7</div><div><h2 class="text-2xl font-bold mb-2">ê°Å¸âÂ¥ê¯Â¸Â <code>apps/desktop</code> Electron shell</h2><p class="text-neutral-400">Discovery de URL via IPC, sem adivinhar porta.</p></div></div>
       <div class="space-y-4 ml-0 sm:ml-16">
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">O que Ã©</h3><p class="text-neutral-300">App desktop Ã© Electron <strong>fininho</strong>: nÃ£o roda Web internamente, mas descobre a URL do Web via sidecar IPC. Quando o daemon sobe, ele anuncia <code>web_url: http://localhost:3000</code> via socket. Desktop conecta, abre webview na URL.</p></div>
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">Discovery via IPC &gt; hardcoded port: Web pode estar em 3000 ou 3001 ou random. Desktop nÃ£o precisa adivinhar. <strong>Robustez por design.</strong></p></div>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">O que êÂ©</h3><p class="text-neutral-300">App desktop êÂ© Electron <strong>fininho</strong>: nêÂ£o roda Web internamente, mas descobre a URL do Web via sidecar IPC. Quando o daemon sobe, ele anuncia <code>web_url: http://localhost:3000</code> via socket. Desktop conecta, abre webview na URL.</p></div>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">Discovery via IPC &gt; hardcoded port: Web pode estar em 3000 ou 3001 ou random. Desktop nêÂ£o precisa adivinhar. <strong>Robustez por design.</strong></p></div>
         <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">Conceitos-chave</h3>
           <ul class="text-neutral-300 space-y-2 text-sm">
             <li><strong class="text-purple-400">apps/desktop/src/main/:</strong> processo principal Electron</li>
             <li><strong class="text-purple-400">IPC discovery:</strong> daemon publica web_url</li>
-            <li><strong class="text-purple-400">Webview wrapper:</strong> nÃ£o &lt;BrowserWindow&gt; com http remoto</li>
-            <li><strong class="text-purple-400">Native menu:</strong> File, Edit, Window â€” convenÃ§Ã£o macOS</li>
+            <li><strong class="text-purple-400">Webview wrapper:</strong> nêÂ£o &lt;BrowserWindow&gt; com http remoto</li>
+            <li><strong class="text-purple-400">Native menu:</strong> File, Edit, Window ê¢â¬â convenêÂ§êÂ£o macOS</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-purple-500/20 text-purple-400 text-xl font-bold flex items-center justify-center flex-shrink-0">8</div><div><h2 class="text-2xl font-bold mb-2">ðŸ“¦ <code>sidecar-proto</code> vs <code>sidecar</code> vs <code>platform</code></h2><p class="text-neutral-400">SeparaÃ§Ã£o genÃ©rico/especÃ­fico.</p></div></div>
+    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-purple-500/20 text-purple-400 text-xl font-bold flex items-center justify-center flex-shrink-0">8</div><div><h2 class="text-2xl font-bold mb-2">ê°Å¸âÂ¦ <code>sidecar-proto</code> vs <code>sidecar</code> vs <code>platform</code></h2><p class="text-neutral-400">SeparaêÂ§êÂ£o genêÂ©rico/especêÂ­fico.</p></div></div>
       <div class="space-y-4 ml-0 sm:ml-16">
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">O que Ã©</h3><p class="text-neutral-300">TrÃªs pacotes em <code>packages/</code>:</p>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">O que êÂ©</h3><p class="text-neutral-300">TrêÂªs pacotes em <code>packages/</code>:</p>
           <ul class="text-neutral-300 mt-3 space-y-1 text-sm list-disc ml-5">
-            <li><strong class="text-purple-400">sidecar-proto:</strong> tipos TS compartilhados (Stamp, Command, Response) â€” zero dependÃªncias</li>
-            <li><strong class="text-purple-400">sidecar:</strong> implementaÃ§Ã£o cliente/server reutilizÃ¡vel (qualquer projeto pode usar)</li>
-            <li><strong class="text-purple-400">platform:</strong> abstraÃ§Ã£o OS (paths /tmp em mac/linux vs %TEMP% em windows)</li>
+            <li><strong class="text-purple-400">sidecar-proto:</strong> tipos TS compartilhados (Stamp, Command, Response) ê¢â¬â zero dependêÂªncias</li>
+            <li><strong class="text-purple-400">sidecar:</strong> implementaêÂ§êÂ£o cliente/server reutilizêÂ¡vel (qualquer projeto pode usar)</li>
+            <li><strong class="text-purple-400">platform:</strong> abstraêÂ§êÂ£o OS (paths /tmp em mac/linux vs %TEMP% em windows)</li>
           </ul>
         </div>
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">SeparaÃ§Ã£o genÃ©rico/especÃ­fico = packages reutilizÃ¡veis. <strong>sidecar-proto e sidecar nÃ£o sÃ£o OD-especÃ­ficos</strong>; podem virar lib pÃºblica. Saber a separaÃ§Ã£o = saber onde contribuir, onde fazer fork.</p></div>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">SeparaêÂ§êÂ£o genêÂ©rico/especêÂ­fico = packages reutilizêÂ¡veis. <strong>sidecar-proto e sidecar nêÂ£o sêÂ£o OD-especêÂ­ficos</strong>; podem virar lib pêÂºblica. Saber a separaêÂ§êÂ£o = saber onde contribuir, onde fazer fork.</p></div>
         <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">Conceitos-chave</h3>
           <ul class="text-neutral-300 space-y-2 text-sm">
             <li><strong class="text-purple-400">sidecar-proto:</strong> contracts puros (TS types)</li>
             <li><strong class="text-purple-400">sidecar:</strong> implementation reusable</li>
             <li><strong class="text-purple-400">platform:</strong> OS-specific glue</li>
-            <li><strong class="text-purple-400">No circular deps:</strong> proto â†’ sidecar â†’ platform â†’ daemon</li>
+            <li><strong class="text-purple-400">No circular deps:</strong> proto ê¢â â sidecar ê¢â â platform ê¢â â daemon</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-purple-500/20 text-purple-400 text-xl font-bold flex items-center justify-center flex-shrink-0">9</div><div><h2 class="text-2xl font-bold mb-2">ðŸ“œ Logs estruturados em <code>.tmp/tools-dev/&lt;ns&gt;/logs/</code></h2><p class="text-neutral-400">Debug: <code>pnpm tools-dev logs --namespace &lt;name&gt; --json</code>.</p></div></div>
+    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-purple-500/20 text-purple-400 text-xl font-bold flex items-center justify-center flex-shrink-0">9</div><div><h2 class="text-2xl font-bold mb-2">ê°Å¸âÅ Logs estruturados em <code>.tmp/tools-dev/&lt;ns&gt;/logs/</code></h2><p class="text-neutral-400">Debug: <code>pnpm tools-dev logs --namespace &lt;name&gt; --json</code>.</p></div></div>
       <div class="space-y-4 ml-0 sm:ml-16">
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">O que Ã©</h3><p class="text-neutral-300">Logs em formato <strong>NDJSON</strong> (newline-delimited JSON):</p>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">O que êÂ©</h3><p class="text-neutral-300">Logs em formato <strong>NDJSON</strong> (newline-delimited JSON):</p>
           <pre class="code-block mt-3">{"ts":"2026-05-02T15:30:01Z","level":"info","app":"daemon","ns":"default","msg":"agent spawn","cli":"claude"}
 {"ts":"2026-05-02T15:30:02Z","level":"warn","app":"web","ns":"default","msg":"slow render","duration_ms":820}
 ...</pre>
           <p class="text-neutral-300 mt-3">grep, jq e tools-dev logs entendem o formato.</p>
         </div>
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">NDJSON &gt; texto livre quando hÃ¡ muitos eventos. Filtragem mecÃ¢nica Ã© trivial: <code>jq 'select(.level == "warn")'</code>. Multi-namespace = filtragem por ns.</p></div>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">NDJSON &gt; texto livre quando hêÂ¡ muitos eventos. Filtragem mecêÂ¢nica êÂ© trivial: <code>jq 'select(.level == "warn")'</code>. Multi-namespace = filtragem por ns.</p></div>
         <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-purple-400 font-semibold mb-2">Conceitos-chave</h3>
           <ul class="text-neutral-300 space-y-2 text-sm">
             <li><strong class="text-purple-400">NDJSON:</strong> 1 evento por linha</li>
-            <li><strong class="text-purple-400">PadrÃ£o de campos:</strong> ts, level, app, ns, msg + dados</li>
+            <li><strong class="text-purple-400">PadrêÂ£o de campos:</strong> ts, level, app, ns, msg + dados</li>
             <li><strong class="text-purple-400">Rotation:</strong> arquivo &gt; 50 MB rotaciona</li>
-            <li><strong class="text-purple-400">tools-dev logs --grep:</strong> filtragem rÃ¡pida</li>
+            <li><strong class="text-purple-400">tools-dev logs --grep:</strong> filtragem rêÂ¡pida</li>
           </ul>
         </div>
       </div>
     </section>
 
     <section class="bg-purple-500/10 border-2 border-purple-500/30 rounded-xl p-6 sm:p-8">
-      <h2 class="text-2xl font-bold mb-4 flex items-center"><span class="text-3xl mr-3">ðŸ› ï¸</span> Hands-on</h2>
+      <h2 class="text-2xl font-bold mb-4 flex items-center"><span class="text-3xl mr-3">ê°Å¸âºÂ ê¯Â¸Â</span> Hands-on</h2>
       <p class="text-neutral-300 mb-4"><strong>Brief:</strong> Rodar 2 namespaces em paralelo (<code>default</code> + <code>experiments</code>), com SQLite isolada cada um. Tirar screenshot do desktop em cada um.</p>
       <ol class="text-neutral-300 space-y-3 list-decimal ml-5 mb-5">
         <li><strong class="text-purple-400">Inicia default:</strong> <code>pnpm tools-dev start --namespace default</code></li>
         <li><strong class="text-purple-400">Inicia experiments em paralelo:</strong> <code>pnpm tools-dev start --namespace experiments</code></li>
         <li><strong class="text-purple-400">Verifique status:</strong> <code>pnpm tools-dev status</code> mostra ambos rodando</li>
-        <li><strong class="text-purple-400">Veja Ã¡rvores .od separadas:</strong> <code>ls -la .od/ .od-experiments/</code></li>
+        <li><strong class="text-purple-400">Veja êÂ¡rvores .od separadas:</strong> <code>ls -la .od/ .od-experiments/</code></li>
         <li><strong class="text-purple-400">Inspect desktop default:</strong> <code>pnpm tools-dev inspect desktop screenshot --namespace default --output default.png</code></li>
         <li><strong class="text-purple-400">Inspect desktop experiments:</strong> idem com <code>--namespace experiments</code></li>
         <li><strong class="text-purple-400">Verifique:</strong> ambos PNGs salvos; cada um tem badge no top mostrando seu namespace.</li>
@@ -258,9 +258,9 @@ pnpm tools-dev logs --namespace experiments --json | jq 'select(.level == "warn"
     </section>
 
     <section class="bg-dark-800 border border-dark-600 rounded-xl p-6 sm:p-8">
-      <h2 class="text-2xl font-bold mb-4 flex items-center"><span class="text-3xl mr-3">ðŸ“š</span> Fontes</h2>
+      <h2 class="text-2xl font-bold mb-4 flex items-center"><span class="text-3xl mr-3">ê°Å¸âÅ¡</span> Fontes</h2>
       <div class="grid md:grid-cols-2 gap-4">
-        <div><h3 class="text-purple-400 font-semibold mb-2 text-sm">No repositÃ³rio</h3><ul class="text-neutral-300 space-y-1 text-sm">
+        <div><h3 class="text-purple-400 font-semibold mb-2 text-sm">No repositêÂ³rio</h3><ul class="text-neutral-300 space-y-1 text-sm">
           <li><code class="text-purple-400">tools/dev/</code></li>
           <li><code class="text-purple-400">apps/desktop/src/main/</code></li>
           <li><code class="text-purple-400">packages/sidecar-proto/</code></li>
@@ -269,7 +269,7 @@ pnpm tools-dev logs --namespace experiments --json | jq 'select(.level == "warn"
           <li><code class="text-purple-400">tools/AGENTS.md</code></li>
         </ul></div>
         <div><h3 class="text-purple-400 font-semibold mb-2 text-sm">Externas</h3><ul class="text-neutral-300 space-y-1 text-sm">
-          <li>Unix domain sockets â€” Linux/macOS docs</li>
+          <li>Unix domain sockets ê¢â¬â Linux/macOS docs</li>
           <li>Electron BrowserWindow / webview docs</li>
           <li>NDJSON spec (ndjson.org)</li>
         </ul></div>
@@ -277,28 +277,28 @@ pnpm tools-dev logs --namespace experiments --json | jq 'select(.level == "warn"
     </section>
 
     <section class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 border border-purple-500/30 rounded-xl p-6 sm:p-8">
-      <h2 class="text-2xl font-bold mb-4 flex items-center"><span class="text-3xl mr-3">ðŸ“Œ</span> Resumo do MÃ³dulo</h2>
+      <h2 class="text-2xl font-bold mb-4 flex items-center"><span class="text-3xl mr-3">ê°Å¸âÅ</span> Resumo do MêÂ³dulo</h2>
       <div class="space-y-3 text-neutral-300">
-        <p><strong class="text-purple-400">1.</strong> <code>pnpm tools-dev</code> Ã© o entrypoint Ãºnico: start, stop, status, logs, inspect, check.</p>
+        <p><strong class="text-purple-400">1.</strong> <code>pnpm tools-dev</code> êÂ© o entrypoint êÂºnico: start, stop, status, logs, inspect, check.</p>
         <p><strong class="text-purple-400">2.</strong> Stamps tipados (app, mode, namespace, ipc, source) tornam debug grep-able.</p>
-        <p><strong class="text-purple-400">3.</strong> Sidecar IPC em /tmp/open-design/ipc/&lt;ns&gt;/&lt;app&gt;.sock â€” STATUS, EVAL, SCREENSHOT, etc.</p>
-        <p><strong class="text-purple-400">4.</strong> OD_DATA_DIR + --namespace = Ã¡rvores .od-&lt;ns&gt;/ isoladas.</p>
-        <p><strong class="text-purple-400">5.</strong> Namespaces canÃ´nicos: default (real), playwright (CI), experiments (arriscar).</p>
+        <p><strong class="text-purple-400">3.</strong> Sidecar IPC em /tmp/open-design/ipc/&lt;ns&gt;/&lt;app&gt;.sock ê¢â¬â STATUS, EVAL, SCREENSHOT, etc.</p>
+        <p><strong class="text-purple-400">4.</strong> OD_DATA_DIR + --namespace = êÂ¡rvores .od-&lt;ns&gt;/ isoladas.</p>
+        <p><strong class="text-purple-400">5.</strong> Namespaces canêÂ´nicos: default (real), playwright (CI), experiments (arriscar).</p>
         <p><strong class="text-purple-400">6.</strong> tools-dev inspect = E2E sem harness; screenshot, eval, console direct.</p>
-        <p><strong class="text-purple-400">7.</strong> apps/desktop Ã© Electron fino; descobre web URL via IPC.</p>
-        <p><strong class="text-purple-400">8.</strong> SeparaÃ§Ã£o sidecar-proto / sidecar / platform = packages reutilizÃ¡veis.</p>
-        <p><strong class="text-purple-400">9.</strong> NDJSON logs em .tmp/tools-dev/&lt;ns&gt;/logs/ â€” filtrÃ¡vel por jq/grep.</p>
+        <p><strong class="text-purple-400">7.</strong> apps/desktop êÂ© Electron fino; descobre web URL via IPC.</p>
+        <p><strong class="text-purple-400">8.</strong> SeparaêÂ§êÂ£o sidecar-proto / sidecar / platform = packages reutilizêÂ¡veis.</p>
+        <p><strong class="text-purple-400">9.</strong> NDJSON logs em .tmp/tools-dev/&lt;ns&gt;/logs/ ê¢â¬â filtrêÂ¡vel por jq/grep.</p>
       </div>
-      <div class="mt-6 pt-6 border-t border-purple-500/30"><p class="text-sm text-neutral-400 mb-2">VocÃª completou o curso! Volte ao inÃ­cio:</p><a href="../../index.html" class="inline-flex items-center text-yellow-400 hover:text-yellow-300 font-semibold">ðŸŽ¨ Voltar Ã  Landing â†’</a></div>
+      <div class="mt-6 pt-6 border-t border-purple-500/30"><p class="text-sm text-neutral-400 mb-2">VocêÂª completou o curso! Volte ao inêÂ­cio:</p><a href="../../index.html" class="inline-flex items-center text-yellow-400 hover:text-yellow-300 font-semibold">ê°Å¸Å½Â¨ Voltar êÂ  Landing ê¢â â</a></div>
     </section>
 
     <div class="flex flex-col sm:flex-row gap-4 mt-12">
-      <a href="modulo-3-5.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">â† MÃ³dulo 3.5</a>
-      <a href="../../index.html" class="flex-1 text-center px-6 py-3 bg-yellow-500 text-dark-900 rounded-lg font-semibold hover:bg-yellow-400 transition-colors">InÃ­cio do Curso ðŸŽ¨</a>
+      <a href="modulo-3-5.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">ê¢â Â MêÂ³dulo 3.5</a>
+      <a href="../../index.html" class="flex-1 text-center px-6 py-3 bg-yellow-500 text-dark-900 rounded-lg font-semibold hover:bg-yellow-400 transition-colors">InêÂ­cio do Curso ê°Å¸Å½Â¨</a>
     </div>
   </main>
 
-  <footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>Curso Open Design Â· Trilha 3 Â· MÃ³dulo 3.6 Â· 2026 Â· <a href="https://ARCKHÉ AI" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a></p></div></footer>
+  <footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>Curso Open Design êÂ· Trilha 3 êÂ· MêÂ³dulo 3.6 êÂ· 2026 êÂ· <a href="https://ARCKHê AI" class="text-sky-400 hover:text-sky-300">ARCKHê AI</a></p></div></footer>
 
   <script>
     const themeToggle = document.getElementById('theme-toggle');
