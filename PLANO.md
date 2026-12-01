@@ -1,10 +1,10 @@
-# Curso Open Design — 3 Trilhas (formato INEMA.CLUB)
+# Curso Open Design — 3 Trilhas (formato ARCKHÉ)
 
 ## Contexto
 
 Open Design (OD) é a alternativa open-source ao [Claude Design][cd] da Anthropic — um produto que viralizou em abril/2026 ao mostrar que LLMs podiam parar de escrever prosa e começar a entregar artefatos de design HTML rodáveis. Mas o Claude Design é fechado, pago, na nuvem, preso ao Anthropic. O OD é local-first, BYOK em todas as camadas, e usa **a CLI de agente que já está no laptop do usuário** (Claude Code, Codex, Cursor, Gemini, etc.) como motor de design — conduzida por **31 skills componíveis** (`SKILL.md`) e **72 design systems** (`DESIGN.md`).
 
-O usuário pediu um curso profundo sobre OD em **3 trilhas** (Fundamentos · Exemplos de Uso · Técnicas Avançadas), seguindo o formato INEMA.CLUB que ele já usa em outros cursos. O curso precisa ser conteúdo denso de verdade — não panorama superficial — porque o OD não é um produto raso: ele empilha 6+ tradições (huashu-design, guizang-ppt, open-codesign, multica, awesome-claude-design, Claude Code skills) numa stack de prompts componível que é o **produto real** (não a UI). Aprender OD bem significa aprender:
+O usuário pediu um curso profundo sobre OD em **3 trilhas** (Fundamentos · Exemplos de Uso · Técnicas Avançadas), seguindo o formato ARCKHÉ que ele já usa em outros cursos. O curso precisa ser conteúdo denso de verdade — não panorama superficial — porque o OD não é um produto raso: ele empilha 6+ tradições (huashu-design, guizang-ppt, open-codesign, multica, awesome-claude-design, Claude Code skills) numa stack de prompts componível que é o **produto real** (não a UI). Aprender OD bem significa aprender:
 
 1. **Filosofia de design** (anti-AI-slop, junior-designer mode, 5-dim critique, brand-spec extraction)
 2. **Engenharia de prompt-stack** (composição de camadas: discovery + identity + DESIGN + SKILL + metadata)
@@ -15,7 +15,7 @@ O usuário pediu um curso profundo sobre OD em **3 trilhas** (Fundamentos · Exe
 - **Audiência:** híbrida (designer-engineer) — Trilha 1 cobre os dois; T2 puxa pro uso; T3 puxa pra arquitetura/extensibilidade
 - **Tamanho:** 6 módulos por trilha (18 módulos no total, 6+ tópicos por módulo = 100+ tópicos)
 - **Idioma:** Português (BR)
-- **Formato:** INEMA.CLUB (skill `formato-curso`) — Tailwind via CDN, dark/light, navegação global, INEMA.CLUB link, light-mode CSS completo, tópicos numerados em círculo, 3 seções por tópico (O que é / Por que aprender / Conceitos-chave)
+- **Formato:** ARCKHÉ (skill `formato-curso`) — Tailwind via CDN, dark/light, navegação global, ARCKHÉ link, light-mode CSS completo, tópicos numerados em círculo, 3 seções por tópico (O que é / Por que aprender / Conceitos-chave)
 
 ---
 
@@ -405,14 +405,14 @@ O usuário pediu um curso profundo sobre OD em **3 trilhas** (Fundamentos · Exe
 
 ---
 
-## Estrutura por Página (formato INEMA.CLUB)
+## Estrutura por Página (formato ARCKHÉ)
 
 ### Landing (`index.html`)
 - Hero com pitch do curso (1 frase + 3 bullets)
 - 3 cards de trilha (cores emerald/blue/purple), cada um clicável
 - Seção "Para quem é" (designers, engineers, híbridos)
 - Seção "Pré-requisitos" (curiosidade + qualquer terminal)
-- Footer com link INEMA.CLUB e GitHub do open-design
+- Footer com link ARCKHÉ e GitHub do open-design
 
 ### Index de cada trilha (`trilhaN/index.html`)
 - Header com nome da trilha + progresso visual
@@ -432,19 +432,19 @@ O usuário pediu um curso profundo sobre OD em **3 trilhas** (Fundamentos · Exe
   - **Conceitos-chave** (lista bulletada)
 - Bloco "Hands-on" (quando aplicável) — comando real para rodar
 - Bloco "Fontes" (paths no repo + URLs externas)
-- Botões `justify-start`, INEMA.CLUB link com `text-sky-400`
+- Botões `justify-start`, ARCKHÉ link com `text-sky-400`
 - Number-circle indicator nos tópicos (NUNCA setas)
 
 ---
 
 ## Verificação (como testar end-to-end)
 
-1. **Compliance INEMA.CLUB** — rodar a skill `revisar-curso` em cada página gerada. Cada item do checklist deve passar.
+1. **Compliance ARCKHÉ** — rodar a skill `revisar-curso` em cada página gerada. Cada item do checklist deve passar.
 2. **Open Browser Test** — abrir `curso-od/index.html` localmente:
    - Theme toggle funciona em todas as páginas
    - Cores corretas por trilha (emerald/blue/purple)
    - Light mode CSS completo (sem gradientes em fundo claro)
-   - INEMA.CLUB link presente em todas
+   - ARCKHÉ link presente em todas
 3. **Navegação** — clicar em qualquer card de trilha → ver index → clicar em qualquer módulo → ver página completa → voltar
 4. **Tópicos** — todo módulo tem **mínimo 6 tópicos**, cada um com **3 seções** (O que é / Por que / Conceitos-chave)
 5. **Hands-on** — comandos sugeridos rodam de fato (testar 1-2 por trilha)
@@ -544,6 +544,6 @@ O usuário pediu um curso profundo sobre OD em **3 trilhas** (Fundamentos · Exe
 | Links externos validados | 100% (já validados via WebSearch) |
 | Paths no repo OD validados | 100% (já mapeados via Bash + Read) |
 | Páginas sem light-mode CSS | 0 |
-| Páginas sem INEMA.CLUB link | 0 |
+| Páginas sem ARCKHÉ link | 0 |
 | Botões `justify-center` (errado) | 0 — sempre `justify-start` |
 | Indicadores ▶ (errado) | 0 — sempre número em círculo |

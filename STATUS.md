@@ -1,6 +1,6 @@
 # Curso Open Design — STATUS
 
-> Curso de 3 trilhas sobre Open Design no formato INEMA.CLUB. **22 de 22 páginas HTML — 100% completo.**
+> Curso de 3 trilhas sobre Open Design no formato ARCKHÉ. **22 de 22 páginas HTML — 100% completo.**
 
 ## Estado atual (2026-05-02)
 
@@ -38,8 +38,8 @@ curso-od/
 
 ## Publicação
 
-- **Repo:** https://github.com/inematds/curso-od
-- **GitHub Pages:** https://inematds.github.io/curso-od/
+- **Repo:** https://github.com/linnoff88-dev/arckhe-curso-od
+- **GitHub Pages:** https://linnoff88-dev.github.io/arckhe-curso-od/
 - **Branch:** main
 
 ## Decisões fechadas
@@ -48,7 +48,7 @@ curso-od/
 - **Tamanho:** 6 módulos por trilha = 18 módulos
 - **Mínimo 6 tópicos por módulo**, 3 seções por tópico (O que é / Por que aprender / Conceitos-chave)
 - **Idioma:** Português (BR)
-- **Formato:** INEMA.CLUB
+- **Formato:** ARCKHÉ
 - **Cores por trilha:** T1 emerald · T2 blue · T3 purple
 
 ## Próximos passos sugeridos
@@ -56,4 +56,4 @@ curso-od/
 - Revisar consistência cross-modules (terminologia, nomenclatura)
 - Testar todos os links em browser real
 - Considerar adicionar exemplos de output (screenshots dos artefatos hands-on)
-- Validar com a skill `revisar-curso` (auditoria completa INEMA.CLUB)
+- Validar com a skill `revisar-curso` (auditoria completa ARCKHÉ)
