@@ -11,7 +11,7 @@ O usuêÂ¡rio pediu um curso profundo sobre OD em **3 trilhas** (Fundamentos 
 3. **Arquitetura local-first** (daemon, sidecar IPC, BYOK proxy, ACP, agent adapters, multi-CLI dispatch)
 
 **DecisêÂµes fechadas com o usuêÂ¡rio:**
-- **Local:** `/home/nmaldaner/projetos/curso-od/`
+- **Local:** `/home/nmaldaner/projetos/arckhe-curso-od/`
 - **AudiêÂªncia:** hêÂ­brida (designer-engineer) ê¢â¬â Trilha 1 cobre os dois; T2 puxa pro uso; T3 puxa pra arquitetura/extensibilidade
 - **Tamanho:** 6 mêÂ³dulos por trilha (18 mêÂ³dulos no total, 6+ têÂ³picos por mêÂ³dulo = 100+ têÂ³picos)
 - **Idioma:** PortuguêÂªs (BR)
@@ -22,7 +22,7 @@ O usuêÂ¡rio pediu um curso profundo sobre OD em **3 trilhas** (Fundamentos 
 ## Arquitetura do Curso
 
 ```
-/home/nmaldaner/projetos/curso-od/
+/home/nmaldaner/projetos/arckhe-curso-od/
 ê¢âÅê¢ââ¬ê¢ââ¬ index.html                          ê¢â Â Landing do curso (pitch + 3 trilhas)
 ê¢ââê¢ââ¬ê¢ââ¬ curso/
     ê¢âÅê¢ââ¬ê¢ââ¬ trilha1-fundamentos/            ê¢â Â cor emerald (T1)
@@ -440,7 +440,7 @@ O usuêÂ¡rio pediu um curso profundo sobre OD em **3 trilhas** (Fundamentos 
 ## VerificaêÂ§êÂ£o (como testar end-to-end)
 
 1. **Compliance ARCKHê AI** ê¢â¬â rodar a skill `revisar-curso` em cada pêÂ¡gina gerada. Cada item do checklist deve passar.
-2. **Open Browser Test** ê¢â¬â abrir `curso-od/index.html` localmente:
+2. **Open Browser Test** ê¢â¬â abrir `arckhe-curso-od/index.html` localmente:
    - Theme toggle funciona em todas as pêÂ¡ginas
    - Cores corretas por trilha (emerald/blue/purple)
    - Light mode CSS completo (sem gradientes em fundo claro)
@@ -504,7 +504,7 @@ O usuêÂ¡rio pediu um curso profundo sobre OD em **3 trilhas** (Fundamentos 
 ## Plano de execuêÂ§êÂ£o (fases)
 
 **Fase A ê¢â¬â Esqueleto (sessêÂ£o 1, ~2h)**
-1. `mkdir /home/nmaldaner/projetos/curso-od/curso/{trilha1-fundamentos,trilha2-exemplos,trilha3-avancado}`
+1. `mkdir /home/nmaldaner/projetos/arckhe-curso-od/curso/{trilha1-fundamentos,trilha2-exemplos,trilha3-avancado}`
 2. Carregar skill `formato-curso` e ler `MASTER_COMPLETO.md`
 3. Criar `index.html` (landing) ê¢â¬â pitch + 3 cards de trilha + footer
 4. Criar 3 `trilhaN/index.html` (cards de mêÂ³dulo + têÂ³picos expansêÂ­veis), respeitando cor por trilha

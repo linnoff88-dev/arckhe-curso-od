@@ -5,7 +5,7 @@
 ## Estado atual (2026-05-02)
 
 ```
-curso-od/
+arckhe-curso-od/
 ê¢âÅê¢ââ¬ê¢ââ¬ PLANO.md                                    ê¢Åâ¦ plano completo aprovado
 ê¢âÅê¢ââ¬ê¢ââ¬ STATUS.md                                   ê¢Åâ¦ este arquivo
 ê¢âÅê¢ââ¬ê¢ââ¬ index.html                                  ê¢Åâ¦ landing do curso
