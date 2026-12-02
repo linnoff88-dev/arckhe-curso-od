@@ -1,10 +1,10 @@
-# Curso Open Design ê¢â¬â 3 Trilhas (formato ARCKHê AI)
+# Curso Open Design ê¢â¬â 3 Trilhas (formato ARCKHÉ AI)
 
 ## Contexto
 
 Open Design (OD) êÂ© a alternativa open-source ao [Claude Design][cd] da Anthropic ê¢â¬â um produto que viralizou em abril/2026 ao mostrar que LLMs podiam parar de escrever prosa e comeêÂ§ar a entregar artefatos de design HTML rodêÂ¡veis. Mas o Claude Design êÂ© fechado, pago, na nuvem, preso ao Anthropic. O OD êÂ© local-first, BYOK em todas as camadas, e usa **a CLI de agente que jêÂ¡ estêÂ¡ no laptop do usuêÂ¡rio** (Claude Code, Codex, Cursor, Gemini, etc.) como motor de design ê¢â¬â conduzida por **31 skills componêÂ­veis** (`SKILL.md`) e **72 design systems** (`DESIGN.md`).
 
-O usuêÂ¡rio pediu um curso profundo sobre OD em **3 trilhas** (Fundamentos êÂ· Exemplos de Uso êÂ· TêÂ©cnicas AvanêÂ§adas), seguindo o formato ARCKHê AI que ele jêÂ¡ usa em outros cursos. O curso precisa ser conteêÂºdo denso de verdade ê¢â¬â nêÂ£o panorama superficial ê¢â¬â porque o OD nêÂ£o êÂ© um produto raso: ele empilha 6+ tradiêÂ§êÂµes (huashu-design, guizang-ppt, open-codesign, multica, awesome-claude-design, Claude Code skills) numa stack de prompts componêÂ­vel que êÂ© o **produto real** (nêÂ£o a UI). Aprender OD bem significa aprender:
+O usuêÂ¡rio pediu um curso profundo sobre OD em **3 trilhas** (Fundamentos êÂ· Exemplos de Uso êÂ· TêÂ©cnicas AvanêÂ§adas), seguindo o formato ARCKHÉ AI que ele jêÂ¡ usa em outros cursos. O curso precisa ser conteêÂºdo denso de verdade ê¢â¬â nêÂ£o panorama superficial ê¢â¬â porque o OD nêÂ£o êÂ© um produto raso: ele empilha 6+ tradiêÂ§êÂµes (huashu-design, guizang-ppt, open-codesign, multica, awesome-claude-design, Claude Code skills) numa stack de prompts componêÂ­vel que êÂ© o **produto real** (nêÂ£o a UI). Aprender OD bem significa aprender:
 
 1. **Filosofia de design** (anti-AI-slop, junior-designer mode, 5-dim critique, brand-spec extraction)
 2. **Engenharia de prompt-stack** (composiêÂ§êÂ£o de camadas: discovery + identity + DESIGN + SKILL + metadata)
@@ -15,7 +15,7 @@ O usuêÂ¡rio pediu um curso profundo sobre OD em **3 trilhas** (Fundamentos 
 - **AudiêÂªncia:** hêÂ­brida (designer-engineer) ê¢â¬â Trilha 1 cobre os dois; T2 puxa pro uso; T3 puxa pra arquitetura/extensibilidade
 - **Tamanho:** 6 mêÂ³dulos por trilha (18 mêÂ³dulos no total, 6+ têÂ³picos por mêÂ³dulo = 100+ têÂ³picos)
 - **Idioma:** PortuguêÂªs (BR)
-- **Formato:** ARCKHê AI (skill `formato-curso`) ê¢â¬â Tailwind via CDN, dark/light, navegaêÂ§êÂ£o global, ARCKHê AI link, light-mode CSS completo, têÂ³picos numerados em cêÂ­rculo, 3 seêÂ§êÂµes por têÂ³pico (O que êÂ© / Por que aprender / Conceitos-chave)
+- **Formato:** ARCKHÉ AI (skill `formato-curso`) ê¢â¬â Tailwind via CDN, dark/light, navegaêÂ§êÂ£o global, ARCKHÉ AI link, light-mode CSS completo, têÂ³picos numerados em cêÂ­rculo, 3 seêÂ§êÂµes por têÂ³pico (O que êÂ© / Por que aprender / Conceitos-chave)
 
 ---
 
@@ -377,7 +377,7 @@ O usuêÂ¡rio pediu um curso profundo sobre OD em **3 trilhas** (Fundamentos 
 9. **Restart do daemon e apariêÂ§êÂ£o no picker**
 10. **Submeter ao upstream open-design (PR pattern)**
 
-**Hands-on:** Criar uma skill `landing-curso` especêÂ­fica para landings de cursos online no estilo ARCKHê. Tornar default para cenêÂ¡rio "education". Testar.
+**Hands-on:** Criar uma skill `landing-curso` especêÂ­fica para landings de cursos online no estilo ARCKHÉ. Tornar default para cenêÂ¡rio "education". Testar.
 
 **Fontes no repo:** `docs/skills-protocol.md`, `skills/web-prototype/` (template referêÂªncia), `skills/dating-web/` (case complexo). Externa: [Claude Code Skills convention](https://docs.anthropic.com/en/docs/claude-code/skills)
 
@@ -405,14 +405,14 @@ O usuêÂ¡rio pediu um curso profundo sobre OD em **3 trilhas** (Fundamentos 
 
 ---
 
-## Estrutura por PêÂ¡gina (formato ARCKHê AI)
+## Estrutura por PêÂ¡gina (formato ARCKHÉ AI)
 
 ### Landing (`index.html`)
 - Hero com pitch do curso (1 frase + 3 bullets)
 - 3 cards de trilha (cores emerald/blue/purple), cada um clicêÂ¡vel
 - SeêÂ§êÂ£o "Para quem êÂ©" (designers, engineers, hêÂ­bridos)
 - SeêÂ§êÂ£o "PrêÂ©-requisitos" (curiosidade + qualquer terminal)
-- Footer com link ARCKHê AI e GitHub do open-design
+- Footer com link ARCKHÉ AI e GitHub do open-design
 
 ### Index de cada trilha (`trilhaN/index.html`)
 - Header com nome da trilha + progresso visual
@@ -432,19 +432,19 @@ O usuêÂ¡rio pediu um curso profundo sobre OD em **3 trilhas** (Fundamentos 
   - **Conceitos-chave** (lista bulletada)
 - Bloco "Hands-on" (quando aplicêÂ¡vel) ê¢â¬â comando real para rodar
 - Bloco "Fontes" (paths no repo + URLs externas)
-- BotêÂµes `justify-start`, ARCKHê AI link com `text-sky-400`
+- BotêÂµes `justify-start`, ARCKHÉ AI link com `text-sky-400`
 - Number-circle indicator nos têÂ³picos (NUNCA setas)
 
 ---
 
 ## VerificaêÂ§êÂ£o (como testar end-to-end)
 
-1. **Compliance ARCKHê AI** ê¢â¬â rodar a skill `revisar-curso` em cada pêÂ¡gina gerada. Cada item do checklist deve passar.
+1. **Compliance ARCKHÉ AI** ê¢â¬â rodar a skill `revisar-curso` em cada pêÂ¡gina gerada. Cada item do checklist deve passar.
 2. **Open Browser Test** ê¢â¬â abrir `arckhe-curso-od/index.html` localmente:
    - Theme toggle funciona em todas as pêÂ¡ginas
    - Cores corretas por trilha (emerald/blue/purple)
    - Light mode CSS completo (sem gradientes em fundo claro)
-   - ARCKHê AI link presente em todas
+   - ARCKHÉ AI link presente em todas
 3. **NavegaêÂ§êÂ£o** ê¢â¬â clicar em qualquer card de trilha ê¢â â ver index ê¢â â clicar em qualquer mêÂ³dulo ê¢â â ver pêÂ¡gina completa ê¢â â voltar
 4. **TêÂ³picos** ê¢â¬â todo mêÂ³dulo tem **mêÂ­nimo 6 têÂ³picos**, cada um com **3 seêÂ§êÂµes** (O que êÂ© / Por que / Conceitos-chave)
 5. **Hands-on** ê¢â¬â comandos sugeridos rodam de fato (testar 1-2 por trilha)
@@ -544,6 +544,6 @@ O usuêÂ¡rio pediu um curso profundo sobre OD em **3 trilhas** (Fundamentos 
 | Links externos validados | 100% (jêÂ¡ validados via WebSearch) |
 | Paths no repo OD validados | 100% (jêÂ¡ mapeados via Bash + Read) |
 | PêÂ¡ginas sem light-mode CSS | 0 |
-| PêÂ¡ginas sem ARCKHê AI link | 0 |
+| PêÂ¡ginas sem ARCKHÉ AI link | 0 |
 | BotêÂµes `justify-center` (errado) | 0 ê¢â¬â sempre `justify-start` |
 | Indicadores ê¢âÂ¶ (errado) | 0 ê¢â¬â sempre nêÂºmero em cêÂ­rculo |

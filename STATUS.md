@@ -1,6 +1,6 @@
 # Curso Open Design ê¢â¬â STATUS
 
-> Curso de 3 trilhas sobre Open Design no formato ARCKHê AI. **22 de 22 pêÂ¡ginas HTML ê¢â¬â 100% completo.**
+> Curso de 3 trilhas sobre Open Design no formato ARCKHÉ AI. **22 de 22 pêÂ¡ginas HTML ê¢â¬â 100% completo.**
 
 ## Estado atual (2026-05-02)
 
@@ -48,7 +48,7 @@ arckhe-curso-od/
 - **Tamanho:** 6 mêÂ³dulos por trilha = 18 mêÂ³dulos
 - **MêÂ­nimo 6 têÂ³picos por mêÂ³dulo**, 3 seêÂ§êÂµes por têÂ³pico (O que êÂ© / Por que aprender / Conceitos-chave)
 - **Idioma:** PortuguêÂªs (BR)
-- **Formato:** ARCKHê AI
+- **Formato:** ARCKHÉ AI
 - **Cores por trilha:** T1 emerald êÂ· T2 blue êÂ· T3 purple
 
 ## PrêÂ³ximos passos sugeridos
@@ -56,4 +56,4 @@ arckhe-curso-od/
 - Revisar consistêÂªncia cross-modules (terminologia, nomenclatura)
 - Testar todos os links em browser real
 - Considerar adicionar exemplos de output (screenshots dos artefatos hands-on)
-- Validar com a skill `revisar-curso` (auditoria completa ARCKHê AI)
+- Validar com a skill `revisar-curso` (auditoria completa ARCKHÉ AI)
