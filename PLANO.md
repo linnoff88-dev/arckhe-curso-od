@@ -1,319 +1,319 @@
-# Curso Open Design ê¢â¬â 3 Trilhas (formato ARCKHÉ AI)
+# Curso Open Design — 3 Trilhas (formato ARCKHÉ AI.CLUB)
 
 ## Contexto
 
-Open Design (OD) êÂ© a alternativa open-source ao [Claude Design][cd] da Anthropic ê¢â¬â um produto que viralizou em abril/2026 ao mostrar que LLMs podiam parar de escrever prosa e comeêÂ§ar a entregar artefatos de design HTML rodêÂ¡veis. Mas o Claude Design êÂ© fechado, pago, na nuvem, preso ao Anthropic. O OD êÂ© local-first, BYOK em todas as camadas, e usa **a CLI de agente que jêÂ¡ estêÂ¡ no laptop do usuêÂ¡rio** (Claude Code, Codex, Cursor, Gemini, etc.) como motor de design ê¢â¬â conduzida por **31 skills componêÂ­veis** (`SKILL.md`) e **72 design systems** (`DESIGN.md`).
+Open Design (OD) é a alternativa open-source ao [Claude Design][cd] da Anthropic — um produto que viralizou em abril/2026 ao mostrar que LLMs podiam parar de escrever prosa e começar a entregar artefatos de design HTML rodáveis. Mas o Claude Design é fechado, pago, na nuvem, preso ao Anthropic. O OD é local-first, BYOK em todas as camadas, e usa **a CLI de agente que já está no laptop do usuário** (Claude Code, Codex, Cursor, Gemini, etc.) como motor de design — conduzida por **31 skills componíveis** (`SKILL.md`) e **72 design systems** (`DESIGN.md`).
 
-O usuêÂ¡rio pediu um curso profundo sobre OD em **3 trilhas** (Fundamentos êÂ· Exemplos de Uso êÂ· TêÂ©cnicas AvanêÂ§adas), seguindo o formato ARCKHÉ AI que ele jêÂ¡ usa em outros cursos. O curso precisa ser conteêÂºdo denso de verdade ê¢â¬â nêÂ£o panorama superficial ê¢â¬â porque o OD nêÂ£o êÂ© um produto raso: ele empilha 6+ tradiêÂ§êÂµes (huashu-design, guizang-ppt, open-codesign, multica, awesome-claude-design, Claude Code skills) numa stack de prompts componêÂ­vel que êÂ© o **produto real** (nêÂ£o a UI). Aprender OD bem significa aprender:
+O usuário pediu um curso profundo sobre OD em **3 trilhas** (Fundamentos · Exemplos de Uso · Técnicas Avançadas), seguindo o formato ARCKHÉ AI.CLUB que ele já usa em outros cursos. O curso precisa ser conteúdo denso de verdade — não panorama superficial — porque o OD não é um produto raso: ele empilha 6+ tradições (huashu-design, guizang-ppt, open-codesign, multica, awesome-claude-design, Claude Code skills) numa stack de prompts componível que é o **produto real** (não a UI). Aprender OD bem significa aprender:
 
 1. **Filosofia de design** (anti-AI-slop, junior-designer mode, 5-dim critique, brand-spec extraction)
-2. **Engenharia de prompt-stack** (composiêÂ§êÂ£o de camadas: discovery + identity + DESIGN + SKILL + metadata)
+2. **Engenharia de prompt-stack** (composição de camadas: discovery + identity + DESIGN + SKILL + metadata)
 3. **Arquitetura local-first** (daemon, sidecar IPC, BYOK proxy, ACP, agent adapters, multi-CLI dispatch)
 
-**DecisêÂµes fechadas com o usuêÂ¡rio:**
-- **Local:** `/home/nmaldaner/projetos/arckhe-curso-od/`
-- **AudiêÂªncia:** hêÂ­brida (designer-engineer) ê¢â¬â Trilha 1 cobre os dois; T2 puxa pro uso; T3 puxa pra arquitetura/extensibilidade
-- **Tamanho:** 6 mêÂ³dulos por trilha (18 mêÂ³dulos no total, 6+ têÂ³picos por mêÂ³dulo = 100+ têÂ³picos)
-- **Idioma:** PortuguêÂªs (BR)
-- **Formato:** ARCKHÉ AI (skill `formato-curso`) ê¢â¬â Tailwind via CDN, dark/light, navegaêÂ§êÂ£o global, ARCKHÉ AI link, light-mode CSS completo, têÂ³picos numerados em cêÂ­rculo, 3 seêÂ§êÂµes por têÂ³pico (O que êÂ© / Por que aprender / Conceitos-chave)
+**Decisões fechadas com o usuário:**
+- **Local:** `/home/nmaldaner/projetos/curso-od/`
+- **Audiência:** híbrida (designer-engineer) — Trilha 1 cobre os dois; T2 puxa pro uso; T3 puxa pra arquitetura/extensibilidade
+- **Tamanho:** 6 módulos por trilha (18 módulos no total, 6+ tópicos por módulo = 100+ tópicos)
+- **Idioma:** Português (BR)
+- **Formato:** ARCKHÉ AI.CLUB (skill `formato-curso`) — Tailwind via CDN, dark/light, navegação global, ARCKHÉ AI.CLUB link, light-mode CSS completo, tópicos numerados em círculo, 3 seções por tópico (O que é / Por que aprender / Conceitos-chave)
 
 ---
 
 ## Arquitetura do Curso
 
 ```
-/home/nmaldaner/projetos/arckhe-curso-od/
-ê¢âÅê¢ââ¬ê¢ââ¬ index.html                          ê¢â Â Landing do curso (pitch + 3 trilhas)
-ê¢ââê¢ââ¬ê¢ââ¬ curso/
-    ê¢âÅê¢ââ¬ê¢ââ¬ trilha1-fundamentos/            ê¢â Â cor emerald (T1)
-    ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ index.html                  ê¢â Â cards de 6 mêÂ³dulos + têÂ³picos expansêÂ­veis
-    ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ modulo-1-1.html             ê¢â Â Por que Open Design existe
-    ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ modulo-1-2.html             ê¢â Â Arquitetura mental
-    ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ modulo-1-3.html             ê¢â Â O Stack de Prompts êÂ© o Produto
-    ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ modulo-1-4.html             ê¢â Â Skills (SKILL.md)
-    ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ modulo-1-5.html             ê¢â Â Design Systems (DESIGN.md)
-    ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ modulo-1-6.html             ê¢â Â Junior-Designer Mode
-    ê¢âÅê¢ââ¬ê¢ââ¬ trilha2-exemplos/               ê¢â Â cor blue (T2)
-    ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ index.html
-    ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ modulo-2-1.html             ê¢â Â Pitch Deck (guizang-ppt)
-    ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ modulo-2-2.html             ê¢â Â Landing Page SaaS
-    ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ modulo-2-3.html             ê¢â Â App Mobile Multi-tela
-    ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ modulo-2-4.html             ê¢â Â Carrossel Social
-    ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ modulo-2-5.html             ê¢â Â Dashboard / Tool UI
-    ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ modulo-2-6.html             ê¢â Â CrêÂ­tica & Tweaks
-    ê¢ââê¢ââ¬ê¢ââ¬ trilha3-avancado/               ê¢â Â cor purple (T3)
-        ê¢âÅê¢ââ¬ê¢ââ¬ index.html
-        ê¢âÅê¢ââ¬ê¢ââ¬ modulo-3-1.html             ê¢â Â BYOK Proxy & Multi-modelo
-        ê¢âÅê¢ââ¬ê¢ââ¬ modulo-3-2.html             ê¢â Â Agent Client Protocol (ACP) & adapters
-        ê¢âÅê¢ââ¬ê¢ââ¬ modulo-3-3.html             ê¢â Â Brand-Spec Extraction AvanêÂ§ada
-        ê¢âÅê¢ââ¬ê¢ââ¬ modulo-3-4.html             ê¢â Â Critique 5-dim como Loop
-        ê¢âÅê¢ââ¬ê¢ââ¬ modulo-3-5.html             ê¢â Â Criando uma Skill PrêÂ³pria
-        ê¢ââê¢ââ¬ê¢ââ¬ modulo-3-6.html             ê¢â Â Daemon, Sidecar IPC & Multi-namespace
+/home/nmaldaner/projetos/curso-od/
+├── index.html                          ← Landing do curso (pitch + 3 trilhas)
+└── curso/
+    ├── trilha1-fundamentos/            ← cor emerald (T1)
+    │   ├── index.html                  ← cards de 6 módulos + tópicos expansíveis
+    │   ├── modulo-1-1.html             ← Por que Open Design existe
+    │   ├── modulo-1-2.html             ← Arquitetura mental
+    │   ├── modulo-1-3.html             ← O Stack de Prompts é o Produto
+    │   ├── modulo-1-4.html             ← Skills (SKILL.md)
+    │   ├── modulo-1-5.html             ← Design Systems (DESIGN.md)
+    │   └── modulo-1-6.html             ← Junior-Designer Mode
+    ├── trilha2-exemplos/               ← cor blue (T2)
+    │   ├── index.html
+    │   ├── modulo-2-1.html             ← Pitch Deck (guizang-ppt)
+    │   ├── modulo-2-2.html             ← Landing Page SaaS
+    │   ├── modulo-2-3.html             ← App Mobile Multi-tela
+    │   ├── modulo-2-4.html             ← Carrossel Social
+    │   ├── modulo-2-5.html             ← Dashboard / Tool UI
+    │   └── modulo-2-6.html             ← Crítica & Tweaks
+    └── trilha3-avancado/               ← cor purple (T3)
+        ├── index.html
+        ├── modulo-3-1.html             ← BYOK Proxy & Multi-modelo
+        ├── modulo-3-2.html             ← Agent Client Protocol (ACP) & adapters
+        ├── modulo-3-3.html             ← Brand-Spec Extraction Avançada
+        ├── modulo-3-4.html             ← Critique 5-dim como Loop
+        ├── modulo-3-5.html             ← Criando uma Skill Própria
+        └── modulo-3-6.html             ← Daemon, Sidecar IPC & Multi-namespace
 ```
 
-**Total:** 1 landing + 3 êÂ­ndices de trilha + 18 mêÂ³dulos = **22 pêÂ¡ginas HTML**
+**Total:** 1 landing + 3 índices de trilha + 18 módulos = **22 páginas HTML**
 
 ---
 
-## Trilha 1 ê¢â¬â Fundamentos (emerald)
+## Trilha 1 — Fundamentos (emerald)
 
-> **Objetivo:** Construir o modelo mental sêÂ³lido do OD. Ao final, o aluno entende **por que** o OD existe, **como** ele pensa, e **quais** sêÂ£o as peêÂ§as que se combinam.
+> **Objetivo:** Construir o modelo mental sólido do OD. Ao final, o aluno entende **por que** o OD existe, **como** ele pensa, e **quais** são as peças que se combinam.
 
-### MêÂ³dulo 1.1 êÂ· Por que Open Design existe
+### Módulo 1.1 · Por que Open Design existe
 
-**Resultado de aprendizagem:** O aluno consegue articular o problema que o OD resolve em 30 segundos, e diferenciêÂ¡-lo de Claude Design, Figma AI, V0.dev e ferramentas de "AI freestyle".
+**Resultado de aprendizagem:** O aluno consegue articular o problema que o OD resolve em 30 segundos, e diferenciá-lo de Claude Design, Figma AI, V0.dev e ferramentas de "AI freestyle".
 
-**TêÂ³picos (mêÂ­nimo 6):**
-1. **O viral do Claude Design (abril/2026)** ê¢â¬â o que ele provou e o que ele trava
-2. **O problema do "AI freestyle"** ê¢â¬â por que prompts longos nêÂ£o bastam
-3. **Anti-AI-slop como tese** ê¢â¬â o que conta como slop (gradiente roxo, emoji icons, mêÂ©tricas inventadas...)
-4. **Local-first como princêÂ­pio** ê¢â¬â daemon, sem nuvem obrigatêÂ³ria, BYOK em toda camada
-5. **A CLI que jêÂ¡ estêÂ¡ no laptop** ê¢â¬â agentes como motores plugêÂ¡veis, nêÂ£o como dependêÂªncia
-6. **Quatro ombros open-source** ê¢â¬â huashu-design, guizang-ppt, open-codesign, multica (linhagem)
-7. **ComparaêÂ§êÂ£o: Claude Design vs Open CoDesign vs Open Design** ê¢â¬â eixos de licenêÂ§a, deploy, runtime, skill
+**Tópicos (mínimo 6):**
+1. **O viral do Claude Design (abril/2026)** — o que ele provou e o que ele trava
+2. **O problema do "AI freestyle"** — por que prompts longos não bastam
+3. **Anti-AI-slop como tese** — o que conta como slop (gradiente roxo, emoji icons, métricas inventadas...)
+4. **Local-first como princípio** — daemon, sem nuvem obrigatória, BYOK em toda camada
+5. **A CLI que já está no laptop** — agentes como motores plugáveis, não como dependência
+6. **Quatro ombros open-source** — huashu-design, guizang-ppt, open-codesign, multica (linhagem)
+7. **Comparação: Claude Design vs Open CoDesign vs Open Design** — eixos de licença, deploy, runtime, skill
 
 **Fontes no repo:** `README.md`, `docs/spec.md`, `docs/references.md`
 
 ---
 
-### MêÂ³dulo 1.2 êÂ· Arquitetura mental do OD
+### Módulo 1.2 · Arquitetura mental do OD
 
-**Resultado de aprendizagem:** O aluno desenha de cabeêÂ§a o data-flow: chat ê¢â â skill picker ê¢â â design-system picker ê¢â â daemon ê¢â â CLI ê¢â â `<artifact>` ê¢â â iframe preview, e sabe onde cada peêÂ§a êÂ© editêÂ¡vel.
+**Resultado de aprendizagem:** O aluno desenha de cabeça o data-flow: chat → skill picker → design-system picker → daemon → CLI → `<artifact>` → iframe preview, e sabe onde cada peça é editável.
 
-**TêÂ³picos:**
-1. **As 5 peêÂ§as que se combinam** ê¢â¬â chat, skill, design system, agent CLI, iframe preview
-2. **As 3 topologias de deploy** ê¢â¬â A (totalmente local), B (Vercel + tunnel), C (browser-only API direct)
-3. **Daemon vs Web vs Desktop** ê¢â¬â quem êÂ© responsêÂ¡vel por o quêÂª
-4. **`<artifact>` parser e srcdoc iframe** ê¢â¬â o ciclo de render seguro
-5. **SQLite local: projetos, conversas, mensagens, abas, templates** ê¢â¬â `.od/app.sqlite`
-6. **ImportaêÂ§êÂ£o de ZIP do Claude Design** ê¢â¬â `POST /api/import/claude-design`
+**Tópicos:**
+1. **As 5 peças que se combinam** — chat, skill, design system, agent CLI, iframe preview
+2. **As 3 topologias de deploy** — A (totalmente local), B (Vercel + tunnel), C (browser-only API direct)
+3. **Daemon vs Web vs Desktop** — quem é responsável por o quê
+4. **`<artifact>` parser e srcdoc iframe** — o ciclo de render seguro
+5. **SQLite local: projetos, conversas, mensagens, abas, templates** — `.od/app.sqlite`
+6. **Importação de ZIP do Claude Design** — `POST /api/import/claude-design`
 
-**Fontes no repo:** `docs/architecture.md` êÂ§1-êÂ§3, `apps/daemon/src/server.ts`, `apps/web/src/artifacts/parser.ts`
+**Fontes no repo:** `docs/architecture.md` §1-§3, `apps/daemon/src/server.ts`, `apps/web/src/artifacts/parser.ts`
 
 ---
 
-### MêÂ³dulo 1.3 êÂ· O Stack de Prompts êÂ© o Produto
+### Módulo 1.3 · O Stack de Prompts é o Produto
 
-**Resultado de aprendizagem:** O aluno entende que **a UI nêÂ£o êÂ© o produto** ê¢â¬â o produto êÂ© a stack de prompts componêÂ­vel. Sabe ler `system.ts`, `discovery.ts`, `directions.ts` e modificar uma camada sem quebrar as outras.
+**Resultado de aprendizagem:** O aluno entende que **a UI não é o produto** — o produto é a stack de prompts componível. Sabe ler `system.ts`, `discovery.ts`, `directions.ts` e modificar uma camada sem quebrar as outras.
 
-**TêÂ³picos:**
-1. **As 6 camadas da stack** ê¢â¬â discovery + identity charter + DESIGN + SKILL + project metadata + skill side-files + (deck framework)
-2. **Por que componêÂ­vel** ê¢â¬â cada camada êÂ© um arquivo, cada arquivo êÂ© editêÂ¡vel
-3. **DISCOVERY directives ê¢â¬â RULES 1, 2, 3** ê¢â¬â turn 1 form ê¢â â turn 2 brand branch ê¢â â TodoWrite
-4. **Identity charter (OFFICIAL_DESIGNER_PROMPT)** ê¢â¬â anti-slop fixo, junior-pass
-5. **Pre-flight de side-files** ê¢â¬â auto-injeêÂ§êÂ£o de `assets/template.html` + `references/*.md`
-6. **Override hierarchy** ê¢â¬â discovery domina sobre identity; metadata adapta
+**Tópicos:**
+1. **As 6 camadas da stack** — discovery + identity charter + DESIGN + SKILL + project metadata + skill side-files + (deck framework)
+2. **Por que componível** — cada camada é um arquivo, cada arquivo é editável
+3. **DISCOVERY directives — RULES 1, 2, 3** — turn 1 form → turn 2 brand branch → TodoWrite
+4. **Identity charter (OFFICIAL_DESIGNER_PROMPT)** — anti-slop fixo, junior-pass
+5. **Pre-flight de side-files** — auto-injeção de `assets/template.html` + `references/*.md`
+6. **Override hierarchy** — discovery domina sobre identity; metadata adapta
 
 **Fontes no repo:** `packages/contracts/src/prompts/system.ts`, `packages/contracts/src/prompts/discovery.ts` (263 linhas), `packages/contracts/src/prompts/official-system.ts`
 
 ---
 
-### MêÂ³dulo 1.4 êÂ· Skills (SKILL.md) ê¢â¬â a unidade atêÂ´mica
+### Módulo 1.4 · Skills (SKILL.md) — a unidade atômica
 
-**Resultado de aprendizagem:** O aluno lêÂª uma SKILL.md e prevêÂª o comportamento do agente. Sabe a diferenêÂ§a entre skill base (Claude Code-compatêÂ­vel) e skill com extensêÂ£o `od:`.
+**Resultado de aprendizagem:** O aluno lê uma SKILL.md e prevê o comportamento do agente. Sabe a diferença entre skill base (Claude Code-compatível) e skill com extensão `od:`.
 
-**TêÂ³picos:**
-1. **ConvenêÂ§êÂ£o `SKILL.md` do Claude Code** ê¢â¬â frontmatter mêÂ­nimo (name, description, triggers)
-2. **Anatomia: `assets/` + `references/`** ê¢â¬â o que vai em cada um
-3. **ExtensêÂ£o `od:` no frontmatter** ê¢â¬â mode, platform, scenario, preview, design_system, default_for, featured
-4. **As 31 skills da box** ê¢â¬â taxonomia (prototype êâ deck êâ scenario)
-5. **Pre-flight reading enforcement** ê¢â¬â por que o agente lêÂª `template.html` antes de escrever CSS
-6. **Promessa de compatibilidade** ê¢â¬â uma skill OD roda em Claude Code puro, e vice-versa
-7. **Onde skills moram** ê¢â¬â `~/.claude/skills/`, `./skills/`, `./.claude/skills/` (escaneadas no boot)
+**Tópicos:**
+1. **Convenção `SKILL.md` do Claude Code** — frontmatter mínimo (name, description, triggers)
+2. **Anatomia: `assets/` + `references/`** — o que vai em cada um
+3. **Extensão `od:` no frontmatter** — mode, platform, scenario, preview, design_system, default_for, featured
+4. **As 31 skills da box** — taxonomia (prototype × deck × scenario)
+5. **Pre-flight reading enforcement** — por que o agente lê `template.html` antes de escrever CSS
+6. **Promessa de compatibilidade** — uma skill OD roda em Claude Code puro, e vice-versa
+7. **Onde skills moram** — `~/.claude/skills/`, `./skills/`, `./.claude/skills/` (escaneadas no boot)
 
 **Fontes no repo:** `docs/skills-protocol.md` (322 linhas), `skills/web-prototype/SKILL.md`, `skills/guizang-ppt/SKILL.md`, `apps/daemon/src/skills.ts`
 
 ---
 
-### MêÂ³dulo 1.5 êÂ· Design Systems (DESIGN.md) ê¢â¬â o vocabulêÂ¡rio visual
+### Módulo 1.5 · Design Systems (DESIGN.md) — o vocabulário visual
 
-**Resultado de aprendizagem:** O aluno escreve um `DESIGN.md` vêÂ¡lido para uma marca real, em OKLch, e sabe escolher quando usar um sistema do catêÂ¡logo vs. criar um novo.
+**Resultado de aprendizagem:** O aluno escreve um `DESIGN.md` válido para uma marca real, em OKLch, e sabe escolher quando usar um sistema do catálogo vs. criar um novo.
 
-**TêÂ³picos:**
-1. **O schema de 9 seêÂ§êÂµes** ê¢â¬â color, typography, spacing, layout, components, motion, voice, brand, anti-patterns
-2. **Por que OKLch e nêÂ£o HSL/HEX** ê¢â¬â uniformidade perceptual, Display P3, predictabilidade WCAG
-3. **Os 72 sistemas de produto** ê¢â¬â taxonomia (AI/LLM, dev tools, productivity, fintech, e-commerce, media, automotive)
-4. **Tokens compartilhados: `--bg`, `--surface`, `--fg`, `--muted`, `--border`, `--accent`** ê¢â¬â vêÂ­nculo no `:root`
-5. **Como o agente lêÂª DESIGN.md ao gerar** ê¢â¬â pruning de seêÂ§êÂµes via `design_system.sections`
-6. **Importar do upstream** ê¢â¬â `scripts/sync-design-systems.ts` puxando de `awesome-design-md`
-7. **Quando criar um sistema novo** ê¢â¬â vs. estender um existente
+**Tópicos:**
+1. **O schema de 9 seções** — color, typography, spacing, layout, components, motion, voice, brand, anti-patterns
+2. **Por que OKLch e não HSL/HEX** — uniformidade perceptual, Display P3, predictabilidade WCAG
+3. **Os 72 sistemas de produto** — taxonomia (AI/LLM, dev tools, productivity, fintech, e-commerce, media, automotive)
+4. **Tokens compartilhados: `--bg`, `--surface`, `--fg`, `--muted`, `--border`, `--accent`** — vínculo no `:root`
+5. **Como o agente lê DESIGN.md ao gerar** — pruning de seções via `design_system.sections`
+6. **Importar do upstream** — `scripts/sync-design-systems.ts` puxando de `awesome-design-md`
+7. **Quando criar um sistema novo** — vs. estender um existente
 
-**Fontes no repo:** `design-systems/README.md`, `design-systems/linear-app/DESIGN.md` (exemplo canêÂ´nico), `scripts/sync-design-systems.ts`. Externa: [evilmartians.com/chronicles/oklch-in-css](https://evilmartians.com/chronicles/oklch-in-css-why-quit-rgb-hsl)
-
----
-
-### MêÂ³dulo 1.6 êÂ· Junior-Designer Mode ê¢â¬â a filosofia que evita 80% dos retrabalhos
-
-**Resultado de aprendizagem:** O aluno aplica o protocolo de descoberta antes de qualquer pixel: question form ê¢â â branch de marca ê¢â â 5 direêÂ§êÂµes visuais ê¢â â TodoWrite ê¢â â execuêÂ§êÂ£o ê¢â â checklist P0 ê¢â â crêÂ­tica 5-dim.
-
-**TêÂ³picos:**
-1. **A heranêÂ§a do `huashu-design`** ê¢â¬â designer jêÂºnior simula sêÂªnior batendo perguntas
-2. **RULE 1: question form no turn 1** ê¢â¬â superfêÂ­cie, audiêÂªncia, tom, contexto de marca, escala
-3. **RULE 2 ê¢â¬â branch de marca** ê¢â¬â A (escolha direêÂ§êÂ£o), B (extraêÂ§êÂ£o de brand-spec), C (improvisar)
-4. **As 5 direêÂ§êÂµes visuais** ê¢â¬â Editorial Monocle, Modern Minimal, Tech Utility, Brutalist, Soft Warm
-5. **RULE 3: TodoWrite + live updates** ê¢â¬â plano visêÂ­vel, redirecionêÂ¡vel
-6. **P0/P1/P2 checklist** ê¢â¬â gate pre-emit
-7. **CrêÂ­tica 5-dim** ê¢â¬â Philosophy / Hierarchy / Execution / Specificity / Restraint
-8. **"Variations, not the answer"** ê¢â¬â 2-3 direêÂ§êÂµes diferenciadas quando o usuêÂ¡rio explora
-
-**Fontes no repo:** `packages/contracts/src/prompts/discovery.ts` (263 linhas ê¢â¬â leitura obrigatêÂ³ria), `packages/contracts/src/prompts/directions.ts` (284 linhas), `skills/critique/SKILL.md`, `skills/tweaks/SKILL.md`. Externa: [github.com/alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design)
+**Fontes no repo:** `design-systems/README.md`, `design-systems/linear-app/DESIGN.md` (exemplo canônico), `scripts/sync-design-systems.ts`. Externa: [evilmartians.com/chronicles/oklch-in-css](https://evilmartians.com/chronicles/oklch-in-css-why-quit-rgb-hsl)
 
 ---
 
-## Trilha 2 ê¢â¬â Exemplos de Uso (blue)
+### Módulo 1.6 · Junior-Designer Mode — a filosofia que evita 80% dos retrabalhos
 
-> **Objetivo:** Para cada formato real (deck, landing, mobile, carrossel, dashboard, crêÂ­tica), mostrar o fluxo completo: brief ê¢â â form ê¢â â direction ê¢â â todos ê¢â â artefato ê¢â â autocrêÂ­tica ê¢â â export.
+**Resultado de aprendizagem:** O aluno aplica o protocolo de descoberta antes de qualquer pixel: question form → branch de marca → 5 direções visuais → TodoWrite → execução → checklist P0 → crítica 5-dim.
 
-### MêÂ³dulo 2.1 êÂ· Pitch Deck com guizang-ppt
+**Tópicos:**
+1. **A herança do `huashu-design`** — designer júnior simula sênior batendo perguntas
+2. **RULE 1: question form no turn 1** — superfície, audiência, tom, contexto de marca, escala
+3. **RULE 2 — branch de marca** — A (escolha direção), B (extração de brand-spec), C (improvisar)
+4. **As 5 direções visuais** — Editorial Monocle, Modern Minimal, Tech Utility, Brutalist, Soft Warm
+5. **RULE 3: TodoWrite + live updates** — plano visível, redirecionável
+6. **P0/P1/P2 checklist** — gate pre-emit
+7. **Crítica 5-dim** — Philosophy / Hierarchy / Execution / Specificity / Restraint
+8. **"Variations, not the answer"** — 2-3 direções diferenciadas quando o usuário explora
+
+**Fontes no repo:** `packages/contracts/src/prompts/discovery.ts` (263 linhas — leitura obrigatória), `packages/contracts/src/prompts/directions.ts` (284 linhas), `skills/critique/SKILL.md`, `skills/tweaks/SKILL.md`. Externa: [github.com/alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design)
+
+---
+
+## Trilha 2 — Exemplos de Uso (blue)
+
+> **Objetivo:** Para cada formato real (deck, landing, mobile, carrossel, dashboard, crítica), mostrar o fluxo completo: brief → form → direction → todos → artefato → autocrítica → export.
+
+### Módulo 2.1 · Pitch Deck com guizang-ppt
 
 **Resultado de aprendizagem:** O aluno gera um pitch deck rodada-seed estilo Monocle/FT em ~10 minutos. Domina theme rhythm, slide counter, escala-fit-tela.
 
-**TêÂ³picos:**
-1. **Por que o `guizang-ppt-skill` êÂ© default para deck** ê¢â¬â magazine-style web PPT
+**Tópicos:**
+1. **Por que o `guizang-ppt-skill` é default para deck** — magazine-style web PPT
 2. **A estrutura: `assets/template.html` + `references/{themes,layouts,components,checklist}.md`**
-3. **WebGL hero backgrounds ê¢â¬â quando usar e quando evitar**
+3. **WebGL hero backgrounds — quando usar e quando evitar**
 4. **Theme rhythm: nunca 3+ slides do mesmo tema seguidos**
-5. **Slide counter, navegaêÂ§êÂ£o, persistêÂªncia em localStorage**
-6. **Export: HTML êÂºnico + PDF (impressêÂ£o deck-aware)**
-7. **Speaker notes ê¢â¬â quando incluir e como o agente decide**
+5. **Slide counter, navegação, persistência em localStorage**
+6. **Export: HTML único + PDF (impressão deck-aware)**
+7. **Speaker notes — quando incluir e como o agente decide**
 
-**Hands-on:** Brief = "10 slides para apresentar um SaaS de gestêÂ£o financeira para investidores anjo brasileiros". Output esperado: HTML rodêÂ¡vel, PDF imprimêÂ­vel, speaker notes.
+**Hands-on:** Brief = "10 slides para apresentar um SaaS de gestão financeira para investidores anjo brasileiros". Output esperado: HTML rodável, PDF imprimível, speaker notes.
 
 **Fontes no repo:** `skills/guizang-ppt/SKILL.md`, `skills/guizang-ppt/assets/template.html`, `skills/guizang-ppt/references/checklist.md`, `templates/deck-framework.html`
 
 ---
 
-### MêÂ³dulo 2.2 êÂ· Landing Page SaaS
+### Módulo 2.2 · Landing Page SaaS
 
-**Resultado de aprendizagem:** O aluno gera uma landing com hero/features/pricing/CTA usando direêÂ§êÂ£o visual coerente com a marca.
+**Resultado de aprendizagem:** O aluno gera uma landing com hero/features/pricing/CTA usando direção visual coerente com a marca.
 
-**TêÂ³picos:**
-1. **`saas-landing` skill ê¢â¬â anatomia**
-2. **As 8 seêÂ§êÂµes da `references/layouts.md`** ê¢â¬â hero, features, pricing, social proof, testimonials, FAQ, CTA, footer
-3. **RêÂ­tmo padrêÂ£o: hero ê¢â â 3 features ê¢â â social proof ê¢â â pricing ê¢â â CTA**
-4. **One decisive flourish** ê¢â¬â uma imagem real, um pull-quote, ou uma animaêÂ§êÂ£o de carga (escolher uma)
-5. **Pricing table ê¢â¬â 3 colunas, "highlight da do meio"**
-6. **Trust signals honestos vs. invented metrics** ê¢â¬â como o agente lida quando nêÂ£o tem nêÂºmeros reais
+**Tópicos:**
+1. **`saas-landing` skill — anatomia**
+2. **As 8 seções da `references/layouts.md`** — hero, features, pricing, social proof, testimonials, FAQ, CTA, footer
+3. **Rítmo padrão: hero → 3 features → social proof → pricing → CTA**
+4. **One decisive flourish** — uma imagem real, um pull-quote, ou uma animação de carga (escolher uma)
+5. **Pricing table — 3 colunas, "highlight da do meio"**
+6. **Trust signals honestos vs. invented metrics** — como o agente lida quando não tem números reais
 7. **Responsividade: viewport, breakpoints, touch targets**
 
-**Hands-on:** Brief = "landing para um curso online de CyberseguranêÂ§a para devs". Output: index.html responsivo + pricing/3 planos + FAQ acordeêÂ£o.
+**Hands-on:** Brief = "landing para um curso online de Cybersegurança para devs". Output: index.html responsivo + pricing/3 planos + FAQ acordeão.
 
 **Fontes no repo:** `skills/saas-landing/SKILL.md`, `skills/saas-landing/references/layouts.md`
 
 ---
 
-### MêÂ³dulo 2.3 êÂ· App Mobile Multi-tela
+### Módulo 2.3 · App Mobile Multi-tela
 
-**Resultado de aprendizagem:** O aluno produz protêÂ³tipo mobile pixel-accurate (iPhone 15 Pro Dynamic Island), com 3+ telas usando frames compartilhados.
+**Resultado de aprendizagem:** O aluno produz protótipo mobile pixel-accurate (iPhone 15 Pro Dynamic Island), com 3+ telas usando frames compartilhados.
 
-**TêÂ³picos:**
-1. **`mobile-app` vs `mobile-onboarding` vs `gamified-app`** ê¢â¬â quando cada um
-2. **Os 5 frames compartilhados em `/frames/`** ê¢â¬â iphone-15-pro, android-pixel, ipad-pro, macbook, browser-chrome
-3. **PadrêÂ£o multi-tela com `?screen=ê¢â¬Â¦`** ê¢â¬â gallery `index.html` + `screens/*.html`
-4. **Status bar SVGs, Dynamic Island, home indicator** ê¢â¬â pixel-accurate
+**Tópicos:**
+1. **`mobile-app` vs `mobile-onboarding` vs `gamified-app`** — quando cada um
+2. **Os 5 frames compartilhados em `/frames/`** — iphone-15-pro, android-pixel, ipad-pro, macbook, browser-chrome
+3. **Padrão multi-tela com `?screen=…`** — gallery `index.html` + `screens/*.html`
+4. **Status bar SVGs, Dynamic Island, home indicator** — pixel-accurate
 5. **44px hit targets, safe-area insets**
-6. **Por que NêÆO redesenhar um celular do zero**
-7. **AnimaêÂ§êÂµes entre telas (CSS keyframes ou Framer-style)**
+6. **Por que NÃO redesenhar um celular do zero**
+7. **Animações entre telas (CSS keyframes ou Framer-style)**
 
-**Hands-on:** Brief = "app mobile de meditaêÂ§êÂ£o ê¢â¬â splash, onboarding (3 slides), home com cards de prêÂ¡ticas, player de êÂ¡udio". Output: 5 telas embed em iPhone frame, êÂ­ndice gallery.
+**Hands-on:** Brief = "app mobile de meditação — splash, onboarding (3 slides), home com cards de práticas, player de áudio". Output: 5 telas embed em iPhone frame, índice gallery.
 
 **Fontes no repo:** `skills/mobile-app/`, `skills/mobile-onboarding/`, `apps/web/public/frames/iphone-15-pro.html`, `assets/frames/*.html`
 
 ---
 
-### MêÂ³dulo 2.4 êÂ· Carrossel Social
+### Módulo 2.4 · Carrossel Social
 
-**Resultado de aprendizagem:** O aluno cria carrossel 1080êâ1080 de 3-7 cards com narrativa contêÂ­nua (nêÂ£o cards isolados).
+**Resultado de aprendizagem:** O aluno cria carrossel 1080×1080 de 3-7 cards com narrativa contínua (não cards isolados).
 
-**TêÂ³picos:**
-1. **`social-carousel` skill ê¢â¬â quando 1:1 vs 9:16 vs 4:5**
-2. **A regra da continuidade visual** ê¢â¬â headlines que se conectam entre cards
+**Tópicos:**
+1. **`social-carousel` skill — quando 1:1 vs 9:16 vs 4:5**
+2. **A regra da continuidade visual** — headlines que se conectam entre cards
 3. **Card 1 (hook), 2-N (proof/story), N (CTA/loop)**
-4. **Loop affordance ê¢â¬â o êÂºltimo card sugerindo voltar ao primeiro**
-5. **Tipografia display em cards quadrados** ê¢â¬â escala mêÂ­nima, contraste
-6. **Brand mark: posiêÂ§êÂ£o, tamanho, recorrêÂªncia**
+4. **Loop affordance — o último card sugerindo voltar ao primeiro**
+5. **Tipografia display em cards quadrados** — escala mínima, contraste
+6. **Brand mark: posição, tamanho, recorrência**
 7. **Export: PNG por card via Playwright (workflow imkt4 ou puppeteer)**
 
-**Hands-on:** Brief = "carrossel de 5 cards explicando o que êÂ© OKLch para designers brasileiros". Output: 5 cards encadeados, headline contêÂ­nua, brand mark.
+**Hands-on:** Brief = "carrossel de 5 cards explicando o que é OKLch para designers brasileiros". Output: 5 cards encadeados, headline contínua, brand mark.
 
 **Fontes no repo:** `skills/social-carousel/SKILL.md`, `skills/social-carousel/assets/template.html`
 
 ---
 
-### MêÂ³dulo 2.5 êÂ· Dashboard / Tool UI
+### Módulo 2.5 · Dashboard / Tool UI
 
-**Resultado de aprendizagem:** O aluno gera dashboard denso (KPIs + chart + tabela + sidebar) onde **densidade êÂ© feature**, nêÂ£o bug.
+**Resultado de aprendizagem:** O aluno gera dashboard denso (KPIs + chart + tabela + sidebar) onde **densidade é feature**, não bug.
 
-**TêÂ³picos:**
-1. **`dashboard` skill ê¢â¬â premissa de density-first**
+**Tópicos:**
+1. **`dashboard` skill — premissa de density-first**
 2. **Sidebar fixa + canvas central + right rail (opcional)**
-3. **Numerais tabulares (mono digits) ê¢â¬â por que e como**
+3. **Numerais tabulares (mono digits) — por que e como**
 4. **KPIs: hierarquia visual, sparklines, deltas com sinal**
 5. **Tabela com tipografia tabular, hover row, sticky header**
 6. **Chart: SVG inline > biblioteca pesada (escolha do agente)**
-7. **Sem decoraêÂ§êÂ£o: shadows, gradients e rounded sêÂ£o inimigos aqui**
-8. **`dating-web` como caso editorial dentro de dashboard** ê¢â¬â quando densidade encontra editorial
+7. **Sem decoração: shadows, gradients e rounded são inimigos aqui**
+8. **`dating-web` como caso editorial dentro de dashboard** — quando densidade encontra editorial
 
-**Hands-on:** Brief = "dashboard de mêÂ©tricas de uma startup B2B SaaS ê¢â¬â MRR, churn, NPS, top 10 contas". Output: index.html denso, dark mode, real-data feel.
+**Hands-on:** Brief = "dashboard de métricas de uma startup B2B SaaS — MRR, churn, NPS, top 10 contas". Output: index.html denso, dark mode, real-data feel.
 
 **Fontes no repo:** `skills/dashboard/`, `skills/dating-web/` (case especial)
 
 ---
 
-### MêÂ³dulo 2.6 êÂ· CrêÂ­tica & Tweaks ê¢â¬â fechando o loop
+### Módulo 2.6 · Crítica & Tweaks — fechando o loop
 
-**Resultado de aprendizagem:** O aluno usa `critique` skill para auditar artefatos prêÂ³prios, e `tweaks` skill para ajustes finos guiados pelo modelo.
+**Resultado de aprendizagem:** O aluno usa `critique` skill para auditar artefatos próprios, e `tweaks` skill para ajustes finos guiados pelo modelo.
 
-**TêÂ³picos:**
-1. **Quando rodar `critique` skill** ê¢â¬â depois do primeiro draft, antes do export
-2. **As 5 dimensêÂµes pontuadas 0-10** ê¢â¬â Philosophy, Visual Hierarchy, Detail, Functionality, Innovation
-3. **Output: relatêÂ³rio HTML com radar chart + Keep/Fix/Quick-wins**
-4. **`tweaks` skill ê¢â¬â painel de tweaks emitido pelo modelo**
-5. **Quando o modelo decide o que tweakar** ê¢â¬â sliders por hue, spacing, font-scale, opacity
-6. **`POST /api/artifacts/lint` ê¢â¬â checagem estrutural** (broken `<artifact>`, missing side-files, palette tokens velhos)
-7. **IteraêÂ§êÂ£o: 2 passes êÂ© normal, mais que 3 êÂ© sinal de brief errado**
+**Tópicos:**
+1. **Quando rodar `critique` skill** — depois do primeiro draft, antes do export
+2. **As 5 dimensões pontuadas 0-10** — Philosophy, Visual Hierarchy, Detail, Functionality, Innovation
+3. **Output: relatório HTML com radar chart + Keep/Fix/Quick-wins**
+4. **`tweaks` skill — painel de tweaks emitido pelo modelo**
+5. **Quando o modelo decide o que tweakar** — sliders por hue, spacing, font-scale, opacity
+6. **`POST /api/artifacts/lint` — checagem estrutural** (broken `<artifact>`, missing side-files, palette tokens velhos)
+7. **Iteração: 2 passes é normal, mais que 3 é sinal de brief errado**
 
-**Hands-on:** Pegar um artefato gerado nos mêÂ³dulos 2.1-2.5 e rodar `critique`. Aplicar Quick-wins. Re-pontuar.
+**Hands-on:** Pegar um artefato gerado nos módulos 2.1-2.5 e rodar `critique`. Aplicar Quick-wins. Re-pontuar.
 
 **Fontes no repo:** `skills/critique/SKILL.md`, `skills/tweaks/SKILL.md`, `apps/daemon/src/server.ts` (`/api/artifacts/lint`)
 
 ---
 
-## Trilha 3 ê¢â¬â TêÂ©cnicas AvanêÂ§adas (purple)
+## Trilha 3 — Técnicas Avançadas (purple)
 
-> **Objetivo:** Power-user e extensibilidade. Ao final, o aluno troca providers, escreve skills prêÂ³prias, integra com outros sistemas, e entende a engenharia do daemon.
+> **Objetivo:** Power-user e extensibilidade. Ao final, o aluno troca providers, escreve skills próprias, integra com outros sistemas, e entende a engenharia do daemon.
 
-### MêÂ³dulo 3.1 êÂ· BYOK Proxy & Multi-modelo
+### Módulo 3.1 · BYOK Proxy & Multi-modelo
 
-**Resultado de aprendizagem:** O aluno troca o motor de design entre Claude Code, Codex, Ollama local, MiMo, DeepSeek, OpenRouter, vLLM auto-hospedado ê¢â¬â sabendo o trade-off de cada.
+**Resultado de aprendizagem:** O aluno troca o motor de design entre Claude Code, Codex, Ollama local, MiMo, DeepSeek, OpenRouter, vLLM auto-hospedado — sabendo o trade-off de cada.
 
-**TêÂ³picos:**
-1. **`POST /api/proxy/stream` ê¢â¬â anatomia** ê¢â¬â `{ baseUrl, apiKey, model, messages }` ê¢â â SSE pass-through
-2. **Por que SSRF guard** ê¢â¬â bloqueio de loopback / link-local / RFC1918
-3. **Compatibilidade OpenAI ê¢â¬â o padrêÂ£o de fato** ê¢â¬â `/v1/chat/completions`
-4. **MiMo (Xiaomi), DeepSeek, Groq, OpenRouter ê¢â¬â preset com `KNOWN_PROVIDERS`**
-5. **Ollama local ê¢â¬â `http://localhost:11434/v1` + qual modelo escolher** (qwen2.5-coder:32b > generalistas para HTML)
-6. **Tool_choice: 'none' para MiMo ê¢â¬â por que (schema malcomportado em geraêÂ§êÂ£o free-form)**
-7. **Quando usar BYOK proxy vs CLI agent ê¢â¬â trade-off de skills do Claude Code**
+**Tópicos:**
+1. **`POST /api/proxy/stream` — anatomia** — `{ baseUrl, apiKey, model, messages }` → SSE pass-through
+2. **Por que SSRF guard** — bloqueio de loopback / link-local / RFC1918
+3. **Compatibilidade OpenAI — o padrão de fato** — `/v1/chat/completions`
+4. **MiMo (Xiaomi), DeepSeek, Groq, OpenRouter — preset com `KNOWN_PROVIDERS`**
+5. **Ollama local — `http://localhost:11434/v1` + qual modelo escolher** (qwen2.5-coder:32b > generalistas para HTML)
+6. **Tool_choice: 'none' para MiMo — por que (schema malcomportado em geração free-form)**
+7. **Quando usar BYOK proxy vs CLI agent — trade-off de skills do Claude Code**
 
-**Hands-on:** Trocar de Claude Code para Ollama local na mesma sessêÂ£o; comparar qualidade de output do mesmo brief.
+**Hands-on:** Trocar de Claude Code para Ollama local na mesma sessão; comparar qualidade de output do mesmo brief.
 
 **Fontes no repo:** `apps/daemon/src/server.ts` (`/api/proxy/stream`), `apps/web/src/state/config.ts` (`KNOWN_PROVIDERS`), `apps/daemon/src/agents.ts`
 
 ---
 
-### MêÂ³dulo 3.2 êÂ· Agent Client Protocol (ACP) & adapters
+### Módulo 3.2 · Agent Client Protocol (ACP) & adapters
 
-**Resultado de aprendizagem:** O aluno entende o ACP (JSON-RPC stdio bidirecional, "LSP para coding agents"), reconhece as 6 famêÂ­lias de stream format, e adiciona um adapter novo.
+**Resultado de aprendizagem:** O aluno entende o ACP (JSON-RPC stdio bidirecional, "LSP para coding agents"), reconhece as 6 famílias de stream format, e adiciona um adapter novo.
 
-**TêÂ³picos:**
-1. **O que êÂ© ACP ê¢â¬â JSON-RPC 2.0 sobre stdio, bidirecional simêÂ©trico** ([agentclientprotocol.com](https://agentclientprotocol.com))
-2. **Por que stdio (nêÂ£o HTTP)** ê¢â¬â process isolation, language independence, sem porta
-3. **Os 11 CLIs suportados ê¢â¬â taxonomia por stream format** ê¢â¬â `claude-stream-json`, `copilot-stream-json`, `json-event-stream` (Codex/Gemini/OpenCode/Cursor), `acp-json-rpc` (Hermes/Kimi/Kiro), `pi-rpc`, `plain` (Qwen)
-4. **DetecêÂ§êÂ£o automêÂ¡tica no boot ê¢â¬â `PATH` scan**
-5. **Por-CLI argv builders & promptViaStdin** ê¢â¬â Windows-friendly fallbacks
-6. **`AGENT_DEFS` em `apps/daemon/src/agents.ts` ê¢â¬â anatomia**
-7. **Como adicionar um novo CLI ê¢â¬â uma entrada + um eventParser**
+**Tópicos:**
+1. **O que é ACP — JSON-RPC 2.0 sobre stdio, bidirecional simétrico** ([agentclientprotocol.com](https://agentclientprotocol.com))
+2. **Por que stdio (não HTTP)** — process isolation, language independence, sem porta
+3. **Os 11 CLIs suportados — taxonomia por stream format** — `claude-stream-json`, `copilot-stream-json`, `json-event-stream` (Codex/Gemini/OpenCode/Cursor), `acp-json-rpc` (Hermes/Kimi/Kiro), `pi-rpc`, `plain` (Qwen)
+4. **Detecção automática no boot — `PATH` scan**
+5. **Por-CLI argv builders & promptViaStdin** — Windows-friendly fallbacks
+6. **`AGENT_DEFS` em `apps/daemon/src/agents.ts` — anatomia**
+7. **Como adicionar um novo CLI — uma entrada + um eventParser**
 
 **Hands-on:** Adicionar um adapter "fake" (mock CLI que responde com texto fixo) ao `AGENT_DEFS` e ver aparecer no picker.
 
@@ -321,19 +321,19 @@ O usuêÂ¡rio pediu um curso profundo sobre OD em **3 trilhas** (Fundamentos 
 
 ---
 
-### MêÂ³dulo 3.3 êÂ· Brand-Spec Extraction AvanêÂ§ada
+### Módulo 3.3 · Brand-Spec Extraction Avançada
 
 **Resultado de aprendizagem:** O aluno extrai um sistema visual de uma URL/screenshot que o cliente forneceu, sem inventar cores. Domina o protocolo de 5 passos.
 
-**TêÂ³picos:**
+**Tópicos:**
 1. **O problema: agente alucinando hex codes**
-2. **Os 5 passos do protocolo** ê¢â¬â Locate êÂ· Download êÂ· grep hex êÂ· Codify êÂ· Vocalise
+2. **Os 5 passos do protocolo** — Locate · Download · grep hex · Codify · Vocalise
 3. **Locate: WebFetch em `/brand`, `/press`, `/about`**
-4. **Download: CSS, brand-guide PDF, screenshots ê¢â¬â qualquer artefato**
-5. **`grep -E '#[0-9a-fA-F]{3,8}'` no CSS ê¢â¬â extraêÂ§êÂ£o mecêÂ¢nica**
+4. **Download: CSS, brand-guide PDF, screenshots — qualquer artefato**
+5. **`grep -E '#[0-9a-fA-F]{3,8}'` no CSS — extração mecânica**
 6. **Codify: `brand-spec.md` com 6 tokens em OKLch + 3 font stacks + 3-5 posture rules**
-7. **Vocalise: declarar o sistema em uma frase** ê¢â¬â "warm cream background, single rust accent at oklch(58% 0.15 35), Newsreader display + system body"
-8. **Quando converter HEX existente para OKLch ê¢â¬â preservar `L` perceptual**
+7. **Vocalise: declarar o sistema em uma frase** — "warm cream background, single rust accent at oklch(58% 0.15 35), Newsreader display + system body"
+8. **Quando converter HEX existente para OKLch — preservar `L` perceptual**
 
 **Hands-on:** Extrair brand-spec de uma URL (ex: stripe.com, vercel.com) usando o protocolo. Comparar com `design-systems/stripe/DESIGN.md` do repo.
 
@@ -341,18 +341,18 @@ O usuêÂ¡rio pediu um curso profundo sobre OD em **3 trilhas** (Fundamentos 
 
 ---
 
-### MêÂ³dulo 3.4 êÂ· Critique 5-dim como Loop ê¢â¬â auto-crêÂ­tica integrada
+### Módulo 3.4 · Critique 5-dim como Loop — auto-crítica integrada
 
-**Resultado de aprendizagem:** O aluno entende a crêÂ­tica nêÂ£o como ferramenta avulsa, mas como **gate pre-emit** rodado pelo agente em todo turn.
+**Resultado de aprendizagem:** O aluno entende a crítica não como ferramenta avulsa, mas como **gate pre-emit** rodado pelo agente em todo turn.
 
-**TêÂ³picos:**
-1. **A diferenêÂ§a entre `skills/critique/` (manual) e a crêÂ­tica embutida no `discovery.ts`** (automêÂ¡tica)
-2. **As 5 dimensêÂµes ê¢â¬â definiêÂ§êÂ£o operacional precisa** ê¢â¬â Philosophy, Hierarchy, Execution, Specificity, Restraint
-3. **Score 0-10 vs. 1-5 ê¢â¬â quando usar qual escala**
-4. **O gate "anything < 3/5 êÂ© regressêÂ£o"**
+**Tópicos:**
+1. **A diferença entre `skills/critique/` (manual) e a crítica embutida no `discovery.ts`** (automática)
+2. **As 5 dimensões — definição operacional precisa** — Philosophy, Hierarchy, Execution, Specificity, Restraint
+3. **Score 0-10 vs. 1-5 — quando usar qual escala**
+4. **O gate "anything < 3/5 é regressão"**
 5. **Loop de 2 passes como norma**
-6. **IntegraêÂ§êÂ£o com `POST /api/artifacts/lint`** ê¢â¬â findings reais alimentam a prêÂ³xima rodada
-7. **Como aumentar/reduzir a barra por skill** ê¢â¬â `references/checklist.md` por skill (P0 hard gate)
+6. **Integração com `POST /api/artifacts/lint`** — findings reais alimentam a próxima rodada
+7. **Como aumentar/reduzir a barra por skill** — `references/checklist.md` por skill (P0 hard gate)
 8. **A "anti-AI-slop blacklist" como Specificity check**
 
 **Hands-on:** Configurar uma skill custom com critique mais agressivo (P0 inclui "no rounded cards"). Rodar e ver o agente refazer.
@@ -361,41 +361,41 @@ O usuêÂ¡rio pediu um curso profundo sobre OD em **3 trilhas** (Fundamentos 
 
 ---
 
-### MêÂ³dulo 3.5 êÂ· Criando uma Skill PrêÂ³pria
+### Módulo 3.5 · Criando uma Skill Própria
 
 **Resultado de aprendizagem:** O aluno escreve uma skill end-to-end (`SKILL.md` + `assets/template.html` + `references/{layouts,checklist}.md`), instala, e o agente a usa.
 
-**TêÂ³picos:**
+**Tópicos:**
 1. **Quando criar uma skill nova vs. estender uma existente**
-2. **O template de pasta** ê¢â¬â `<skill-name>/{SKILL.md, assets/, references/}`
-3. **Frontmatter passo a passo** ê¢â¬â name, description, triggers (com palavras-chave em vêÂ¡rios idiomas), `od:` extensions
-4. **`assets/template.html` ê¢â¬â boas prêÂ¡ticas de seed** ê¢â¬â tokens em `:root`, comentêÂ¡rios por seêÂ§êÂ£o
-5. **`references/layouts.md` ê¢â¬â por que paste-ready importa**
-6. **`references/checklist.md` ê¢â¬â escrevendo P0 que vale a pena**
-7. **`example_prompt` no frontmatter ê¢â¬â UX do picker**
-8. **Onde instalar para testar ê¢â¬â `~/.claude/skills/<nome>/`**
-9. **Restart do daemon e apariêÂ§êÂ£o no picker**
+2. **O template de pasta** — `<skill-name>/{SKILL.md, assets/, references/}`
+3. **Frontmatter passo a passo** — name, description, triggers (com palavras-chave em vários idiomas), `od:` extensions
+4. **`assets/template.html` — boas práticas de seed** — tokens em `:root`, comentários por seção
+5. **`references/layouts.md` — por que paste-ready importa**
+6. **`references/checklist.md` — escrevendo P0 que vale a pena**
+7. **`example_prompt` no frontmatter — UX do picker**
+8. **Onde instalar para testar — `~/.claude/skills/<nome>/`**
+9. **Restart do daemon e aparição no picker**
 10. **Submeter ao upstream open-design (PR pattern)**
 
-**Hands-on:** Criar uma skill `landing-curso` especêÂ­fica para landings de cursos online no estilo ARCKHÉ. Tornar default para cenêÂ¡rio "education". Testar.
+**Hands-on:** Criar uma skill `landing-curso` específica para landings de cursos online no estilo ARCKHÉ AI. Tornar default para cenário "education". Testar.
 
-**Fontes no repo:** `docs/skills-protocol.md`, `skills/web-prototype/` (template referêÂªncia), `skills/dating-web/` (case complexo). Externa: [Claude Code Skills convention](https://docs.anthropic.com/en/docs/claude-code/skills)
+**Fontes no repo:** `docs/skills-protocol.md`, `skills/web-prototype/` (template referência), `skills/dating-web/` (case complexo). Externa: [Claude Code Skills convention](https://docs.anthropic.com/en/docs/claude-code/skills)
 
 ---
 
-### MêÂ³dulo 3.6 êÂ· Daemon, Sidecar IPC & Multi-namespace
+### Módulo 3.6 · Daemon, Sidecar IPC & Multi-namespace
 
-**Resultado de aprendizagem:** O aluno entende a engenharia do daemon, opera mêÂºltiplos namespaces em paralelo (Playwright + dev + projetos reais), e debuga via inspect tools.
+**Resultado de aprendizagem:** O aluno entende a engenharia do daemon, opera múltiplos namespaces em paralelo (Playwright + dev + projetos reais), e debuga via inspect tools.
 
-**TêÂ³picos:**
-1. **`pnpm tools-dev` ê¢â¬â o êÂºnico entrypoint de lifecycle** ê¢â¬â start/stop/run/status/logs/inspect/check
-2. **Stamps tipados de 5 campos** ê¢â¬â `app êÂ· mode êÂ· namespace êÂ· ipc êÂ· source`
-3. **Sidecar IPC em `/tmp/open-design/ipc/<namespace>/<app>.sock`** ê¢â¬â STATUS, EVAL, SCREENSHOT, CONSOLE, CLICK, SHUTDOWN
-4. **`OD_DATA_DIR` e `--namespace` ê¢â¬â isolamento de êÂ¡rvore `.od/`**
-5. **Por que namespaces ê¢â¬â Playwright, beta, projetos reais sem colisêÂ£o de SQLite**
-6. **`tools-dev inspect desktop screenshot` ê¢â¬â automaêÂ§êÂ£o E2E sem harness prêÂ³prio**
-7. **`apps/desktop` Electron shell ê¢â¬â discovery de URL via IPC, sem adivinhar porta**
-8. **`packages/sidecar-proto` vs `packages/sidecar` vs `packages/platform` ê¢â¬â separaêÂ§êÂ£o genêÂ©rico/especêÂ­fico**
+**Tópicos:**
+1. **`pnpm tools-dev` — o único entrypoint de lifecycle** — start/stop/run/status/logs/inspect/check
+2. **Stamps tipados de 5 campos** — `app · mode · namespace · ipc · source`
+3. **Sidecar IPC em `/tmp/open-design/ipc/<namespace>/<app>.sock`** — STATUS, EVAL, SCREENSHOT, CONSOLE, CLICK, SHUTDOWN
+4. **`OD_DATA_DIR` e `--namespace` — isolamento de árvore `.od/`**
+5. **Por que namespaces — Playwright, beta, projetos reais sem colisão de SQLite**
+6. **`tools-dev inspect desktop screenshot` — automação E2E sem harness próprio**
+7. **`apps/desktop` Electron shell — discovery de URL via IPC, sem adivinhar porta**
+8. **`packages/sidecar-proto` vs `packages/sidecar` vs `packages/platform` — separação genérico/específico**
 9. **Logs estruturados em `.tmp/tools-dev/<namespace>/logs/`**
 10. **Debug: `pnpm tools-dev logs --namespace <name> --json`**
 
@@ -405,54 +405,54 @@ O usuêÂ¡rio pediu um curso profundo sobre OD em **3 trilhas** (Fundamentos 
 
 ---
 
-## Estrutura por PêÂ¡gina (formato ARCKHÉ AI)
+## Estrutura por Página (formato ARCKHÉ AI.CLUB)
 
 ### Landing (`index.html`)
 - Hero com pitch do curso (1 frase + 3 bullets)
-- 3 cards de trilha (cores emerald/blue/purple), cada um clicêÂ¡vel
-- SeêÂ§êÂ£o "Para quem êÂ©" (designers, engineers, hêÂ­bridos)
-- SeêÂ§êÂ£o "PrêÂ©-requisitos" (curiosidade + qualquer terminal)
-- Footer com link ARCKHÉ AI e GitHub do open-design
+- 3 cards de trilha (cores emerald/blue/purple), cada um clicável
+- Seção "Para quem é" (designers, engineers, híbridos)
+- Seção "Pré-requisitos" (curiosidade + qualquer terminal)
+- Footer com link ARCKHÉ AI.CLUB e GitHub do open-design
 
 ### Index de cada trilha (`trilhaN/index.html`)
 - Header com nome da trilha + progresso visual
-- 6 cards de mêÂ³dulo, cada um com:
-  - TêÂ­tulo numerado (1.1, 1.2, ...)
+- 6 cards de módulo, cada um com:
+  - Título numerado (1.1, 1.2, ...)
   - Resumo em 1 linha
-  - Lista expansêÂ­vel de têÂ³picos (mêÂ­nimo 6 por mêÂ³dulo)
-  - BotêÂ£o **"Ver Completo"** apontando para `modulo-N-N.html`
-- Light mode CSS completo (obrigatêÂ³rio)
+  - Lista expansível de tópicos (mínimo 6 por módulo)
+  - Botão **"Ver Completo"** apontando para `modulo-N-N.html`
+- Light mode CSS completo (obrigatório)
 
-### PêÂ¡gina de mêÂ³dulo (`modulo-N-N.html`)
-- TêÂ­tulo `text-2xl font-bold`
+### Página de módulo (`modulo-N-N.html`)
+- Título `text-2xl font-bold`
 - Resultado de aprendizagem (callout)
-- 6+ têÂ³picos expansêÂ­veis, cada um com 3 seêÂ§êÂµes:
-  - **O que êÂ©** (definiêÂ§êÂ£o clara)
+- 6+ tópicos expansíveis, cada um com 3 seções:
+  - **O que é** (definição clara)
   - **Por que aprender** (justificativa)
   - **Conceitos-chave** (lista bulletada)
-- Bloco "Hands-on" (quando aplicêÂ¡vel) ê¢â¬â comando real para rodar
+- Bloco "Hands-on" (quando aplicável) — comando real para rodar
 - Bloco "Fontes" (paths no repo + URLs externas)
-- BotêÂµes `justify-start`, ARCKHÉ AI link com `text-sky-400`
-- Number-circle indicator nos têÂ³picos (NUNCA setas)
+- Botões `justify-start`, ARCKHÉ AI.CLUB link com `text-sky-400`
+- Number-circle indicator nos tópicos (NUNCA setas)
 
 ---
 
-## VerificaêÂ§êÂ£o (como testar end-to-end)
+## Verificação (como testar end-to-end)
 
-1. **Compliance ARCKHÉ AI** ê¢â¬â rodar a skill `revisar-curso` em cada pêÂ¡gina gerada. Cada item do checklist deve passar.
-2. **Open Browser Test** ê¢â¬â abrir `arckhe-curso-od/index.html` localmente:
-   - Theme toggle funciona em todas as pêÂ¡ginas
+1. **Compliance ARCKHÉ AI.CLUB** — rodar a skill `revisar-curso` em cada página gerada. Cada item do checklist deve passar.
+2. **Open Browser Test** — abrir `curso-od/index.html` localmente:
+   - Theme toggle funciona em todas as páginas
    - Cores corretas por trilha (emerald/blue/purple)
    - Light mode CSS completo (sem gradientes em fundo claro)
-   - ARCKHÉ AI link presente em todas
-3. **NavegaêÂ§êÂ£o** ê¢â¬â clicar em qualquer card de trilha ê¢â â ver index ê¢â â clicar em qualquer mêÂ³dulo ê¢â â ver pêÂ¡gina completa ê¢â â voltar
-4. **TêÂ³picos** ê¢â¬â todo mêÂ³dulo tem **mêÂ­nimo 6 têÂ³picos**, cada um com **3 seêÂ§êÂµes** (O que êÂ© / Por que / Conceitos-chave)
-5. **Hands-on** ê¢â¬â comandos sugeridos rodam de fato (testar 1-2 por trilha)
-6. **Fontes** ê¢â¬â todos os paths citados existem no repo OD; todas as URLs externas resolvem
+   - ARCKHÉ AI.CLUB link presente em todas
+3. **Navegação** — clicar em qualquer card de trilha → ver index → clicar em qualquer módulo → ver página completa → voltar
+4. **Tópicos** — todo módulo tem **mínimo 6 tópicos**, cada um com **3 seções** (O que é / Por que / Conceitos-chave)
+5. **Hands-on** — comandos sugeridos rodam de fato (testar 1-2 por trilha)
+6. **Fontes** — todos os paths citados existem no repo OD; todas as URLs externas resolvem
 
 ---
 
-## Arquivos crêÂ­ticos do OD a referenciar (jêÂ¡ mapeados)
+## Arquivos críticos do OD a referenciar (já mapeados)
 
 | Caminho | Usado em |
 |---|---|
@@ -485,65 +485,65 @@ O usuêÂ¡rio pediu um curso profundo sobre OD em **3 trilhas** (Fundamentos 
 
 ---
 
-## ReferêÂªncias externas (jêÂ¡ validadas via WebSearch)
+## Referências externas (já validadas via WebSearch)
 
-- [Anthropic Claude Design (techcrunch, 2026-04-17)](https://techcrunch.com/2026/04/17/anthropic-launches-claude-design-a-new-product-for-creating-quick-visuals/) ê¢â¬â M 1.1
-- [Anthropic news: Introducing Claude Design](https://www.anthropic.com/news/claude-design-anthropic-labs) ê¢â¬â M 1.1
-- [github.com/alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) ê¢â¬â M 1.6
-- [github.com/op7418/guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill) ê¢â¬â M 2.1
-- [github.com/OpenCoworkAI/open-codesign](https://github.com/OpenCoworkAI/open-codesign) ê¢â¬â M 1.1
-- [github.com/multica-ai/multica](https://github.com/multica-ai/multica) ê¢â¬â M 1.1
-- [agentclientprotocol.com](https://agentclientprotocol.com) ê¢â¬â M 3.2
-- [github.com/agentclientprotocol/agent-client-protocol](https://github.com/agentclientprotocol/agent-client-protocol) ê¢â¬â M 3.2
-- [evilmartians.com ê¢â¬â OKLCH in CSS: why we moved from RGB and HSL](https://evilmartians.com/chronicles/oklch-in-css-why-quit-rgb-hsl) ê¢â¬â M 1.5, 3.3
-- [docs.anthropic.com ê¢â¬â Claude Code Skills](https://docs.anthropic.com/en/docs/claude-code/skills) ê¢â¬â M 1.4, 3.5
-- [github.com/farion1231/cc-switch](https://github.com/farion1231/cc-switch) ê¢â¬â M 3.1
+- [Anthropic Claude Design (techcrunch, 2026-04-17)](https://techcrunch.com/2026/04/17/anthropic-launches-claude-design-a-new-product-for-creating-quick-visuals/) — M 1.1
+- [Anthropic news: Introducing Claude Design](https://www.anthropic.com/news/claude-design-anthropic-labs) — M 1.1
+- [github.com/alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) — M 1.6
+- [github.com/op7418/guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill) — M 2.1
+- [github.com/OpenCoworkAI/open-codesign](https://github.com/OpenCoworkAI/open-codesign) — M 1.1
+- [github.com/multica-ai/multica](https://github.com/multica-ai/multica) — M 1.1
+- [agentclientprotocol.com](https://agentclientprotocol.com) — M 3.2
+- [github.com/agentclientprotocol/agent-client-protocol](https://github.com/agentclientprotocol/agent-client-protocol) — M 3.2
+- [evilmartians.com — OKLCH in CSS: why we moved from RGB and HSL](https://evilmartians.com/chronicles/oklch-in-css-why-quit-rgb-hsl) — M 1.5, 3.3
+- [docs.anthropic.com — Claude Code Skills](https://docs.anthropic.com/en/docs/claude-code/skills) — M 1.4, 3.5
+- [github.com/farion1231/cc-switch](https://github.com/farion1231/cc-switch) — M 3.1
 
 ---
 
-## Plano de execuêÂ§êÂ£o (fases)
+## Plano de execução (fases)
 
-**Fase A ê¢â¬â Esqueleto (sessêÂ£o 1, ~2h)**
-1. `mkdir /home/nmaldaner/projetos/arckhe-curso-od/curso/{trilha1-fundamentos,trilha2-exemplos,trilha3-avancado}`
+**Fase A — Esqueleto (sessão 1, ~2h)**
+1. `mkdir /home/nmaldaner/projetos/curso-od/curso/{trilha1-fundamentos,trilha2-exemplos,trilha3-avancado}`
 2. Carregar skill `formato-curso` e ler `MASTER_COMPLETO.md`
-3. Criar `index.html` (landing) ê¢â¬â pitch + 3 cards de trilha + footer
-4. Criar 3 `trilhaN/index.html` (cards de mêÂ³dulo + têÂ³picos expansêÂ­veis), respeitando cor por trilha
+3. Criar `index.html` (landing) — pitch + 3 cards de trilha + footer
+4. Criar 3 `trilhaN/index.html` (cards de módulo + tópicos expansíveis), respeitando cor por trilha
 5. Validar com skill `revisar-curso` o esqueleto
 
-**Fase B ê¢â¬â Trilha 1 conteêÂºdo (sessêÂ£o 2, ~3h)**
-- Escrever 6 mêÂ³dulos da Trilha 1, lendo material-fonte do repo OD para cada
-- Cada mêÂ³dulo: 6+ têÂ³picos, 3 seêÂ§êÂµes por têÂ³pico, 1 hands-on quando aplicêÂ¡vel
+**Fase B — Trilha 1 conteúdo (sessão 2, ~3h)**
+- Escrever 6 módulos da Trilha 1, lendo material-fonte do repo OD para cada
+- Cada módulo: 6+ tópicos, 3 seções por tópico, 1 hands-on quando aplicável
 - Auditar com `revisar-curso`
 
-**Fase C ê¢â¬â Trilha 2 conteêÂºdo (sessêÂ£o 3, ~3h)**
-- 6 mêÂ³dulos da Trilha 2 ê¢â¬â uso prêÂ¡tico
+**Fase C — Trilha 2 conteúdo (sessão 3, ~3h)**
+- 6 módulos da Trilha 2 — uso prático
 - Hands-on em todos (formatos diferentes)
 
-**Fase D ê¢â¬â Trilha 3 conteêÂºdo (sessêÂ£o 4, ~3-4h)**
-- 6 mêÂ³dulos da Trilha 3 ê¢â¬â avanêÂ§ado
+**Fase D — Trilha 3 conteúdo (sessão 4, ~3-4h)**
+- 6 módulos da Trilha 3 — avançado
 - Hands-on em todos (BYOK switch, ACP adapter, brand-spec, custom skill, namespace duplo)
 
-**Fase E ê¢â¬â Polish (sessêÂ£o 5, ~1-2h)**
-- Revisar consistêÂªncia cross-modules (terminologia, nomenclatura)
-- Light mode em todas as pêÂ¡ginas
-- Validar links entre pêÂ¡ginas
+**Fase E — Polish (sessão 5, ~1-2h)**
+- Revisar consistência cross-modules (terminologia, nomenclatura)
+- Light mode em todas as páginas
+- Validar links entre páginas
 - Rodar `revisar-curso` final
 
-**EsforêÂ§o total estimado:** 12-15 horas distribuêÂ­das em 5 sessêÂµes.
+**Esforço total estimado:** 12-15 horas distribuídas em 5 sessões.
 
 ---
 
-## MêÂ©tricas de qualidade do curso (nêÂ£o negociêÂ¡veis)
+## Métricas de qualidade do curso (não negociáveis)
 
-| MêÂ©trica | Alvo |
+| Métrica | Alvo |
 |---|---|
-| PêÂ¡ginas HTML criadas | 22 (1 landing + 3 trilha-index + 18 mêÂ³dulos) |
-| TêÂ³picos por mêÂ³dulo | ê¢â°Â¥ 6 |
-| SeêÂ§êÂµes por têÂ³pico | exatamente 3 (O que êÂ© / Por que / Conceitos-chave) |
-| Hands-on por trilha | ê¢â°Â¥ 4 mêÂ³dulos com hands-on real |
-| Links externos validados | 100% (jêÂ¡ validados via WebSearch) |
-| Paths no repo OD validados | 100% (jêÂ¡ mapeados via Bash + Read) |
-| PêÂ¡ginas sem light-mode CSS | 0 |
-| PêÂ¡ginas sem ARCKHÉ AI link | 0 |
-| BotêÂµes `justify-center` (errado) | 0 ê¢â¬â sempre `justify-start` |
-| Indicadores ê¢âÂ¶ (errado) | 0 ê¢â¬â sempre nêÂºmero em cêÂ­rculo |
+| Páginas HTML criadas | 22 (1 landing + 3 trilha-index + 18 módulos) |
+| Tópicos por módulo | ≥ 6 |
+| Seções por tópico | exatamente 3 (O que é / Por que / Conceitos-chave) |
+| Hands-on por trilha | ≥ 4 módulos com hands-on real |
+| Links externos validados | 100% (já validados via WebSearch) |
+| Paths no repo OD validados | 100% (já mapeados via Bash + Read) |
+| Páginas sem light-mode CSS | 0 |
+| Páginas sem ARCKHÉ AI.CLUB link | 0 |
+| Botões `justify-center` (errado) | 0 — sempre `justify-start` |
+| Indicadores ▶ (errado) | 0 — sempre número em círculo |

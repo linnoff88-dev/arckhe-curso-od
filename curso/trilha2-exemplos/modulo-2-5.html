@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MêÂ³dulo 2.5 êÂ· Dashboard / Tool UI | Curso Open Design</title>
+  <title>Módulo 2.5 · Dashboard / Tool UI | Curso Open Design</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }</script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -20,60 +20,32 @@
     .topic-num { width: 3rem; height: 3rem; }
     pre.code-block { background: #0b1220; color: #e5e7eb; padding: 1rem; border-radius: .5rem; overflow-x: auto; font-family: 'Menlo', monospace; font-size: .85rem; line-height: 1.5; }
     html:not(.dark) pre.code-block { background: #111827; color: #f3f4f6; }
-  
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-
-</style>
+  </style>
 </head>
 <body class="bg-dark-900 text-neutral-100 min-h-screen">
 
-  <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex justify-between items-center h-14"><div class="flex items-center space-x-4"><a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300"><span class="text-2xl">ê°Å¸Å½Â¨</span><span class="font-bold text-lg hidden sm:inline">Curso Open Design</span></a><span class="text-neutral-600">|</span><a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a></div><div class="flex items-center space-x-1 sm:space-x-2"><a href="../trilha1-fundamentos/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a><a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Exemplos</span></a><a href="../trilha3-avancado/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors"><span class="sm:hidden">T3</span><span class="hidden sm:inline">AvanêÂ§ado</span></a><button id="theme-toggle" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2"><svg id="theme-toggle-dark-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg><svg id="theme-toggle-light-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd" clip-rule="evenodd"></path></svg></button></div></div></div></nav>
+  <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex justify-between items-center h-14"><div class="flex items-center space-x-4"><a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300"><span class="text-2xl">🎨</span><span class="font-bold text-lg hidden sm:inline">Curso Open Design</span></a><span class="text-neutral-600">|</span><a href="https://linnoff88-dev.github.io/arckhe-curso-od" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI.CLUB</a></div><div class="flex items-center space-x-1 sm:space-x-2"><a href="../trilha1-fundamentos/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a><a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Exemplos</span></a><a href="../trilha3-avancado/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Avançado</span></a><button id="theme-toggle" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2"><svg id="theme-toggle-dark-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg><svg id="theme-toggle-light-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd" clip-rule="evenodd"></path></svg></button></div></div></div></nav>
 
-  <div class="border-b border-dark-700"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-3 text-sm text-neutral-400"><a href="../../index.html" class="hover:text-blue-400">InêÂ­cio</a><span class="mx-2 text-neutral-600">/</span><a href="index.html" class="hover:text-blue-400">Trilha 2 êÂ· Exemplos de Uso</a><span class="mx-2 text-neutral-600">/</span><span class="text-neutral-300">MêÂ³dulo 2.5</span></div></div>
+  <div class="border-b border-dark-700"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-3 text-sm text-neutral-400"><a href="../../index.html" class="hover:text-blue-400">Início</a><span class="mx-2 text-neutral-600">/</span><a href="index.html" class="hover:text-blue-400">Trilha 2 · Exemplos de Uso</a><span class="mx-2 text-neutral-600">/</span><span class="text-neutral-300">Módulo 2.5</span></div></div>
 
   <header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-    <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MêâDULO 2.5</span>
-    <h1 class="text-2xl font-bold mb-3">ê°Å¸âÅ  Dashboard / Tool UI</h1>
-    <p class="text-lg text-neutral-400 max-w-3xl">KPIs + chart + tabela + sidebar onde <strong>densidade êÂ© feature</strong>, nêÂ£o bug. Sem shadows, sem gradients, sem rounded.</p>
+    <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MÓDULO 2.5</span>
+    <h1 class="text-2xl font-bold mb-3">📊 Dashboard / Tool UI</h1>
+    <p class="text-lg text-neutral-400 max-w-3xl">KPIs + chart + tabela + sidebar onde <strong>densidade é feature</strong>, não bug. Sem shadows, sem gradients, sem rounded.</p>
     <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-8 max-w-2xl">
-      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">8</div><div class="text-xs text-neutral-400">TêÂ³picos</div></div>
-      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">~55 min</div><div class="text-xs text-neutral-400">DuraêÂ§êÂ£o</div></div>
-      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">PrêÂ¡tico</div><div class="text-xs text-neutral-400">NêÂ­vel</div></div>
+      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">8</div><div class="text-xs text-neutral-400">Tópicos</div></div>
+      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">~55 min</div><div class="text-xs text-neutral-400">Duração</div></div>
+      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">Prático</div><div class="text-xs text-neutral-400">Nível</div></div>
       <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">Density</div><div class="text-xs text-neutral-400">Tese</div></div>
     </div>
-    <div class="mt-6 bg-blue-500/10 border border-blue-500/30 rounded-lg p-4 max-w-3xl"><p class="text-sm text-neutral-300"><strong class="text-blue-400">ê°Å¸ÂÂ Resultado:</strong> VocêÂª gera dashboard denso (KPIs + chart + tabela + sidebar) onde densidade êÂ© feature, com tipografia tabular e zero decoraêÂ§êÂ£o.</p></div>
+    <div class="mt-6 bg-blue-500/10 border border-blue-500/30 rounded-lg p-4 max-w-3xl"><p class="text-sm text-neutral-300"><strong class="text-blue-400">🏁 Resultado:</strong> Você gera dashboard denso (KPIs + chart + tabela + sidebar) onde densidade é feature, com tipografia tabular e zero decoração.</p></div>
   </div></header>
 
   <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
 
-    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-blue-500/20 text-blue-400 text-xl font-bold flex items-center justify-center flex-shrink-0">1</div><div><h2 class="text-2xl font-bold mb-2">ê°Å¸âÂ Skill <code>dashboard</code> ê¢â¬â premissa density-first</h2><p class="text-neutral-400">Por que landing-page-rules nêÂ£o cabem aqui.</p></div></div>
+    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-blue-500/20 text-blue-400 text-xl font-bold flex items-center justify-center flex-shrink-0">1</div><div><h2 class="text-2xl font-bold mb-2">📐 Skill <code>dashboard</code> — premissa density-first</h2><p class="text-neutral-400">Por que landing-page-rules não cabem aqui.</p></div></div>
       <div class="space-y-4 ml-0 sm:ml-16">
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">O que êÂ©</h3><p class="text-neutral-300">Dashboard êÂ© o oposto da landing. <strong>Landing</strong> tem ar, hierarquia gigante, 1 mensagem. <strong>Dashboard</strong> tem informaêÂ§êÂ£o cruzada, baixa hierarquia, dezenas de nêÂºmeros visêÂ­veis. A skill <code>dashboard</code> tem checklist prêÂ³prio: anti-shadows, anti-gradients, anti-rounded-buttons, anti-h1-gigante. <strong>Densidade êÂ© a feature.</strong></p></div>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">O que é</h3><p class="text-neutral-300">Dashboard é o oposto da landing. <strong>Landing</strong> tem ar, hierarquia gigante, 1 mensagem. <strong>Dashboard</strong> tem informação cruzada, baixa hierarquia, dezenas de números visíveis. A skill <code>dashboard</code> tem checklist próprio: anti-shadows, anti-gradients, anti-rounded-buttons, anti-h1-gigante. <strong>Densidade é a feature.</strong></p></div>
         <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">Skill errada para o output errado = retrabalho. Aplicar regras de landing num dashboard = ele fica vazio, com whitespace exagerado. Saber qual skill usar = output certo na primeira tentativa.</p></div>
         <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">Conceitos-chave</h3>
           <ul class="text-neutral-300 space-y-2 text-sm">
@@ -86,211 +58,211 @@
       </div>
     </section>
 
-    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-blue-500/20 text-blue-400 text-xl font-bold flex items-center justify-center flex-shrink-0">2</div><div><h2 class="text-2xl font-bold mb-2">ê°Å¸ââê¯Â¸Â Sidebar fixa + canvas central + right rail</h2><p class="text-neutral-400">Layout canêÂ´nico de tool UI.</p></div></div>
+    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-blue-500/20 text-blue-400 text-xl font-bold flex items-center justify-center flex-shrink-0">2</div><div><h2 class="text-2xl font-bold mb-2">🗂️ Sidebar fixa + canvas central + right rail</h2><p class="text-neutral-400">Layout canônico de tool UI.</p></div></div>
       <div class="space-y-4 ml-0 sm:ml-16">
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">O que êÂ©</h3><p class="text-neutral-300">Layout em 3 colunas:</p>
-          <pre class="code-block mt-3">ê¢âÅê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ
-ê¢ââ      ê¢ââ                       ê¢ââ        ê¢ââ
-ê¢ââ Side ê¢ââ      Canvas           ê¢ââ Right  ê¢ââ
-ê¢ââ bar  ê¢ââ      central          ê¢ââ rail   ê¢ââ
-ê¢ââ      ê¢ââ                       ê¢ââ        ê¢ââ
-ê¢ââ 240pxê¢ââ      flex-1           ê¢ââ 320px  ê¢ââ
-ê¢ââê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ´ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ´ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âË</pre>
-          <p class="text-neutral-300 mt-3">Sidebar = nav + workspace; canvas = chart/table/KPIs principais; right rail (opcional) = filtros, properties, comments. Linear, Notion, Figma, Cursor ê¢â¬â todos seguem.</p>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">O que é</h3><p class="text-neutral-300">Layout em 3 colunas:</p>
+          <pre class="code-block mt-3">┌──────┬───────────────────────┬────────┐
+│      │                       │        │
+│ Side │      Canvas           │ Right  │
+│ bar  │      central          │ rail   │
+│      │                       │        │
+│ 240px│      flex-1           │ 320px  │
+└──────┴───────────────────────┴────────┘</pre>
+          <p class="text-neutral-300 mt-3">Sidebar = nav + workspace; canvas = chart/table/KPIs principais; right rail (opcional) = filtros, properties, comments. Linear, Notion, Figma, Cursor — todos seguem.</p>
         </div>
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">Esse êÂ© o layout que <strong>"se sente como dashboard"</strong> sem precisar dizer. Inverter = causa estranheza. Saber a convenêÂ§êÂ£o = parecer bullpen sem esforêÂ§o.</p></div>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">Esse é o layout que <strong>"se sente como dashboard"</strong> sem precisar dizer. Inverter = causa estranheza. Saber a convenção = parecer bullpen sem esforço.</p></div>
         <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">Conceitos-chave</h3>
           <ul class="text-neutral-300 space-y-2 text-sm">
-            <li><strong class="text-blue-400">Sidebar 240px:</strong> sweet spot ê¢â¬â nêÂ£o come canvas</li>
+            <li><strong class="text-blue-400">Sidebar 240px:</strong> sweet spot — não come canvas</li>
             <li><strong class="text-blue-400">Canvas flex-1:</strong> ocupa todo restante</li>
-            <li><strong class="text-blue-400">Right rail 320px:</strong> opcional, expandêÂ­vel/colapsêÂ¡vel</li>
+            <li><strong class="text-blue-400">Right rail 320px:</strong> opcional, expandível/colapsável</li>
             <li><strong class="text-blue-400">Mobile:</strong> sidebar e rail viram drawers</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-blue-500/20 text-blue-400 text-xl font-bold flex items-center justify-center flex-shrink-0">3</div><div><h2 class="text-2xl font-bold mb-2">ê°Å¸âÂ¢ Numerais tabulares (mono digits)</h2><p class="text-neutral-400">Por que e como.</p></div></div>
+    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-blue-500/20 text-blue-400 text-xl font-bold flex items-center justify-center flex-shrink-0">3</div><div><h2 class="text-2xl font-bold mb-2">🔢 Numerais tabulares (mono digits)</h2><p class="text-neutral-400">Por que e como.</p></div></div>
       <div class="space-y-4 ml-0 sm:ml-16">
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">O que êÂ©</h3><p class="text-neutral-300">Em fontes <strong>variêÂ¡veis</strong> default, "1" tem largura diferente de "8" ê¢â¬â nêÂºmeros em colunas ficam desalinhados verticalmente. <strong>Tabular numerals</strong> (CSS <code>font-variant-numeric: tabular-nums</code>) forêÂ§a largura igual. Resultado: colunas de nêÂºmeros alinhadas como Excel.</p>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">O que é</h3><p class="text-neutral-300">Em fontes <strong>variáveis</strong> default, "1" tem largura diferente de "8" — números em colunas ficam desalinhados verticalmente. <strong>Tabular numerals</strong> (CSS <code>font-variant-numeric: tabular-nums</code>) força largura igual. Resultado: colunas de números alinhadas como Excel.</p>
           <pre class="code-block mt-3">.kpi-value, table td.numeric, .price {
   font-variant-numeric: tabular-nums;
 }</pre>
         </div>
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">êâ° a regra mais subestimada. Olho do usuêÂ¡rio compara nêÂºmeros visualmente ê¢â¬â desalinhamento causa "buraco" mental. Com tabular, comparaêÂ§êÂ£o êÂ© instantêÂ¢nea. <strong class="text-neutral-100">êâ° o detalhe que separa "dashboard amador" de "dashboard pro".</strong></p></div>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">É a regra mais subestimada. Olho do usuário compara números visualmente — desalinhamento causa "buraco" mental. Com tabular, comparação é instantânea. <strong class="text-neutral-100">É o detalhe que separa "dashboard amador" de "dashboard pro".</strong></p></div>
         <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">Conceitos-chave</h3>
           <ul class="text-neutral-300 space-y-2 text-sm">
             <li><strong class="text-blue-400">font-variant-numeric: tabular-nums:</strong> CSS one-liner</li>
             <li><strong class="text-blue-400">Inter, JetBrains Mono, Fira Code:</strong> default tabular</li>
-            <li><strong class="text-blue-400">font-variant-numeric: lining-nums:</strong> bonus, capitais nêÂ£o baixam</li>
+            <li><strong class="text-blue-400">font-variant-numeric: lining-nums:</strong> bonus, capitais não baixam</li>
             <li><strong class="text-blue-400">Aplicar:</strong> KPIs, tabelas, prices, percentuais</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-blue-500/20 text-blue-400 text-xl font-bold flex items-center justify-center flex-shrink-0">4</div><div><h2 class="text-2xl font-bold mb-2">ê°Å¸âË KPIs: hierarquia visual, sparklines, deltas</h2><p class="text-neutral-400">Como fazer 4 KPIs em uma linha sem competir.</p></div></div>
+    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-blue-500/20 text-blue-400 text-xl font-bold flex items-center justify-center flex-shrink-0">4</div><div><h2 class="text-2xl font-bold mb-2">📈 KPIs: hierarquia visual, sparklines, deltas</h2><p class="text-neutral-400">Como fazer 4 KPIs em uma linha sem competir.</p></div></div>
       <div class="space-y-4 ml-0 sm:ml-16">
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">O que êÂ©</h3><p class="text-neutral-300">Cada KPI tem 3-4 elementos: <strong>label</strong> (small caps, muted) + <strong>value</strong> (display grande, tabular) + <strong>delta com sinal</strong> (verde/vermelho, +/-) + <strong>sparkline</strong> opcional (grêÂ¡fico de linha de 12 pontos). Tudo em uma sêÂ³ "card" sem border, separados sêÂ³ por whitespace.</p></div>
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">KPIs sêÂ£o a "primeira coisa que olho" do dashboard. Hierarquia ruim = usuêÂ¡rio nêÂ£o sabe qual êÂ© o KPI principal. Com label small + value grande + delta + sparkline, atenêÂ§êÂ£o flui em milissegundos.</p></div>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">O que é</h3><p class="text-neutral-300">Cada KPI tem 3-4 elementos: <strong>label</strong> (small caps, muted) + <strong>value</strong> (display grande, tabular) + <strong>delta com sinal</strong> (verde/vermelho, +/-) + <strong>sparkline</strong> opcional (gráfico de linha de 12 pontos). Tudo em uma só "card" sem border, separados só por whitespace.</p></div>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">KPIs são a "primeira coisa que olho" do dashboard. Hierarquia ruim = usuário não sabe qual é o KPI principal. Com label small + value grande + delta + sparkline, atenção flui em milissegundos.</p></div>
         <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">Conceitos-chave</h3>
           <ul class="text-neutral-300 space-y-2 text-sm">
             <li><strong class="text-blue-400">Label:</strong> uppercase, 11-12px, color muted</li>
             <li><strong class="text-blue-400">Value:</strong> 32-48px, tabular, font weight 600</li>
             <li><strong class="text-blue-400">Delta:</strong> +12.4% verde / -3.1% vermelho, com seta sutil</li>
-            <li><strong class="text-blue-400">Sparkline:</strong> SVG inline, 12 pontos, 60êâ24px, opacity 0.6</li>
-            <li><strong class="text-blue-400">Sem êÂ­cone:</strong> emoji ou êÂ­cone deco quebra hierarquia</li>
+            <li><strong class="text-blue-400">Sparkline:</strong> SVG inline, 12 pontos, 60×24px, opacity 0.6</li>
+            <li><strong class="text-blue-400">Sem ícone:</strong> emoji ou ícone deco quebra hierarquia</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-blue-500/20 text-blue-400 text-xl font-bold flex items-center justify-center flex-shrink-0">5</div><div><h2 class="text-2xl font-bold mb-2">ê°Å¸ââ¹ Tabela com tipografia tabular, hover row, sticky header</h2><p class="text-neutral-400">Detalhes que separam tabela "uso" de tabela "decoraêÂ§êÂ£o".</p></div></div>
+    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-blue-500/20 text-blue-400 text-xl font-bold flex items-center justify-center flex-shrink-0">5</div><div><h2 class="text-2xl font-bold mb-2">📋 Tabela com tipografia tabular, hover row, sticky header</h2><p class="text-neutral-400">Detalhes que separam tabela "uso" de tabela "decoração".</p></div></div>
       <div class="space-y-4 ml-0 sm:ml-16">
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">O que êÂ©</h3><p class="text-neutral-300">Tabela de dashboard tem 5 atributos nêÂ£o negociêÂ¡veis:</p>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">O que é</h3><p class="text-neutral-300">Tabela de dashboard tem 5 atributos não negociáveis:</p>
           <ul class="text-neutral-300 mt-3 space-y-1 text-sm list-disc ml-5">
-            <li><strong class="text-blue-400">Tabular nums</strong> em colunas numêÂ©ricas</li>
+            <li><strong class="text-blue-400">Tabular nums</strong> em colunas numéricas</li>
             <li><strong class="text-blue-400">Sticky header</strong> ao scroll vertical</li>
             <li><strong class="text-blue-400">Hover row</strong> com bg sutil (cor &lt; 5% chroma)</li>
             <li><strong class="text-blue-400">Row dividers</strong> finos (1px hairline)</li>
-            <li><strong class="text-blue-400">Right-align numêÂ©ricas</strong>, left-align strings</li>
+            <li><strong class="text-blue-400">Right-align numéricas</strong>, left-align strings</li>
           </ul>
         </div>
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">Tabela êÂ© onde o usuêÂ¡rio fica mais tempo. Sticky header em scroll = sempre lêÂª header. Hover row = guia do olho. Right-align numêÂ©ricas = comparaêÂ§êÂ£o rêÂ¡pida. <strong class="text-neutral-100">Tabela bonita nêÂ£o êÂ© a que tem êÂ­cones; êÂ© a que se navega bem.</strong></p></div>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">Tabela é onde o usuário fica mais tempo. Sticky header em scroll = sempre lê header. Hover row = guia do olho. Right-align numéricas = comparação rápida. <strong class="text-neutral-100">Tabela bonita não é a que tem ícones; é a que se navega bem.</strong></p></div>
         <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">Conceitos-chave</h3>
           <ul class="text-neutral-300 space-y-2 text-sm">
             <li><strong class="text-blue-400">position: sticky; top: 0:</strong> header fixo</li>
             <li><strong class="text-blue-400">tr:hover:</strong> bg-color: oklch(... / 0.03)</li>
             <li><strong class="text-blue-400">border-bottom 1px:</strong> divisor sutil</li>
-            <li><strong class="text-blue-400">text-align: right:</strong> em colunas numêÂ©ricas</li>
-            <li><strong class="text-blue-400">Sortable header:</strong> clique ê¢â â ê¢â âê¢â â visual</li>
+            <li><strong class="text-blue-400">text-align: right:</strong> em colunas numéricas</li>
+            <li><strong class="text-blue-400">Sortable header:</strong> clique → ↑↓ visual</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-blue-500/20 text-blue-400 text-xl font-bold flex items-center justify-center flex-shrink-0">6</div><div><h2 class="text-2xl font-bold mb-2">ê°Å¸âÅ  Chart: SVG inline &gt; biblioteca pesada</h2><p class="text-neutral-400">Quando o agente escolhe SVG vs Recharts/Chart.js.</p></div></div>
+    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-blue-500/20 text-blue-400 text-xl font-bold flex items-center justify-center flex-shrink-0">6</div><div><h2 class="text-2xl font-bold mb-2">📊 Chart: SVG inline &gt; biblioteca pesada</h2><p class="text-neutral-400">Quando o agente escolhe SVG vs Recharts/Chart.js.</p></div></div>
       <div class="space-y-4 ml-0 sm:ml-16">
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">O que êÂ©</h3><p class="text-neutral-300">Para sparklines e charts simples (line, bar, area com 12-50 pontos), <strong>SVG inline êÂ© o caminho</strong>: 30 linhas de cêÂ³digo, zero dependêÂªncias, customizaêÂ§êÂ£o total. Para charts complexos (heatmap, scatter de milhares de pontos), Recharts ou Chart.js. <strong>Default = SVG inline</strong>; library entra como exceêÂ§êÂ£o.</p></div>
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">Bibliotecas pesadas inflam bundle, impêÂµem look prêÂ³prio (que vira "cara de Recharts"), e sêÂ£o chatas de customizar. SVG inline integra com seu DESIGN.md naturalmente. <strong class="text-neutral-100">Sempre comece SVG; library sêÂ³ se SVG nêÂ£o couber.</strong></p></div>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">O que é</h3><p class="text-neutral-300">Para sparklines e charts simples (line, bar, area com 12-50 pontos), <strong>SVG inline é o caminho</strong>: 30 linhas de código, zero dependências, customização total. Para charts complexos (heatmap, scatter de milhares de pontos), Recharts ou Chart.js. <strong>Default = SVG inline</strong>; library entra como exceção.</p></div>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">Bibliotecas pesadas inflam bundle, impõem look próprio (que vira "cara de Recharts"), e são chatas de customizar. SVG inline integra com seu DESIGN.md naturalmente. <strong class="text-neutral-100">Sempre comece SVG; library só se SVG não couber.</strong></p></div>
         <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">Conceitos-chave</h3>
           <ul class="text-neutral-300 space-y-2 text-sm">
             <li><strong class="text-blue-400">SVG line:</strong> &lt;path d="M0,12 L10,8 L20,15 ..."&gt;</li>
             <li><strong class="text-blue-400">SVG area:</strong> add &lt;polygon&gt; com fill semi-transparente</li>
             <li><strong class="text-blue-400">Tooltip:</strong> JS vanilla com hover events</li>
-            <li><strong class="text-blue-400">Recharts:</strong> sêÂ³ quando &gt; 100 pontos ou mêÂºltiplas sêÂ©ries</li>
+            <li><strong class="text-blue-400">Recharts:</strong> só quando &gt; 100 pontos ou múltiplas séries</li>
             <li><strong class="text-blue-400">D3:</strong> overkill em 99% dos dashboards</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-blue-500/20 text-blue-400 text-xl font-bold flex items-center justify-center flex-shrink-0">7</div><div><h2 class="text-2xl font-bold mb-2">ê°Å¸Å¡Â« Sem decoraêÂ§êÂ£o: shadows, gradients e rounded sêÂ£o inimigos</h2><p class="text-neutral-400">Anti-patterns que destroem tool UI.</p></div></div>
+    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-blue-500/20 text-blue-400 text-xl font-bold flex items-center justify-center flex-shrink-0">7</div><div><h2 class="text-2xl font-bold mb-2">🚫 Sem decoração: shadows, gradients e rounded são inimigos</h2><p class="text-neutral-400">Anti-patterns que destroem tool UI.</p></div></div>
       <div class="space-y-4 ml-0 sm:ml-16">
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">O que êÂ©</h3><p class="text-neutral-300">Em dashboard, trêÂªs defaults de UI moderno sêÂ£o inimigos:</p>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">O que é</h3><p class="text-neutral-300">Em dashboard, três defaults de UI moderno são inimigos:</p>
           <div class="grid sm:grid-cols-3 gap-3 mt-4 text-sm">
-            <div class="bg-red-500/10 border border-red-500/30 rounded p-3"><strong class="text-red-400">ê¢ÂÅ Shadows</strong><p class="text-neutral-300 mt-1">Sombras competem com hover state ê¢â¬â confunde leitura</p></div>
-            <div class="bg-red-500/10 border border-red-500/30 rounded p-3"><strong class="text-red-400">ê¢ÂÅ Gradients</strong><p class="text-neutral-300 mt-1">Gradiente de fundo derrota dark/light controlado por dado</p></div>
-            <div class="bg-red-500/10 border border-red-500/30 rounded p-3"><strong class="text-red-400">ê¢ÂÅ Rounded &gt; 4px</strong><p class="text-neutral-300 mt-1">Cards muito arredondados parecem "marketing", nêÂ£o "tool"</p></div>
+            <div class="bg-red-500/10 border border-red-500/30 rounded p-3"><strong class="text-red-400">❌ Shadows</strong><p class="text-neutral-300 mt-1">Sombras competem com hover state — confunde leitura</p></div>
+            <div class="bg-red-500/10 border border-red-500/30 rounded p-3"><strong class="text-red-400">❌ Gradients</strong><p class="text-neutral-300 mt-1">Gradiente de fundo derrota dark/light controlado por dado</p></div>
+            <div class="bg-red-500/10 border border-red-500/30 rounded p-3"><strong class="text-red-400">❌ Rounded &gt; 4px</strong><p class="text-neutral-300 mt-1">Cards muito arredondados parecem "marketing", não "tool"</p></div>
           </div>
         </div>
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">Esses elementos sêÂ£o "default chic" em landing ê¢â¬â mas em dashboard <strong>tiram</strong> da experiêÂªncia. Linear, Stripe Dashboard, Cursor: todos seguem essa estêÂ©tica anti-decoraêÂ§êÂ£o. êâ° a "voz visual" do tool UI.</p></div>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">Esses elementos são "default chic" em landing — mas em dashboard <strong>tiram</strong> da experiência. Linear, Stripe Dashboard, Cursor: todos seguem essa estética anti-decoração. É a "voz visual" do tool UI.</p></div>
         <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">Conceitos-chave</h3>
           <ul class="text-neutral-300 space-y-2 text-sm">
-            <li><strong class="text-blue-400">Border-radius:</strong> 0-4px mêÂ¡ximo</li>
+            <li><strong class="text-blue-400">Border-radius:</strong> 0-4px máximo</li>
             <li><strong class="text-blue-400">Box-shadow:</strong> usar 1px ring solid em vez (border)</li>
             <li><strong class="text-blue-400">Background:</strong> solid only, sem gradient</li>
-            <li><strong class="text-blue-400">Card divider:</strong> 1px hairline border, nêÂ£o shadow elevation</li>
-            <li><strong class="text-blue-400">P0 mecêÂ¢nico:</strong> grep "box-shadow" ê¢â â warning</li>
+            <li><strong class="text-blue-400">Card divider:</strong> 1px hairline border, não shadow elevation</li>
+            <li><strong class="text-blue-400">P0 mecânico:</strong> grep "box-shadow" → warning</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-blue-500/20 text-blue-400 text-xl font-bold flex items-center justify-center flex-shrink-0">8</div><div><h2 class="text-2xl font-bold mb-2">ê°Å¸ââ¢ <code>dating-web</code> como caso editorial dentro de dashboard</h2><p class="text-neutral-400">Quando densidade encontra editorial.</p></div></div>
+    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-blue-500/20 text-blue-400 text-xl font-bold flex items-center justify-center flex-shrink-0">8</div><div><h2 class="text-2xl font-bold mb-2">💕 <code>dating-web</code> como caso editorial dentro de dashboard</h2><p class="text-neutral-400">Quando densidade encontra editorial.</p></div></div>
       <div class="space-y-4 ml-0 sm:ml-16">
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">O que êÂ©</h3><p class="text-neutral-300">A skill <code>dating-web</code> êÂ© um caso especial: <strong>dashboard com voz editorial</strong>. Inspirada em sites como Pudding/The Information, mistura denso (nêÂºmeros) com narrativa (parêÂ¡grafos prosa). MantêÂ©m numerais tabulares; quebra a regra "sem decoraêÂ§êÂ£o" controladamente ê¢â¬â uma êÂºnica flourish editorial por seêÂ§êÂ£o.</p></div>
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">Mostra que regras existem para serem quebradas <em>conscientemente</em>. <code>dating-web</code> deliberadamente quebra "sem decoraêÂ§êÂ£o" porque o produto êÂ© content, nêÂ£o tool. VocêÂª pode aplicar essa lêÂ³gica para dashboards de relatêÂ³rio, post-mortem, "data journalism".</p></div>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">O que é</h3><p class="text-neutral-300">A skill <code>dating-web</code> é um caso especial: <strong>dashboard com voz editorial</strong>. Inspirada em sites como Pudding/The Information, mistura denso (números) com narrativa (parágrafos prosa). Mantém numerais tabulares; quebra a regra "sem decoração" controladamente — uma única flourish editorial por seção.</p></div>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">Mostra que regras existem para serem quebradas <em>conscientemente</em>. <code>dating-web</code> deliberadamente quebra "sem decoração" porque o produto é content, não tool. Você pode aplicar essa lógica para dashboards de relatório, post-mortem, "data journalism".</p></div>
         <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">Conceitos-chave</h3>
           <ul class="text-neutral-300 space-y-2 text-sm">
             <li><strong class="text-blue-400">Editorial dashboard:</strong> narrativa + dado</li>
-            <li><strong class="text-blue-400">MantêÂ©m:</strong> tabular numerals, sticky table</li>
-            <li><strong class="text-blue-400">Quebra:</strong> permite 1 flourish (pull quote, ilustraêÂ§êÂ£o)</li>
-            <li><strong class="text-blue-400">Use case:</strong> relatêÂ³rio anual, post-mortem pêÂºblico, data story</li>
-            <li><strong class="text-blue-400">NêÂ£o para:</strong> tool diêÂ¡ria (admin, CRUD)</li>
+            <li><strong class="text-blue-400">Mantém:</strong> tabular numerals, sticky table</li>
+            <li><strong class="text-blue-400">Quebra:</strong> permite 1 flourish (pull quote, ilustração)</li>
+            <li><strong class="text-blue-400">Use case:</strong> relatório anual, post-mortem público, data story</li>
+            <li><strong class="text-blue-400">Não para:</strong> tool diária (admin, CRUD)</li>
           </ul>
         </div>
       </div>
     </section>
 
     <section class="bg-blue-500/10 border-2 border-blue-500/30 rounded-xl p-6 sm:p-8">
-      <h2 class="text-2xl font-bold mb-4 flex items-center"><span class="text-3xl mr-3">ê°Å¸âºÂ ê¯Â¸Â</span> Hands-on</h2>
-      <p class="text-neutral-300 mb-4"><strong>Brief:</strong> Dashboard de mêÂ©tricas de uma startup B2B SaaS ê¢â¬â MRR, churn, NPS, top 10 contas.</p>
+      <h2 class="text-2xl font-bold mb-4 flex items-center"><span class="text-3xl mr-3">🛠️</span> Hands-on</h2>
+      <p class="text-neutral-300 mb-4"><strong>Brief:</strong> Dashboard de métricas de uma startup B2B SaaS — MRR, churn, NPS, top 10 contas.</p>
       <p class="text-neutral-300 mb-4"><strong>Output:</strong> index.html denso, dark mode, real-data feel.</p>
       <div class="bg-dark-700/50 rounded-lg p-4 mt-3">
         <p class="text-sm text-blue-400 font-semibold mb-2">Estrutura sugerida:</p>
         <ul class="text-neutral-300 space-y-1 text-sm list-disc ml-5">
           <li><strong>Sidebar (240px):</strong> Logo + 5-7 itens de nav (Overview, Customers, Billing, Settings)</li>
-          <li><strong>Canvas ê¢â¬â linha 1:</strong> 4 KPIs (MRR, Churn, NPS, Active accounts) com sparklines</li>
-          <li><strong>Canvas ê¢â¬â linha 2:</strong> Chart de MRR ao longo do tempo (SVG inline)</li>
-          <li><strong>Canvas ê¢â¬â linha 3:</strong> Tabela de top 10 contas (account, MRR, status, last seen)</li>
-          <li><strong>Right rail (opcional):</strong> alertas + filtros de perêÂ­odo</li>
+          <li><strong>Canvas — linha 1:</strong> 4 KPIs (MRR, Churn, NPS, Active accounts) com sparklines</li>
+          <li><strong>Canvas — linha 2:</strong> Chart de MRR ao longo do tempo (SVG inline)</li>
+          <li><strong>Canvas — linha 3:</strong> Tabela de top 10 contas (account, MRR, status, last seen)</li>
+          <li><strong>Right rail (opcional):</strong> alertas + filtros de período</li>
         </ul>
       </div>
       <div class="bg-dark-800 border border-blue-500/30 rounded-lg p-4 mt-4">
         <p class="text-xs text-blue-400 font-semibold mb-2">Comando</p>
         <pre class="code-block">/skill dashboard
-/design-system linear-app   # tool UI canêÂ´nico
+/design-system linear-app   # tool UI canônico
 
 # Brief
-Dashboard mêÂ©tricas B2B SaaS:
+Dashboard métricas B2B SaaS:
 - 4 KPIs (MRR, Churn, NPS, Active)
 - Chart MRR ao longo do tempo (SVG inline)
 - Tabela top 10 contas com status
 - Sidebar 240 + canvas + right rail
 - Dark mode default
-- Anti-patterns: zero shadows, zero gradients, rounded ê¢â°Â¤ 4px</pre>
+- Anti-patterns: zero shadows, zero gradients, rounded ≤ 4px</pre>
       </div>
     </section>
 
     <section class="bg-dark-800 border border-dark-600 rounded-xl p-6 sm:p-8">
-      <h2 class="text-2xl font-bold mb-4 flex items-center"><span class="text-3xl mr-3">ê°Å¸âÅ¡</span> Fontes</h2>
+      <h2 class="text-2xl font-bold mb-4 flex items-center"><span class="text-3xl mr-3">📚</span> Fontes</h2>
       <div class="grid md:grid-cols-2 gap-4">
-        <div><h3 class="text-blue-400 font-semibold mb-2 text-sm">No repositêÂ³rio</h3><ul class="text-neutral-300 space-y-1 text-sm">
+        <div><h3 class="text-blue-400 font-semibold mb-2 text-sm">No repositório</h3><ul class="text-neutral-300 space-y-1 text-sm">
           <li><code class="text-blue-400">skills/dashboard/</code></li>
           <li><code class="text-blue-400">skills/dating-web/</code></li>
           <li><code class="text-blue-400">design-systems/linear-app/DESIGN.md</code></li>
         </ul></div>
         <div><h3 class="text-blue-400 font-semibold mb-2 text-sm">Externas</h3><ul class="text-neutral-300 space-y-1 text-sm">
-          <li>Edward Tufte ê¢â¬â Visual Display of Quantitative Information</li>
-          <li>Linear, Stripe Dashboard, Cursor ê¢â¬â referêÂªncias canêÂ´nicas</li>
-          <li>Pudding/The Information ê¢â¬â editorial dashboards</li>
+          <li>Edward Tufte — Visual Display of Quantitative Information</li>
+          <li>Linear, Stripe Dashboard, Cursor — referências canônicas</li>
+          <li>Pudding/The Information — editorial dashboards</li>
         </ul></div>
       </div>
     </section>
 
     <section class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 border border-blue-500/30 rounded-xl p-6 sm:p-8">
-      <h2 class="text-2xl font-bold mb-4 flex items-center"><span class="text-3xl mr-3">ê°Å¸âÅ</span> Resumo do MêÂ³dulo</h2>
+      <h2 class="text-2xl font-bold mb-4 flex items-center"><span class="text-3xl mr-3">📌</span> Resumo do Módulo</h2>
       <div class="space-y-3 text-neutral-300">
-        <p><strong class="text-blue-400">1.</strong> Skill <code>dashboard</code> tem premissa density-first ê¢â¬â anti regra de landing.</p>
-        <p><strong class="text-blue-400">2.</strong> Layout 3-col canêÂ´nico: sidebar 240px + canvas + right rail 320px.</p>
-        <p><strong class="text-blue-400">3.</strong> Tabular numerals em KPIs e tabelas ê¢â¬â alinhamento mecêÂ¢nico.</p>
+        <p><strong class="text-blue-400">1.</strong> Skill <code>dashboard</code> tem premissa density-first — anti regra de landing.</p>
+        <p><strong class="text-blue-400">2.</strong> Layout 3-col canônico: sidebar 240px + canvas + right rail 320px.</p>
+        <p><strong class="text-blue-400">3.</strong> Tabular numerals em KPIs e tabelas — alinhamento mecânico.</p>
         <p><strong class="text-blue-400">4.</strong> KPIs com label small + value grande + delta colorido + sparkline opcional.</p>
-        <p><strong class="text-blue-400">5.</strong> Tabela com sticky header, hover row, right-align numêÂ©ricas.</p>
-        <p><strong class="text-blue-400">6.</strong> Charts em SVG inline; biblioteca sêÂ³ quando &gt; 100 pontos.</p>
-        <p><strong class="text-blue-400">7.</strong> Sem shadows, sem gradients, rounded ê¢â°Â¤ 4px.</p>
-        <p><strong class="text-blue-400">8.</strong> <code>dating-web</code> êÂ© exceêÂ§êÂ£o controlada: editorial dashboard com 1 flourish.</p>
+        <p><strong class="text-blue-400">5.</strong> Tabela com sticky header, hover row, right-align numéricas.</p>
+        <p><strong class="text-blue-400">6.</strong> Charts em SVG inline; biblioteca só quando &gt; 100 pontos.</p>
+        <p><strong class="text-blue-400">7.</strong> Sem shadows, sem gradients, rounded ≤ 4px.</p>
+        <p><strong class="text-blue-400">8.</strong> <code>dating-web</code> é exceção controlada: editorial dashboard com 1 flourish.</p>
       </div>
-      <div class="mt-6 pt-6 border-t border-blue-500/30"><p class="text-sm text-neutral-400 mb-2">PrêÂ³ximo mêÂ³dulo:</p><a href="modulo-2-6.html" class="inline-flex items-center text-blue-400 hover:text-blue-300 font-semibold">MêÂ³dulo 2.6 êÂ· CrêÂ­tica & Tweaks ê¢â â</a></div>
+      <div class="mt-6 pt-6 border-t border-blue-500/30"><p class="text-sm text-neutral-400 mb-2">Próximo módulo:</p><a href="modulo-2-6.html" class="inline-flex items-center text-blue-400 hover:text-blue-300 font-semibold">Módulo 2.6 · Crítica & Tweaks →</a></div>
     </section>
 
     <div class="flex flex-col sm:flex-row gap-4 mt-12">
-      <a href="modulo-2-4.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">ê¢â Â MêÂ³dulo 2.4</a>
-      <a href="modulo-2-6.html" class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors">MêÂ³dulo 2.6 ê¢â â</a>
+      <a href="modulo-2-4.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">← Módulo 2.4</a>
+      <a href="modulo-2-6.html" class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors">Módulo 2.6 →</a>
     </div>
   </main>
 
-  <footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>Curso Open Design êÂ· Trilha 2 êÂ· MêÂ³dulo 2.5 êÂ· 2026 êÂ· <a href="https://linnoff88-dev.github.io/arckhe-ai/" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a></p></div></footer>
+  <footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>Curso Open Design · Trilha 2 · Módulo 2.5 · 2026 · <a href="https://linnoff88-dev.github.io/arckhe-curso-od" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI.CLUB</a></p></div></footer>
 
   <script>
     const themeToggle = document.getElementById('theme-toggle');

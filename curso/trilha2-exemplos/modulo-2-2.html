@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MêÂ³dulo 2.2 êÂ· Landing Page SaaS | Curso Open Design</title>
+  <title>Módulo 2.2 · Landing Page SaaS | Curso Open Design</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }</script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -20,137 +20,109 @@
     .topic-num { width: 3rem; height: 3rem; }
     pre.code-block { background: #0b1220; color: #e5e7eb; padding: 1rem; border-radius: .5rem; overflow-x: auto; font-family: 'Menlo', monospace; font-size: .85rem; line-height: 1.5; }
     html:not(.dark) pre.code-block { background: #111827; color: #f3f4f6; }
-  
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-
-</style>
+  </style>
 </head>
 <body class="bg-dark-900 text-neutral-100 min-h-screen">
 
-  <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex justify-between items-center h-14"><div class="flex items-center space-x-4"><a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300"><span class="text-2xl">ê°Å¸Å½Â¨</span><span class="font-bold text-lg hidden sm:inline">Curso Open Design</span></a><span class="text-neutral-600">|</span><a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a></div><div class="flex items-center space-x-1 sm:space-x-2"><a href="../trilha1-fundamentos/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a><a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Exemplos</span></a><a href="../trilha3-avancado/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors"><span class="sm:hidden">T3</span><span class="hidden sm:inline">AvanêÂ§ado</span></a><button id="theme-toggle" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2"><svg id="theme-toggle-dark-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg><svg id="theme-toggle-light-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd" clip-rule="evenodd"></path></svg></button></div></div></div></nav>
+  <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex justify-between items-center h-14"><div class="flex items-center space-x-4"><a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300"><span class="text-2xl">🎨</span><span class="font-bold text-lg hidden sm:inline">Curso Open Design</span></a><span class="text-neutral-600">|</span><a href="https://linnoff88-dev.github.io/arckhe-curso-od" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI.CLUB</a></div><div class="flex items-center space-x-1 sm:space-x-2"><a href="../trilha1-fundamentos/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a><a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Exemplos</span></a><a href="../trilha3-avancado/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Avançado</span></a><button id="theme-toggle" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2"><svg id="theme-toggle-dark-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg><svg id="theme-toggle-light-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd" clip-rule="evenodd"></path></svg></button></div></div></div></nav>
 
-  <div class="border-b border-dark-700"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-3 text-sm text-neutral-400"><a href="../../index.html" class="hover:text-blue-400">InêÂ­cio</a><span class="mx-2 text-neutral-600">/</span><a href="index.html" class="hover:text-blue-400">Trilha 2 êÂ· Exemplos de Uso</a><span class="mx-2 text-neutral-600">/</span><span class="text-neutral-300">MêÂ³dulo 2.2</span></div></div>
+  <div class="border-b border-dark-700"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-3 text-sm text-neutral-400"><a href="../../index.html" class="hover:text-blue-400">Início</a><span class="mx-2 text-neutral-600">/</span><a href="index.html" class="hover:text-blue-400">Trilha 2 · Exemplos de Uso</a><span class="mx-2 text-neutral-600">/</span><span class="text-neutral-300">Módulo 2.2</span></div></div>
 
   <header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-    <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MêâDULO 2.2</span>
-    <h1 class="text-2xl font-bold mb-3">ê°Å¸ÅÂ Landing Page SaaS</h1>
-    <p class="text-lg text-neutral-400 max-w-3xl">Hero / features / pricing / CTA com direêÂ§êÂ£o visual coerente com a marca. 8 seêÂ§êÂµes, ritmo, trust signals honestos.</p>
+    <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MÓDULO 2.2</span>
+    <h1 class="text-2xl font-bold mb-3">🌐 Landing Page SaaS</h1>
+    <p class="text-lg text-neutral-400 max-w-3xl">Hero / features / pricing / CTA com direção visual coerente com a marca. 8 seções, ritmo, trust signals honestos.</p>
     <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-8 max-w-2xl">
-      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">7</div><div class="text-xs text-neutral-400">TêÂ³picos</div></div>
-      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">~50 min</div><div class="text-xs text-neutral-400">DuraêÂ§êÂ£o</div></div>
-      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">PrêÂ¡tico</div><div class="text-xs text-neutral-400">NêÂ­vel</div></div>
+      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">7</div><div class="text-xs text-neutral-400">Tópicos</div></div>
+      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">~50 min</div><div class="text-xs text-neutral-400">Duração</div></div>
+      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">Prático</div><div class="text-xs text-neutral-400">Nível</div></div>
       <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">Web</div><div class="text-xs text-neutral-400">Plataforma</div></div>
     </div>
-    <div class="mt-6 bg-blue-500/10 border border-blue-500/30 rounded-lg p-4 max-w-3xl"><p class="text-sm text-neutral-300"><strong class="text-blue-400">ê°Å¸ÂÂ Resultado:</strong> VocêÂª gera uma landing com hero/features/pricing/CTA usando direêÂ§êÂ£o visual coerente com a marca, sem inventar mêÂ©tricas.</p></div>
+    <div class="mt-6 bg-blue-500/10 border border-blue-500/30 rounded-lg p-4 max-w-3xl"><p class="text-sm text-neutral-300"><strong class="text-blue-400">🏁 Resultado:</strong> Você gera uma landing com hero/features/pricing/CTA usando direção visual coerente com a marca, sem inventar métricas.</p></div>
   </div></header>
 
   <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
 
-    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-blue-500/20 text-blue-400 text-xl font-bold flex items-center justify-center flex-shrink-0">1</div><div><h2 class="text-2xl font-bold mb-2">ê°Å¸Â§Â± <code>saas-landing</code> skill ê¢â¬â anatomia</h2><p class="text-neutral-400">Estrutura de side-files e quando ela êÂ© default.</p></div></div>
+    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-blue-500/20 text-blue-400 text-xl font-bold flex items-center justify-center flex-shrink-0">1</div><div><h2 class="text-2xl font-bold mb-2">🧱 <code>saas-landing</code> skill — anatomia</h2><p class="text-neutral-400">Estrutura de side-files e quando ela é default.</p></div></div>
       <div class="space-y-4 ml-0 sm:ml-16">
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">O que êÂ©</h3><p class="text-neutral-300">A skill <code>saas-landing</code> êÂ© otimizada para sites institucionais de produto B2B. Frontmatter <code>od:</code> declara <code>scenario: marketing</code>, <code>default_for: ["b2b-saas"]</code>. Side-files cobrem layouts, componentes recorrentes (hero, features, pricing) e checklist focado em conversêÂ£o.</p></div>
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">Landing êÂ© o output mais pedido. Saber a anatomia da skill = saber onde estender (adicionar uma seêÂ§êÂ£o prêÂ³pria sem editar o core), onde herdar (ritmo, hierarquia), e onde declarar override (anti-patterns especêÂ­ficos do cliente).</p></div>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">O que é</h3><p class="text-neutral-300">A skill <code>saas-landing</code> é otimizada para sites institucionais de produto B2B. Frontmatter <code>od:</code> declara <code>scenario: marketing</code>, <code>default_for: ["b2b-saas"]</code>. Side-files cobrem layouts, componentes recorrentes (hero, features, pricing) e checklist focado em conversão.</p></div>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">Landing é o output mais pedido. Saber a anatomia da skill = saber onde estender (adicionar uma seção própria sem editar o core), onde herdar (ritmo, hierarquia), e onde declarar override (anti-patterns específicos do cliente).</p></div>
         <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">Conceitos-chave</h3>
           <ul class="text-neutral-300 space-y-2 text-sm">
             <li><strong class="text-blue-400">scenario: marketing</strong></li>
-            <li><strong class="text-blue-400">default_for: b2b-saas</strong> ê¢â¬â primeiro no picker quando brief casa</li>
-            <li><strong class="text-blue-400">design_system pareada:</strong> linear-app êÂ© default; trocar êÂ© trivial</li>
+            <li><strong class="text-blue-400">default_for: b2b-saas</strong> — primeiro no picker quando brief casa</li>
+            <li><strong class="text-blue-400">design_system pareada:</strong> linear-app é default; trocar é trivial</li>
             <li><strong class="text-blue-400">Output:</strong> single-file index.html responsivo</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-blue-500/20 text-blue-400 text-xl font-bold flex items-center justify-center flex-shrink-0">2</div><div><h2 class="text-2xl font-bold mb-2">ê°Å¸Å½Â¯ As 8 seêÂ§êÂµes da <code>references/layouts.md</code></h2><p class="text-neutral-400">Hero, features, pricing, social proof, testimonials, FAQ, CTA, footer.</p></div></div>
+    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-blue-500/20 text-blue-400 text-xl font-bold flex items-center justify-center flex-shrink-0">2</div><div><h2 class="text-2xl font-bold mb-2">🎯 As 8 seções da <code>references/layouts.md</code></h2><p class="text-neutral-400">Hero, features, pricing, social proof, testimonials, FAQ, CTA, footer.</p></div></div>
       <div class="space-y-4 ml-0 sm:ml-16">
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">O que êÂ©</h3><p class="text-neutral-300">8 seêÂ§êÂµes padrêÂ£o do SaaS landing, cada uma com layout paste-ready em <code>layouts.md</code>:</p>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">O que é</h3><p class="text-neutral-300">8 seções padrão do SaaS landing, cada uma com layout paste-ready em <code>layouts.md</code>:</p>
           <div class="grid sm:grid-cols-2 gap-2 mt-4 text-sm">
-            <div class="bg-dark-700/50 rounded p-2"><strong class="text-blue-400">1. Hero</strong> ê¢â¬â h1 + sub + CTA + visual</div>
-            <div class="bg-dark-700/50 rounded p-2"><strong class="text-blue-400">2. Features</strong> ê¢â¬â 3-4 colunas</div>
-            <div class="bg-dark-700/50 rounded p-2"><strong class="text-blue-400">3. Pricing</strong> ê¢â¬â 3 tiers</div>
-            <div class="bg-dark-700/50 rounded p-2"><strong class="text-blue-400">4. Social proof</strong> ê¢â¬â logo wall</div>
-            <div class="bg-dark-700/50 rounded p-2"><strong class="text-blue-400">5. Testimonials</strong> ê¢â¬â quotes</div>
-            <div class="bg-dark-700/50 rounded p-2"><strong class="text-blue-400">6. FAQ</strong> ê¢â¬â acordeêÂ£o</div>
-            <div class="bg-dark-700/50 rounded p-2"><strong class="text-blue-400">7. CTA final</strong> ê¢â¬â repetir hero</div>
-            <div class="bg-dark-700/50 rounded p-2"><strong class="text-blue-400">8. Footer</strong> ê¢â¬â links + legal</div>
+            <div class="bg-dark-700/50 rounded p-2"><strong class="text-blue-400">1. Hero</strong> — h1 + sub + CTA + visual</div>
+            <div class="bg-dark-700/50 rounded p-2"><strong class="text-blue-400">2. Features</strong> — 3-4 colunas</div>
+            <div class="bg-dark-700/50 rounded p-2"><strong class="text-blue-400">3. Pricing</strong> — 3 tiers</div>
+            <div class="bg-dark-700/50 rounded p-2"><strong class="text-blue-400">4. Social proof</strong> — logo wall</div>
+            <div class="bg-dark-700/50 rounded p-2"><strong class="text-blue-400">5. Testimonials</strong> — quotes</div>
+            <div class="bg-dark-700/50 rounded p-2"><strong class="text-blue-400">6. FAQ</strong> — acordeão</div>
+            <div class="bg-dark-700/50 rounded p-2"><strong class="text-blue-400">7. CTA final</strong> — repetir hero</div>
+            <div class="bg-dark-700/50 rounded p-2"><strong class="text-blue-400">8. Footer</strong> — links + legal</div>
           </div>
         </div>
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">Saber as 8 evita inventar seêÂ§êÂ£o. <strong>NêÂ£o toda landing precisa das 8</strong> ê¢â¬â pequena pode usar sêÂ³ 4 (hero, features, CTA, footer). Mas vocêÂª sempre <em>escolhe do menu</em>, nêÂ£o do vêÂ¡cuo.</p></div>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">Saber as 8 evita inventar seção. <strong>Não toda landing precisa das 8</strong> — pequena pode usar só 4 (hero, features, CTA, footer). Mas você sempre <em>escolhe do menu</em>, não do vácuo.</p></div>
         <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">Conceitos-chave</h3>
           <ul class="text-neutral-300 space-y-2 text-sm">
-            <li><strong class="text-blue-400">Min viable:</strong> hero + features + CTA + footer (4 seêÂ§êÂµes)</li>
+            <li><strong class="text-blue-400">Min viable:</strong> hero + features + CTA + footer (4 seções)</li>
             <li><strong class="text-blue-400">Full SaaS B2B:</strong> as 8 (hero, features, pricing, social proof, testimonials, FAQ, CTA, footer)</li>
-            <li><strong class="text-blue-400">Order matters:</strong> hero antes de features; pricing apêÂ³s social proof</li>
-            <li><strong class="text-blue-400">Skip social proof:</strong> sêÂ³ se cliente êÂ© early-stage sem logos</li>
+            <li><strong class="text-blue-400">Order matters:</strong> hero antes de features; pricing após social proof</li>
+            <li><strong class="text-blue-400">Skip social proof:</strong> só se cliente é early-stage sem logos</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-blue-500/20 text-blue-400 text-xl font-bold flex items-center justify-center flex-shrink-0">3</div><div><h2 class="text-2xl font-bold mb-2">ê°Å¸Å½Âµ Ritmo padrêÂ£o</h2><p class="text-neutral-400">Hero ê¢â â 3 features ê¢â â social proof ê¢â â pricing ê¢â â CTA.</p></div></div>
+    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-blue-500/20 text-blue-400 text-xl font-bold flex items-center justify-center flex-shrink-0">3</div><div><h2 class="text-2xl font-bold mb-2">🎵 Ritmo padrão</h2><p class="text-neutral-400">Hero → 3 features → social proof → pricing → CTA.</p></div></div>
       <div class="space-y-4 ml-0 sm:ml-16">
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">O que êÂ©</h3><p class="text-neutral-300">Ordem padrêÂ£o otimizada para conversêÂ£o B2B: <strong>Hero ê¢â â 3 Features ê¢â â Social Proof ê¢â â Pricing ê¢â â Testimonials ê¢â â FAQ ê¢â â CTA ê¢â â Footer</strong>. Hero êÂ© "o quêÂª", features êÂ© "como funciona", social proof êÂ© "por que confiar", pricing êÂ© "quanto", testimonials sustentam pricing, FAQ derruba objeêÂ§êÂ£o, CTA repete o convite.</p></div>
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">HêÂ¡ motivo. Inverter (pricing antes de social proof) = visitante pula. Pular features = visitante nêÂ£o entende o produto. <strong class="text-neutral-100">Ritmo êÂ© a sequêÂªncia da venda, nêÂ£o decoraêÂ§êÂ£o.</strong></p></div>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">O que é</h3><p class="text-neutral-300">Ordem padrão otimizada para conversão B2B: <strong>Hero → 3 Features → Social Proof → Pricing → Testimonials → FAQ → CTA → Footer</strong>. Hero é "o quê", features é "como funciona", social proof é "por que confiar", pricing é "quanto", testimonials sustentam pricing, FAQ derruba objeção, CTA repete o convite.</p></div>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">Há motivo. Inverter (pricing antes de social proof) = visitante pula. Pular features = visitante não entende o produto. <strong class="text-neutral-100">Ritmo é a sequência da venda, não decoração.</strong></p></div>
         <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">Conceitos-chave</h3>
           <ul class="text-neutral-300 space-y-2 text-sm">
             <li><strong class="text-blue-400">Above the fold:</strong> hero + 1 CTA</li>
             <li><strong class="text-blue-400">Mid-page:</strong> features (entender) + social proof (confiar)</li>
             <li><strong class="text-blue-400">Decision zone:</strong> pricing + testimonials (justificar custo)</li>
-            <li><strong class="text-blue-400">End:</strong> FAQ (êÂºltimo resistance) + CTA (aêÂ§êÂ£o) + footer</li>
+            <li><strong class="text-blue-400">End:</strong> FAQ (último resistance) + CTA (ação) + footer</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-blue-500/20 text-blue-400 text-xl font-bold flex items-center justify-center flex-shrink-0">4</div><div><h2 class="text-2xl font-bold mb-2">ê¢ÅÂ¨ One decisive flourish</h2><p class="text-neutral-400">Uma imagem real, um pull-quote, ou uma animaêÂ§êÂ£o de carga ê¢â¬â escolher uma.</p></div></div>
+    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-blue-500/20 text-blue-400 text-xl font-bold flex items-center justify-center flex-shrink-0">4</div><div><h2 class="text-2xl font-bold mb-2">✨ One decisive flourish</h2><p class="text-neutral-400">Uma imagem real, um pull-quote, ou uma animação de carga — escolher uma.</p></div></div>
       <div class="space-y-4 ml-0 sm:ml-16">
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">O que êÂ©</h3><p class="text-neutral-300">Regra editorial: <strong>uma pêÂ¡gina merece UM ponto de "wow"</strong>. Pode ser uma foto real do produto/time (nêÂ£o stock), um pull-quote tipogrêÂ¡fico bonito, ou uma micro-animaêÂ§êÂ£o no hero. <strong>Mas sêÂ³ uma</strong>. Mais de uma flourish = ruêÂ­do competitivo, leitor nêÂ£o sabe pra onde olhar.</p></div>
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">êâ° a diferenêÂ§a entre "landing OK" e "landing memorêÂ¡vel". Mas exige restriêÂ§êÂ£o: o agente quer fazer 5 coisas legais; checklist forêÂ§a ele a escolher 1. <strong class="text-neutral-100">Restraint is design.</strong></p></div>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">O que é</h3><p class="text-neutral-300">Regra editorial: <strong>uma página merece UM ponto de "wow"</strong>. Pode ser uma foto real do produto/time (não stock), um pull-quote tipográfico bonito, ou uma micro-animação no hero. <strong>Mas só uma</strong>. Mais de uma flourish = ruído competitivo, leitor não sabe pra onde olhar.</p></div>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">É a diferença entre "landing OK" e "landing memorável". Mas exige restrição: o agente quer fazer 5 coisas legais; checklist força ele a escolher 1. <strong class="text-neutral-100">Restraint is design.</strong></p></div>
         <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">Conceitos-chave</h3>
           <ul class="text-neutral-300 space-y-2 text-sm">
             <li><strong class="text-blue-400">Imagem real:</strong> screenshot do produto, foto do time</li>
             <li><strong class="text-blue-400">Pull-quote:</strong> tipografia gigante, 1 frase potente</li>
-            <li><strong class="text-blue-400">AnimaêÂ§êÂ£o:</strong> hero loading, parallax sutil, CTA hover</li>
+            <li><strong class="text-blue-400">Animação:</strong> hero loading, parallax sutil, CTA hover</li>
             <li><strong class="text-blue-400">P0 enforcement:</strong> &gt; 1 flourish = warning</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-blue-500/20 text-blue-400 text-xl font-bold flex items-center justify-center flex-shrink-0">5</div><div><h2 class="text-2xl font-bold mb-2">ê°Å¸âÂ³ Pricing table ê¢â¬â 3 colunas, "highlight da do meio"</h2><p class="text-neutral-400">ConvenêÂ§êÂ£o de mercado para reduzir paralisia.</p></div></div>
+    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-blue-500/20 text-blue-400 text-xl font-bold flex items-center justify-center flex-shrink-0">5</div><div><h2 class="text-2xl font-bold mb-2">💳 Pricing table — 3 colunas, "highlight da do meio"</h2><p class="text-neutral-400">Convenção de mercado para reduzir paralisia.</p></div></div>
       <div class="space-y-4 ml-0 sm:ml-16">
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">O que êÂ©</h3><p class="text-neutral-300"><strong>3 colunas (Free/Pro/Enterprise ou Starter/Growth/Scale)</strong>, com a coluna do meio em destaque visual (border accent, badge "Mais popular"). êâ° a convenêÂ§êÂ£o que cliente B2B reconhece. 4 ou 5 colunas confundem; 2 nêÂ£o dêÂ£o êÂ¢ncora.</p></div>
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">Decoy pricing: a coluna 1 (mais barata) e a 3 (mais cara) servem pra fazer a 2 parecer "êÂ³bvia". Saber esse padrêÂ£o = nêÂ£o inventar layout exêÂ³tico que vai converter pior. <strong class="text-neutral-100">ConvenêÂ§êÂ£o êÂ© seu amigo no B2B.</strong></p></div>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">O que é</h3><p class="text-neutral-300"><strong>3 colunas (Free/Pro/Enterprise ou Starter/Growth/Scale)</strong>, com a coluna do meio em destaque visual (border accent, badge "Mais popular"). É a convenção que cliente B2B reconhece. 4 ou 5 colunas confundem; 2 não dão âncora.</p></div>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">Decoy pricing: a coluna 1 (mais barata) e a 3 (mais cara) servem pra fazer a 2 parecer "óbvia". Saber esse padrão = não inventar layout exótico que vai converter pior. <strong class="text-neutral-100">Convenção é seu amigo no B2B.</strong></p></div>
         <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">Conceitos-chave</h3>
           <ul class="text-neutral-300 space-y-2 text-sm">
-            <li><strong class="text-blue-400">3 tiers:</strong> Free + Pro + Enterprise (ou variaêÂ§êÂµes)</li>
+            <li><strong class="text-blue-400">3 tiers:</strong> Free + Pro + Enterprise (ou variações)</li>
             <li><strong class="text-blue-400">Middle highlight:</strong> border accent + badge</li>
-            <li><strong class="text-blue-400">Feature checklist:</strong> ê¢Åâ ou ê¢Åâ por feature</li>
+            <li><strong class="text-blue-400">Feature checklist:</strong> ✓ ou ✗ por feature</li>
             <li><strong class="text-blue-400">CTA por tier:</strong> "Free" = signup; "Pro" = trial; "Enterprise" = contact</li>
             <li><strong class="text-blue-400">Annual toggle:</strong> 20% off comum</li>
           </ul>
@@ -158,32 +130,32 @@
       </div>
     </section>
 
-    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-blue-500/20 text-blue-400 text-xl font-bold flex items-center justify-center flex-shrink-0">6</div><div><h2 class="text-2xl font-bold mb-2">ê°Å¸âºÂ¡ê¯Â¸Â Trust signals honestos vs. invented metrics</h2><p class="text-neutral-400">Como o agente lida quando nêÂ£o tem nêÂºmeros reais.</p></div></div>
+    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-blue-500/20 text-blue-400 text-xl font-bold flex items-center justify-center flex-shrink-0">6</div><div><h2 class="text-2xl font-bold mb-2">🛡️ Trust signals honestos vs. invented metrics</h2><p class="text-neutral-400">Como o agente lida quando não tem números reais.</p></div></div>
       <div class="space-y-4 ml-0 sm:ml-16">
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">O que êÂ©</h3><p class="text-neutral-300">A blacklist anti-slop proêÂ­be <em>mêÂ©tricas inventadas</em>. Sem dado real, o agente <strong>nêÂ£o escreve "10.000+ clientes" ou "99.9% uptime"</strong>. Em vez disso, usa placeholders honestos: <code>[X clientes ativos]</code>, <code>[Brand 1 logo]</code>, <code>"ApêÂ³s 6 meses, gostamos deê¢â¬Â¦"</code> (sem nêÂºmero especêÂ­fico). êâ° preferêÂ­vel placeholder que dado falso.</p></div>
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">MêÂ©tricas inventadas erodem confianêÂ§a. Cliente percebe e acha o site "AI-generated" instantaneamente. <strong class="text-neutral-100">Placeholder êÂ© honesto: cliente sabe o que preencher antes do launch.</strong> O agente nêÂ£o tenta enganar.</p></div>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">O que é</h3><p class="text-neutral-300">A blacklist anti-slop proíbe <em>métricas inventadas</em>. Sem dado real, o agente <strong>não escreve "10.000+ clientes" ou "99.9% uptime"</strong>. Em vez disso, usa placeholders honestos: <code>[X clientes ativos]</code>, <code>[Brand 1 logo]</code>, <code>"Após 6 meses, gostamos de…"</code> (sem número específico). É preferível placeholder que dado falso.</p></div>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">Métricas inventadas erodem confiança. Cliente percebe e acha o site "AI-generated" instantaneamente. <strong class="text-neutral-100">Placeholder é honesto: cliente sabe o que preencher antes do launch.</strong> O agente não tenta enganar.</p></div>
         <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">Conceitos-chave</h3>
           <ul class="text-neutral-300 space-y-2 text-sm">
-            <li><strong class="text-red-400">ê¢ÂÅ "10.000+ clientes":</strong> dado inventado</li>
-            <li><strong class="text-red-400">ê¢ÂÅ "99.9% uptime":</strong> claim sem fonte</li>
-            <li><strong class="text-emerald-400">ê¢Åâ¦ "[X clientes]":</strong> placeholder honesto</li>
-            <li><strong class="text-emerald-400">ê¢Åâ¦ "Trusted by [Brand 1, Brand 2, Brand 3]":</strong> espaêÂ§o claro</li>
-            <li><strong class="text-blue-400">P0 do checklist:</strong> grep mecêÂ¢nico de nêÂºmeros no output</li>
+            <li><strong class="text-red-400">❌ "10.000+ clientes":</strong> dado inventado</li>
+            <li><strong class="text-red-400">❌ "99.9% uptime":</strong> claim sem fonte</li>
+            <li><strong class="text-emerald-400">✅ "[X clientes]":</strong> placeholder honesto</li>
+            <li><strong class="text-emerald-400">✅ "Trusted by [Brand 1, Brand 2, Brand 3]":</strong> espaço claro</li>
+            <li><strong class="text-blue-400">P0 do checklist:</strong> grep mecânico de números no output</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-blue-500/20 text-blue-400 text-xl font-bold flex items-center justify-center flex-shrink-0">7</div><div><h2 class="text-2xl font-bold mb-2">ê°Å¸âÂ± Responsividade</h2><p class="text-neutral-400">Viewport, breakpoints, touch targets.</p></div></div>
+    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-blue-500/20 text-blue-400 text-xl font-bold flex items-center justify-center flex-shrink-0">7</div><div><h2 class="text-2xl font-bold mb-2">📱 Responsividade</h2><p class="text-neutral-400">Viewport, breakpoints, touch targets.</p></div></div>
       <div class="space-y-4 ml-0 sm:ml-16">
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">O que êÂ©</h3><p class="text-neutral-300">Landing tem que rodar em mobile primeiro. <strong>Breakpoints Tailwind</strong> padrêÂ£o: <code>sm: 640px</code>, <code>md: 768px</code>, <code>lg: 1024px</code>. Hero collapse: 1 coluna em mobile, 2 em desktop. Touch targets ê¢â°Â¥ 44px. BotêÂµes CTA full-width em mobile, auto em desktop.</p></div>
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">~70% do trêÂ¡fego B2B SaaS chega em mobile (atêÂ© decisêÂ£o final, que vem em desktop). Landing ruim em mobile = lead perdido antes de virar trial. Saber checklist de mobile = checklist mecêÂ¢nico contra esse erro.</p></div>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">O que é</h3><p class="text-neutral-300">Landing tem que rodar em mobile primeiro. <strong>Breakpoints Tailwind</strong> padrão: <code>sm: 640px</code>, <code>md: 768px</code>, <code>lg: 1024px</code>. Hero collapse: 1 coluna em mobile, 2 em desktop. Touch targets ≥ 44px. Botões CTA full-width em mobile, auto em desktop.</p></div>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">~70% do tráfego B2B SaaS chega em mobile (até decisão final, que vem em desktop). Landing ruim em mobile = lead perdido antes de virar trial. Saber checklist de mobile = checklist mecânico contra esse erro.</p></div>
         <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-blue-400 font-semibold mb-2">Conceitos-chave</h3>
           <ul class="text-neutral-300 space-y-2 text-sm">
             <li><strong class="text-blue-400">viewport meta:</strong> sempre presente</li>
             <li><strong class="text-blue-400">Mobile-first:</strong> defaults sem prefixo, opcionais com sm:/md:/lg:</li>
             <li><strong class="text-blue-400">Touch targets:</strong> min 44px (Apple HIG, Google Material)</li>
-            <li><strong class="text-blue-400">Hero stack mobile:</strong> headline ê¢â â CTA ê¢â â visual</li>
+            <li><strong class="text-blue-400">Hero stack mobile:</strong> headline → CTA → visual</li>
             <li><strong class="text-blue-400">Pricing scroll-x:</strong> 3 colunas viram horizontal scroll em mobile</li>
           </ul>
         </div>
@@ -191,17 +163,17 @@
     </section>
 
     <section class="bg-blue-500/10 border-2 border-blue-500/30 rounded-xl p-6 sm:p-8">
-      <h2 class="text-2xl font-bold mb-4 flex items-center"><span class="text-3xl mr-3">ê°Å¸âºÂ ê¯Â¸Â</span> Hands-on</h2>
-      <p class="text-neutral-300 mb-4"><strong>Brief:</strong> Landing para um curso online de CyberseguranêÂ§a para devs.</p>
-      <p class="text-neutral-300 mb-4"><strong>Output esperado:</strong> index.html responsivo + pricing/3 planos + FAQ acordeêÂ£o.</p>
+      <h2 class="text-2xl font-bold mb-4 flex items-center"><span class="text-3xl mr-3">🛠️</span> Hands-on</h2>
+      <p class="text-neutral-300 mb-4"><strong>Brief:</strong> Landing para um curso online de Cybersegurança para devs.</p>
+      <p class="text-neutral-300 mb-4"><strong>Output esperado:</strong> index.html responsivo + pricing/3 planos + FAQ acordeão.</p>
       <div class="bg-dark-700/50 rounded-lg p-4 mt-3">
-        <p class="text-sm text-blue-400 font-semibold mb-2">PrêÂ©-decisêÂµes para o brief:</p>
+        <p class="text-sm text-blue-400 font-semibold mb-2">Pré-decisões para o brief:</p>
         <ul class="text-neutral-300 space-y-1 text-sm list-disc ml-5">
-          <li><strong>DireêÂ§êÂ£o:</strong> Tech Utility (dark + neon accent)</li>
-          <li><strong>Hero CTA:</strong> "ComeêÂ§ar trial" (nêÂ£o "Comprar")</li>
+          <li><strong>Direção:</strong> Tech Utility (dark + neon accent)</li>
+          <li><strong>Hero CTA:</strong> "Começar trial" (não "Comprar")</li>
           <li><strong>3 features:</strong> "Lab hands-on" / "Mentoria" / "Certificado"</li>
-          <li><strong>Pricing:</strong> Free taster + Pro 297/mêÂªs + Team enterprise</li>
-          <li><strong>FAQ:</strong> 5-7 perguntas (prêÂ©-req, certificado, polêÂ­tica reembolso)</li>
+          <li><strong>Pricing:</strong> Free taster + Pro 297/mês + Team enterprise</li>
+          <li><strong>FAQ:</strong> 5-7 perguntas (pré-req, certificado, política reembolso)</li>
         </ul>
       </div>
       <div class="bg-dark-800 border border-blue-500/30 rounded-lg p-4 mt-4">
@@ -210,24 +182,24 @@
 /design-system custom-cyber  # ou tech-utility default
 
 # Brief
-Landing para curso de cyberseguranêÂ§a para devs intermediêÂ¡rios.
-Tom: têÂ©cnico, sêÂ³brio, sem hype.
-DireêÂ§êÂ£o: Tech Utility, dark mode default.
-8 seêÂ§êÂµes incluindo FAQ.
-Sem inventar mêÂ©tricas ê¢â¬â placeholders.</pre>
+Landing para curso de cybersegurança para devs intermediários.
+Tom: técnico, sóbrio, sem hype.
+Direção: Tech Utility, dark mode default.
+8 seções incluindo FAQ.
+Sem inventar métricas — placeholders.</pre>
       </div>
     </section>
 
     <section class="bg-dark-800 border border-dark-600 rounded-xl p-6 sm:p-8">
-      <h2 class="text-2xl font-bold mb-4 flex items-center"><span class="text-3xl mr-3">ê°Å¸âÅ¡</span> Fontes</h2>
+      <h2 class="text-2xl font-bold mb-4 flex items-center"><span class="text-3xl mr-3">📚</span> Fontes</h2>
       <div class="grid md:grid-cols-2 gap-4">
-        <div><h3 class="text-blue-400 font-semibold mb-2 text-sm">No repositêÂ³rio</h3><ul class="text-neutral-300 space-y-1 text-sm">
+        <div><h3 class="text-blue-400 font-semibold mb-2 text-sm">No repositório</h3><ul class="text-neutral-300 space-y-1 text-sm">
           <li><code class="text-blue-400">skills/saas-landing/SKILL.md</code></li>
           <li><code class="text-blue-400">skills/saas-landing/references/layouts.md</code></li>
           <li><code class="text-blue-400">skills/saas-landing/references/checklist.md</code></li>
         </ul></div>
         <div><h3 class="text-blue-400 font-semibold mb-2 text-sm">Externas</h3><ul class="text-neutral-300 space-y-1 text-sm">
-          <li>Stripe, Linear, Vercel ê¢â¬â landings canêÂ´nicas para inspiraêÂ§êÂ£o</li>
+          <li>Stripe, Linear, Vercel — landings canônicas para inspiração</li>
           <li>Apple HIG (touch target 44px)</li>
           <li>Google Material 2024 (breakpoints)</li>
         </ul></div>
@@ -235,26 +207,26 @@ Sem inventar mêÂ©tricas ê¢â¬â placeholders.</pre>
     </section>
 
     <section class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 border border-blue-500/30 rounded-xl p-6 sm:p-8">
-      <h2 class="text-2xl font-bold mb-4 flex items-center"><span class="text-3xl mr-3">ê°Å¸âÅ</span> Resumo do MêÂ³dulo</h2>
+      <h2 class="text-2xl font-bold mb-4 flex items-center"><span class="text-3xl mr-3">📌</span> Resumo do Módulo</h2>
       <div class="space-y-3 text-neutral-300">
-        <p><strong class="text-blue-400">1.</strong> Skill <code>saas-landing</code> êÂ© default para B2B SaaS (scenario marketing).</p>
-        <p><strong class="text-blue-400">2.</strong> 8 seêÂ§êÂµes padrêÂ£o: hero, features, pricing, social proof, testimonials, FAQ, CTA, footer.</p>
-        <p><strong class="text-blue-400">3.</strong> Ritmo Hero ê¢â â 3 Features ê¢â â Social Proof ê¢â â Pricing ê¢â â CTA êÂ© a sequêÂªncia da venda.</p>
-        <p><strong class="text-blue-400">4.</strong> One decisive flourish ê¢â¬â uma imagem, quote ou animaêÂ§êÂ£o por landing.</p>
-        <p><strong class="text-blue-400">5.</strong> Pricing: 3 colunas, highlight da do meio (decoy padrêÂ£o).</p>
-        <p><strong class="text-blue-400">6.</strong> Trust signals honestos: placeholders &gt; mêÂ©tricas inventadas.</p>
-        <p><strong class="text-blue-400">7.</strong> Mobile-first: viewport, breakpoints sm/md/lg, touch ê¢â°Â¥ 44px.</p>
+        <p><strong class="text-blue-400">1.</strong> Skill <code>saas-landing</code> é default para B2B SaaS (scenario marketing).</p>
+        <p><strong class="text-blue-400">2.</strong> 8 seções padrão: hero, features, pricing, social proof, testimonials, FAQ, CTA, footer.</p>
+        <p><strong class="text-blue-400">3.</strong> Ritmo Hero → 3 Features → Social Proof → Pricing → CTA é a sequência da venda.</p>
+        <p><strong class="text-blue-400">4.</strong> One decisive flourish — uma imagem, quote ou animação por landing.</p>
+        <p><strong class="text-blue-400">5.</strong> Pricing: 3 colunas, highlight da do meio (decoy padrão).</p>
+        <p><strong class="text-blue-400">6.</strong> Trust signals honestos: placeholders &gt; métricas inventadas.</p>
+        <p><strong class="text-blue-400">7.</strong> Mobile-first: viewport, breakpoints sm/md/lg, touch ≥ 44px.</p>
       </div>
-      <div class="mt-6 pt-6 border-t border-blue-500/30"><p class="text-sm text-neutral-400 mb-2">PrêÂ³ximo mêÂ³dulo:</p><a href="modulo-2-3.html" class="inline-flex items-center text-blue-400 hover:text-blue-300 font-semibold">MêÂ³dulo 2.3 êÂ· App Mobile Multi-tela ê¢â â</a></div>
+      <div class="mt-6 pt-6 border-t border-blue-500/30"><p class="text-sm text-neutral-400 mb-2">Próximo módulo:</p><a href="modulo-2-3.html" class="inline-flex items-center text-blue-400 hover:text-blue-300 font-semibold">Módulo 2.3 · App Mobile Multi-tela →</a></div>
     </section>
 
     <div class="flex flex-col sm:flex-row gap-4 mt-12">
-      <a href="modulo-2-1.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">ê¢â Â MêÂ³dulo 2.1</a>
-      <a href="modulo-2-3.html" class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors">MêÂ³dulo 2.3 ê¢â â</a>
+      <a href="modulo-2-1.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">← Módulo 2.1</a>
+      <a href="modulo-2-3.html" class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors">Módulo 2.3 →</a>
     </div>
   </main>
 
-  <footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>Curso Open Design êÂ· Trilha 2 êÂ· MêÂ³dulo 2.2 êÂ· 2026 êÂ· <a href="https://linnoff88-dev.github.io/arckhe-ai/" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a></p></div></footer>
+  <footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>Curso Open Design · Trilha 2 · Módulo 2.2 · 2026 · <a href="https://linnoff88-dev.github.io/arckhe-curso-od" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI.CLUB</a></p></div></footer>
 
   <script>
     const themeToggle = document.getElementById('theme-toggle');

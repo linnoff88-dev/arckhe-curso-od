@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MêÂ³dulo 1.5 êÂ· Design Systems (DESIGN.md) | Curso Open Design</title>
+  <title>Módulo 1.5 · Design Systems (DESIGN.md) | Curso Open Design</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }</script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -20,60 +20,32 @@
     .topic-num { width: 3rem; height: 3rem; }
     pre.code-block { background: #0b1220; color: #e5e7eb; padding: 1rem; border-radius: .5rem; overflow-x: auto; font-family: 'Menlo', monospace; font-size: .85rem; line-height: 1.5; }
     html:not(.dark) pre.code-block { background: #111827; color: #f3f4f6; }
-  
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-
-</style>
+  </style>
 </head>
 <body class="bg-dark-900 text-neutral-100 min-h-screen">
 
-  <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex justify-between items-center h-14"><div class="flex items-center space-x-4"><a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300"><span class="text-2xl">ê°Å¸Å½Â¨</span><span class="font-bold text-lg hidden sm:inline">Curso Open Design</span></a><span class="text-neutral-600">|</span><a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a></div><div class="flex items-center space-x-1 sm:space-x-2"><a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a><a href="../trilha2-exemplos/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Exemplos</span></a><a href="../trilha3-avancado/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors"><span class="sm:hidden">T3</span><span class="hidden sm:inline">AvanêÂ§ado</span></a><button id="theme-toggle" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2"><svg id="theme-toggle-dark-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg><svg id="theme-toggle-light-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd" clip-rule="evenodd"></path></svg></button></div></div></div></nav>
+  <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex justify-between items-center h-14"><div class="flex items-center space-x-4"><a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300"><span class="text-2xl">🎨</span><span class="font-bold text-lg hidden sm:inline">Curso Open Design</span></a><span class="text-neutral-600">|</span><a href="https://linnoff88-dev.github.io/arckhe-curso-od" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI.CLUB</a></div><div class="flex items-center space-x-1 sm:space-x-2"><a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a><a href="../trilha2-exemplos/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Exemplos</span></a><a href="../trilha3-avancado/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Avançado</span></a><button id="theme-toggle" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2"><svg id="theme-toggle-dark-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg><svg id="theme-toggle-light-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd" clip-rule="evenodd"></path></svg></button></div></div></div></nav>
 
-  <div class="border-b border-dark-700"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-3 text-sm text-neutral-400"><a href="../../index.html" class="hover:text-emerald-400">InêÂ­cio</a><span class="mx-2 text-neutral-600">/</span><a href="index.html" class="hover:text-emerald-400">Trilha 1 êÂ· Fundamentos</a><span class="mx-2 text-neutral-600">/</span><span class="text-neutral-300">MêÂ³dulo 1.5</span></div></div>
+  <div class="border-b border-dark-700"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-3 text-sm text-neutral-400"><a href="../../index.html" class="hover:text-emerald-400">Início</a><span class="mx-2 text-neutral-600">/</span><a href="index.html" class="hover:text-emerald-400">Trilha 1 · Fundamentos</a><span class="mx-2 text-neutral-600">/</span><span class="text-neutral-300">Módulo 1.5</span></div></div>
 
   <header class="bg-gradient-to-br from-emerald-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-    <span class="inline-block px-3 py-1 bg-emerald-500/20 text-emerald-400 text-xs font-semibold rounded-full mb-4">MêâDULO 1.5</span>
-    <h1 class="text-2xl font-bold mb-3">ê°Å¸Å½Â¨ Design Systems (DESIGN.md) ê¢â¬â o vocabulêÂ¡rio visual</h1>
-    <p class="text-lg text-neutral-400 max-w-3xl">9 seêÂ§êÂµes, OKLch, 72 sistemas curados. Como o agente lêÂª e como vocêÂª cria.</p>
+    <span class="inline-block px-3 py-1 bg-emerald-500/20 text-emerald-400 text-xs font-semibold rounded-full mb-4">MÓDULO 1.5</span>
+    <h1 class="text-2xl font-bold mb-3">🎨 Design Systems (DESIGN.md) — o vocabulário visual</h1>
+    <p class="text-lg text-neutral-400 max-w-3xl">9 seções, OKLch, 72 sistemas curados. Como o agente lê e como você cria.</p>
     <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-8 max-w-2xl">
-      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">7</div><div class="text-xs text-neutral-400">TêÂ³picos</div></div>
-      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">~50 min</div><div class="text-xs text-neutral-400">DuraêÂ§êÂ£o</div></div>
-      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">BêÂ¡sico</div><div class="text-xs text-neutral-400">NêÂ­vel</div></div>
-      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">72</div><div class="text-xs text-neutral-400">CatêÂ¡logo</div></div>
+      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">7</div><div class="text-xs text-neutral-400">Tópicos</div></div>
+      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">~50 min</div><div class="text-xs text-neutral-400">Duração</div></div>
+      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">Básico</div><div class="text-xs text-neutral-400">Nível</div></div>
+      <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">72</div><div class="text-xs text-neutral-400">Catálogo</div></div>
     </div>
-    <div class="mt-6 bg-emerald-500/10 border border-emerald-500/30 rounded-lg p-4 max-w-3xl"><p class="text-sm text-neutral-300"><strong class="text-emerald-400">ê°Å¸ÂÂ Resultado:</strong> VocêÂª escreve um <code>DESIGN.md</code> vêÂ¡lido para uma marca real, em OKLch, e sabe escolher quando usar um sistema do catêÂ¡logo vs. criar um novo.</p></div>
+    <div class="mt-6 bg-emerald-500/10 border border-emerald-500/30 rounded-lg p-4 max-w-3xl"><p class="text-sm text-neutral-300"><strong class="text-emerald-400">🏁 Resultado:</strong> Você escreve um <code>DESIGN.md</code> válido para uma marca real, em OKLch, e sabe escolher quando usar um sistema do catálogo vs. criar um novo.</p></div>
   </div></header>
 
   <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
 
-    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-emerald-500/20 text-emerald-400 text-xl font-bold flex items-center justify-center flex-shrink-0">1</div><div><h2 class="text-2xl font-bold mb-2">ê°Å¸âÂ O schema de 9 seêÂ§êÂµes</h2><p class="text-neutral-400">Color, typography, spacing, layout, components, motion, voice, brand, anti-patterns.</p></div></div>
+    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-emerald-500/20 text-emerald-400 text-xl font-bold flex items-center justify-center flex-shrink-0">1</div><div><h2 class="text-2xl font-bold mb-2">📐 O schema de 9 seções</h2><p class="text-neutral-400">Color, typography, spacing, layout, components, motion, voice, brand, anti-patterns.</p></div></div>
       <div class="space-y-4 ml-0 sm:ml-16">
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-emerald-400 font-semibold mb-2">O que êÂ©</h3><p class="text-neutral-300">Um <code>DESIGN.md</code> vêÂ¡lido êÂ© Markdown com 9 seêÂ§êÂµes obrigatêÂ³rias (na ordem):</p>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-emerald-400 font-semibold mb-2">O que é</h3><p class="text-neutral-300">Um <code>DESIGN.md</code> válido é Markdown com 9 seções obrigatórias (na ordem):</p>
           <div class="grid md:grid-cols-3 gap-2 mt-4 text-sm">
             <div class="bg-dark-700/50 rounded p-2"><strong class="text-emerald-400">1. color</strong></div>
             <div class="bg-dark-700/50 rounded p-2"><strong class="text-emerald-400">2. typography</strong></div>
@@ -87,46 +59,46 @@
           </div>
           <p class="text-neutral-300 mt-3">Cada uma usa formato consistente (tabela ou lista) que o parser do daemon entende.</p>
         </div>
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-emerald-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">9 seêÂ§êÂµes êÂ© uma <strong>ABI estêÂ¡vel</strong>: o agente sempre encontra cor em "color", motion em "motion". Skip de seêÂ§êÂ£o (cair direto em components) = output incoerente. <strong class="text-neutral-100">A ordem importa porque cor ê¢â â tipografia ê¢â â spacing ê¢â â layout = êÂ¡rvore de decisêÂ£o visual.</strong></p></div>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-emerald-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">9 seções é uma <strong>ABI estável</strong>: o agente sempre encontra cor em "color", motion em "motion". Skip de seção (cair direto em components) = output incoerente. <strong class="text-neutral-100">A ordem importa porque cor → tipografia → spacing → layout = árvore de decisão visual.</strong></p></div>
         <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-emerald-400 font-semibold mb-2">Conceitos-chave</h3>
           <ul class="text-neutral-300 space-y-2 text-sm">
             <li><strong class="text-emerald-400">color:</strong> tokens em OKLch + role (bg, surface, fg, accent, border)</li>
             <li><strong class="text-emerald-400">typography:</strong> display + body + mono em font-stack</li>
             <li><strong class="text-emerald-400">spacing:</strong> escala (4-8-12-16-24-32-48-64)</li>
             <li><strong class="text-emerald-400">anti-patterns:</strong> 3-5 coisas <em>proibidas</em> nesse sistema (cruciais)</li>
-            <li><strong class="text-emerald-400">brand:</strong> 1 frase de "personality" ê¢â¬â Editorial Monocle? Brutalist? Soft Warm?</li>
+            <li><strong class="text-emerald-400">brand:</strong> 1 frase de "personality" — Editorial Monocle? Brutalist? Soft Warm?</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-emerald-500/20 text-emerald-400 text-xl font-bold flex items-center justify-center flex-shrink-0">2</div><div><h2 class="text-2xl font-bold mb-2">ê°Å¸ÅË Por que OKLch e nêÂ£o HSL/HEX</h2><p class="text-neutral-400">Uniformidade perceptual, Display P3, predictabilidade WCAG.</p></div></div>
+    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-emerald-500/20 text-emerald-400 text-xl font-bold flex items-center justify-center flex-shrink-0">2</div><div><h2 class="text-2xl font-bold mb-2">🌈 Por que OKLch e não HSL/HEX</h2><p class="text-neutral-400">Uniformidade perceptual, Display P3, predictabilidade WCAG.</p></div></div>
       <div class="space-y-4 ml-0 sm:ml-16">
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-emerald-400 font-semibold mb-2">O que êÂ©</h3><p class="text-neutral-300">OKLch êÂ© um espaêÂ§o de cor onde <strong>L (lightness) êÂ© perceptual</strong> ê¢â¬â duas cores com mesmo L parecem ter o mesmo brilho, independente do hue. Em HSL/HEX, isso nêÂ£o êÂ© verdade: <code>hsl(60 100% 50%)</code> (amarelo) parece mais claro que <code>hsl(240 100% 50%)</code> (azul) ê¢â¬â apesar de ambos terem L=50%.</p>
-          <pre class="code-block mt-3">/* HEX/HSL ê¢â¬â inconsistente */
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-emerald-400 font-semibold mb-2">O que é</h3><p class="text-neutral-300">OKLch é um espaço de cor onde <strong>L (lightness) é perceptual</strong> — duas cores com mesmo L parecem ter o mesmo brilho, independente do hue. Em HSL/HEX, isso não é verdade: <code>hsl(60 100% 50%)</code> (amarelo) parece mais claro que <code>hsl(240 100% 50%)</code> (azul) — apesar de ambos terem L=50%.</p>
+          <pre class="code-block mt-3">/* HEX/HSL — inconsistente */
 --bg: #1a1a1a;
 --accent: #ff6b35;     /* parece muito mais claro que bg, embora L baixo */
 
-/* OKLch ê¢â¬â uniforme */
+/* OKLch — uniforme */
 --bg: oklch(15% 0 0);
---accent: oklch(58% 0.15 35);   /* L=58 êÂ© previsêÂ­vel em qualquer hue */</pre>
+--accent: oklch(58% 0.15 35);   /* L=58 é previsível em qualquer hue */</pre>
         </div>
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-emerald-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">TrêÂªs razêÂµes. <strong>1)</strong> Verifica contraste WCAG mecanicamente ê¢â¬â se Lbg ê¢Ëâ Lfg ê¢â°Â¥ 50, contraste êÂ© seguro. <strong>2)</strong> Display P3 (gama wide de iPhone/Pro Display) sem fallback estranho. <strong>3)</strong> ManipulaêÂ§êÂ£o programêÂ¡tica: "azul mais escuro" = baixar L sem cair em cinza. <strong class="text-neutral-100">êâ° o motivo de o OD ter saltado HEX/HSL na primeira versêÂ£o.</strong></p></div>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-emerald-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">Três razões. <strong>1)</strong> Verifica contraste WCAG mecanicamente — se Lbg − Lfg ≥ 50, contraste é seguro. <strong>2)</strong> Display P3 (gama wide de iPhone/Pro Display) sem fallback estranho. <strong>3)</strong> Manipulação programática: "azul mais escuro" = baixar L sem cair em cinza. <strong class="text-neutral-100">É o motivo de o OD ter saltado HEX/HSL na primeira versão.</strong></p></div>
         <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-emerald-400 font-semibold mb-2">Conceitos-chave</h3>
           <ul class="text-neutral-300 space-y-2 text-sm">
             <li><strong class="text-emerald-400">L (lightness):</strong> 0-100%, perceptualmente uniforme</li>
-            <li><strong class="text-emerald-400">C (chroma):</strong> 0-0.4, "saturaêÂ§êÂ£o" perceptual</li>
-            <li><strong class="text-emerald-400">h (hue):</strong> 0-360êÂ°, êÂ¢ngulo</li>
+            <li><strong class="text-emerald-400">C (chroma):</strong> 0-0.4, "saturação" perceptual</li>
+            <li><strong class="text-emerald-400">h (hue):</strong> 0-360°, ângulo</li>
             <li><strong class="text-emerald-400">Suporte de browsers:</strong> Chrome 111+, Safari 15.4+, Firefox 113+ (universal hoje)</li>
-            <li><strong class="text-emerald-400">Conversor:</strong> oklch.com ê¢â¬â paste HEX ê¢â â OKLch</li>
+            <li><strong class="text-emerald-400">Conversor:</strong> oklch.com — paste HEX → OKLch</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-emerald-500/20 text-emerald-400 text-xl font-bold flex items-center justify-center flex-shrink-0">3</div><div><h2 class="text-2xl font-bold mb-2">ê°Å¸âÅ¡ Os 72 sistemas de produto</h2><p class="text-neutral-400">Taxonomia: AI/LLM, dev tools, productivity, fintech, e-commerce, media, automotive.</p></div></div>
+    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-emerald-500/20 text-emerald-400 text-xl font-bold flex items-center justify-center flex-shrink-0">3</div><div><h2 class="text-2xl font-bold mb-2">📚 Os 72 sistemas de produto</h2><p class="text-neutral-400">Taxonomia: AI/LLM, dev tools, productivity, fintech, e-commerce, media, automotive.</p></div></div>
       <div class="space-y-4 ml-0 sm:ml-16">
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-emerald-400 font-semibold mb-2">O que êÂ©</h3><p class="text-neutral-300">O OD vem com 72 DESIGN.md curados de produtos reais ê¢â¬â em <code>design-systems/</code>, organizados em 7 categorias:</p>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-emerald-400 font-semibold mb-2">O que é</h3><p class="text-neutral-300">O OD vem com 72 DESIGN.md curados de produtos reais — em <code>design-systems/</code>, organizados em 7 categorias:</p>
           <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-2 mt-4 text-sm">
             <div class="bg-dark-700/50 rounded p-2"><strong class="text-emerald-400">AI/LLM</strong> Anthropic, OpenAI, Mistral...</div>
             <div class="bg-dark-700/50 rounded p-2"><strong class="text-emerald-400">Dev Tools</strong> Linear, Vercel, GitHub...</div>
@@ -136,73 +108,73 @@
             <div class="bg-dark-700/50 rounded p-2"><strong class="text-emerald-400">Media</strong> The New York Times, Monocle, FT...</div>
           </div>
         </div>
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-emerald-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">Antes de criar um sistema novo, <strong>cheque o catêÂ¡logo</strong>. Linear-app jêÂ¡ tem o "minimal dev tool" feito. Stripe jêÂ¡ tem "fintech polished". VocêÂª nêÂ£o precisa redescobrir paleta ê¢â¬â vocêÂª customiza um existente. <strong class="text-neutral-100">Default sane &gt; tela em branco.</strong></p></div>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-emerald-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">Antes de criar um sistema novo, <strong>cheque o catálogo</strong>. Linear-app já tem o "minimal dev tool" feito. Stripe já tem "fintech polished". Você não precisa redescobrir paleta — você customiza um existente. <strong class="text-neutral-100">Default sane &gt; tela em branco.</strong></p></div>
         <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-emerald-400 font-semibold mb-2">Conceitos-chave</h3>
           <ul class="text-neutral-300 space-y-2 text-sm">
-            <li><strong class="text-emerald-400">design-systems/&lt;name&gt;/DESIGN.md:</strong> path padrêÂ£o</li>
-            <li><strong class="text-emerald-400">README por categoria:</strong> êÂ­ndice e quando usar cada</li>
-            <li><strong class="text-emerald-400">Linear-app êÂ© canêÂ´nico:</strong> ler primeiro pra entender o formato</li>
-            <li><strong class="text-emerald-400">Editorial Monocle:</strong> alternativa quando vocêÂª quer "magazine-style"</li>
-            <li><strong class="text-emerald-400">NêÂ£o êÂ© Theme:</strong> êÂ© vocabulêÂ¡rio; mais do que cores e fontes</li>
+            <li><strong class="text-emerald-400">design-systems/&lt;name&gt;/DESIGN.md:</strong> path padrão</li>
+            <li><strong class="text-emerald-400">README por categoria:</strong> índice e quando usar cada</li>
+            <li><strong class="text-emerald-400">Linear-app é canônico:</strong> ler primeiro pra entender o formato</li>
+            <li><strong class="text-emerald-400">Editorial Monocle:</strong> alternativa quando você quer "magazine-style"</li>
+            <li><strong class="text-emerald-400">Não é Theme:</strong> é vocabulário; mais do que cores e fontes</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-emerald-500/20 text-emerald-400 text-xl font-bold flex items-center justify-center flex-shrink-0">4</div><div><h2 class="text-2xl font-bold mb-2">ê°Å¸Å½Â¯ Tokens compartilhados</h2><p class="text-neutral-400"><code>--bg</code>, <code>--surface</code>, <code>--fg</code>, <code>--muted</code>, <code>--border</code>, <code>--accent</code>.</p></div></div>
+    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-emerald-500/20 text-emerald-400 text-xl font-bold flex items-center justify-center flex-shrink-0">4</div><div><h2 class="text-2xl font-bold mb-2">🎯 Tokens compartilhados</h2><p class="text-neutral-400"><code>--bg</code>, <code>--surface</code>, <code>--fg</code>, <code>--muted</code>, <code>--border</code>, <code>--accent</code>.</p></div></div>
       <div class="space-y-4 ml-0 sm:ml-16">
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-emerald-400 font-semibold mb-2">O que êÂ©</h3><p class="text-neutral-300">Todo DESIGN.md mapeia para um conjunto canêÂ´nico de tokens CSS injetados no <code>:root</code>:</p>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-emerald-400 font-semibold mb-2">O que é</h3><p class="text-neutral-300">Todo DESIGN.md mapeia para um conjunto canônico de tokens CSS injetados no <code>:root</code>:</p>
           <pre class="code-block mt-3">:root {
-  --bg:      oklch(98% 0.01 90);   /* fundo da pêÂ¡gina */
+  --bg:      oklch(98% 0.01 90);   /* fundo da página */
   --surface: oklch(96% 0.01 90);   /* card, modal */
   --fg:      oklch(15% 0.02 90);   /* texto principal */
-  --muted:   oklch(45% 0.02 90);   /* texto secundêÂ¡rio */
-  --border:  oklch(85% 0.01 90);   /* divisêÂ³rias */
+  --muted:   oklch(45% 0.02 90);   /* texto secundário */
+  --border:  oklch(85% 0.01 90);   /* divisórias */
   --accent:  oklch(58% 0.15 35);   /* cor de marca */
 }</pre>
         </div>
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-emerald-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">Esses 6 tokens sêÂ£o o <strong>contrato entre DESIGN e SKILL</strong>. SKILLs (templates) usam <code>var(--bg)</code> sem saber qual sistema estêÂ¡ ativo. Trocar de Linear pra Stripe muda os 6 valores; templates funcionam idêÂªnticos. <strong class="text-neutral-100">VocêÂª nunca acopla skill a sistema visual.</strong></p></div>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-emerald-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">Esses 6 tokens são o <strong>contrato entre DESIGN e SKILL</strong>. SKILLs (templates) usam <code>var(--bg)</code> sem saber qual sistema está ativo. Trocar de Linear pra Stripe muda os 6 valores; templates funcionam idênticos. <strong class="text-neutral-100">Você nunca acopla skill a sistema visual.</strong></p></div>
         <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-emerald-400 font-semibold mb-2">Conceitos-chave</h3>
           <ul class="text-neutral-300 space-y-2 text-sm">
-            <li><strong class="text-emerald-400">--bg:</strong> fundo de pêÂ¡gina (o "papel")</li>
+            <li><strong class="text-emerald-400">--bg:</strong> fundo de página (o "papel")</li>
             <li><strong class="text-emerald-400">--surface:</strong> elementos elevados (card, panel)</li>
-            <li><strong class="text-emerald-400">--fg / --muted:</strong> texto principal e secundêÂ¡rio</li>
-            <li><strong class="text-emerald-400">--border:</strong> divisêÂ³rias finas</li>
-            <li><strong class="text-emerald-400">--accent:</strong> uma cor de marca, sempre uma sêÂ³</li>
+            <li><strong class="text-emerald-400">--fg / --muted:</strong> texto principal e secundário</li>
+            <li><strong class="text-emerald-400">--border:</strong> divisórias finas</li>
+            <li><strong class="text-emerald-400">--accent:</strong> uma cor de marca, sempre uma só</li>
             <li><strong class="text-emerald-400">Dark mode:</strong> mesmo nome, outros valores em <code>[data-theme="dark"]</code></li>
           </ul>
         </div>
       </div>
     </section>
 
-    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-emerald-500/20 text-emerald-400 text-xl font-bold flex items-center justify-center flex-shrink-0">5</div><div><h2 class="text-2xl font-bold mb-2">ê°Å¸Â¤â Como o agente lêÂª DESIGN.md</h2><p class="text-neutral-400">Pruning de seêÂ§êÂµes via <code>design_system.sections</code>.</p></div></div>
+    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-emerald-500/20 text-emerald-400 text-xl font-bold flex items-center justify-center flex-shrink-0">5</div><div><h2 class="text-2xl font-bold mb-2">🤖 Como o agente lê DESIGN.md</h2><p class="text-neutral-400">Pruning de seções via <code>design_system.sections</code>.</p></div></div>
       <div class="space-y-4 ml-0 sm:ml-16">
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-emerald-400 font-semibold mb-2">O que êÂ©</h3><p class="text-neutral-300">DESIGN.md inteiro pode ter 600 linhas. O agente nêÂ£o precisa de todas. O daemon faz <strong>pruning</strong>: na hora de gerar uma landing, injeta sêÂ³ "color, typography, components". Pra um deck, injeta "color, typography, motion, voice". A skill ativa declara em <code>od:</code> qual subset precisa.</p>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-emerald-400 font-semibold mb-2">O que é</h3><p class="text-neutral-300">DESIGN.md inteiro pode ter 600 linhas. O agente não precisa de todas. O daemon faz <strong>pruning</strong>: na hora de gerar uma landing, injeta só "color, typography, components". Pra um deck, injeta "color, typography, motion, voice". A skill ativa declara em <code>od:</code> qual subset precisa.</p>
           <pre class="code-block mt-3">od:
   design_system: linear-app
   design_system_sections: [color, typography, components]</pre>
         </div>
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-emerald-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">Sem pruning, vocêÂª queima 6k tokens com seêÂ§êÂµes irrelevantes (ex: "anti-patterns" pra cada gerada). Pruning = mais espaêÂ§o pro brief do usuêÂ¡rio e pra qualidade do output. <strong class="text-neutral-100">êâ° a diferenêÂ§a entre "ler um livro" e "consultar uma pêÂ¡gina".</strong></p></div>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-emerald-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">Sem pruning, você queima 6k tokens com seções irrelevantes (ex: "anti-patterns" pra cada gerada). Pruning = mais espaço pro brief do usuário e pra qualidade do output. <strong class="text-neutral-100">É a diferença entre "ler um livro" e "consultar uma página".</strong></p></div>
         <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-emerald-400 font-semibold mb-2">Conceitos-chave</h3>
           <ul class="text-neutral-300 space-y-2 text-sm">
-            <li><strong class="text-emerald-400">design_system_sections:</strong> array de strings (nomes das seêÂ§êÂµes)</li>
+            <li><strong class="text-emerald-400">design_system_sections:</strong> array de strings (nomes das seções)</li>
             <li><strong class="text-emerald-400">Default:</strong> color + typography + components (mais usado)</li>
-            <li><strong class="text-emerald-400">Override:</strong> SKILL pode forêÂ§ar inclusêÂ£o de "voice" se for um chatbot</li>
-            <li><strong class="text-emerald-400">Token budget:</strong> ~3k tokens êÂ© o mêÂ¡ximo confortêÂ¡vel de DESIGN injetado</li>
+            <li><strong class="text-emerald-400">Override:</strong> SKILL pode forçar inclusão de "voice" se for um chatbot</li>
+            <li><strong class="text-emerald-400">Token budget:</strong> ~3k tokens é o máximo confortável de DESIGN injetado</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-emerald-500/20 text-emerald-400 text-xl font-bold flex items-center justify-center flex-shrink-0">6</div><div><h2 class="text-2xl font-bold mb-2">ê°Å¸ââ Importar do upstream</h2><p class="text-neutral-400"><code>scripts/sync-design-systems.ts</code> + <code>awesome-design-md</code>.</p></div></div>
+    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-emerald-500/20 text-emerald-400 text-xl font-bold flex items-center justify-center flex-shrink-0">6</div><div><h2 class="text-2xl font-bold mb-2">🔄 Importar do upstream</h2><p class="text-neutral-400"><code>scripts/sync-design-systems.ts</code> + <code>awesome-design-md</code>.</p></div></div>
       <div class="space-y-4 ml-0 sm:ml-16">
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-emerald-400 font-semibold mb-2">O que êÂ©</h3><p class="text-neutral-300">A coleêÂ§êÂ£o de 72 sistemas êÂ© puxada de um repo upstream (<code>awesome-design-md</code>) via script automatizado. <code>pnpm sync-design-systems</code> faz pull, valida o schema das 9 seêÂ§êÂµes, e atualiza os arquivos locais. VocêÂª pode contribuir com PR no upstream e ver seu sistema aparecer no OD oficial.</p></div>
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-emerald-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">ColeêÂ§êÂ£o viva = vocêÂª nêÂ£o fica preso a 72 sistemas estêÂ¡ticos. Se Vercel atualiza brand, alguêÂ©m faz PR no upstream, vocêÂª roda <code>sync</code> e tem a versêÂ£o nova. <strong class="text-neutral-100">êâ° o GitHub do design system, nêÂ£o uma biblioteca enlatada.</strong></p></div>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-emerald-400 font-semibold mb-2">O que é</h3><p class="text-neutral-300">A coleção de 72 sistemas é puxada de um repo upstream (<code>awesome-design-md</code>) via script automatizado. <code>pnpm sync-design-systems</code> faz pull, valida o schema das 9 seções, e atualiza os arquivos locais. Você pode contribuir com PR no upstream e ver seu sistema aparecer no OD oficial.</p></div>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-emerald-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">Coleção viva = você não fica preso a 72 sistemas estáticos. Se Vercel atualiza brand, alguém faz PR no upstream, você roda <code>sync</code> e tem a versão nova. <strong class="text-neutral-100">É o GitHub do design system, não uma biblioteca enlatada.</strong></p></div>
         <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-emerald-400 font-semibold mb-2">Conceitos-chave</h3>
           <ul class="text-neutral-300 space-y-2 text-sm">
             <li><strong class="text-emerald-400">Upstream:</strong> github.com/&lt;org&gt;/awesome-design-md (curated)</li>
             <li><strong class="text-emerald-400">Sync script:</strong> valida schema, gera local copy</li>
-            <li><strong class="text-emerald-400">FrequêÂªncia:</strong> rodar 1x por mêÂªs ou apêÂ³s PR aceito</li>
+            <li><strong class="text-emerald-400">Frequência:</strong> rodar 1x por mês ou após PR aceito</li>
             <li><strong class="text-emerald-400">PR pattern:</strong> add directory + DESIGN.md + README.md</li>
             <li><strong class="text-emerald-400">Local override:</strong> coloque em <code>./design-systems/local/</code> sem upstream</li>
           </ul>
@@ -210,15 +182,15 @@
       </div>
     </section>
 
-    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-emerald-500/20 text-emerald-400 text-xl font-bold flex items-center justify-center flex-shrink-0">7</div><div><h2 class="text-2xl font-bold mb-2">ê°Å¸Â§Â­ Quando criar um sistema novo</h2><p class="text-neutral-400">vs. estender um existente.</p></div></div>
+    <section><div class="flex items-start space-x-4 mb-6"><div class="topic-num rounded-full bg-emerald-500/20 text-emerald-400 text-xl font-bold flex items-center justify-center flex-shrink-0">7</div><div><h2 class="text-2xl font-bold mb-2">🧭 Quando criar um sistema novo</h2><p class="text-neutral-400">vs. estender um existente.</p></div></div>
       <div class="space-y-4 ml-0 sm:ml-16">
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-emerald-400 font-semibold mb-2">O que êÂ©</h3><p class="text-neutral-300">HeurêÂ­stica: <strong>se o seu cliente êÂ© "outro Linear"</strong> (dev tool minimal), use linear-app + customize accent. <strong>Se êÂ© "outro Stripe"</strong> (fintech polished), use stripe + customize. <strong>Se êÂ© genuinamente diferente</strong> (cliente brasileiro, sustentabilidade, identidade tropical com CaparaêÂ³ tipogrêÂ¡fico), aêÂ­ faz DESIGN.md novo. <strong class="text-neutral-100">Default: estende. Exception: cria.</strong></p></div>
-        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-emerald-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">Designers gostam de criar sistema do zero ê¢â¬â êÂ© tentador. Mas consome tempo: refletir sobre cor, tipografia, spacing, anti-patterns leva ~4 horas pra fazer bem. <strong>Estender</strong> leva 30 minutos. Reserve criaêÂ§êÂ£o pra quando estender de verdade nêÂ£o cabe.</p></div>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-emerald-400 font-semibold mb-2">O que é</h3><p class="text-neutral-300">Heurística: <strong>se o seu cliente é "outro Linear"</strong> (dev tool minimal), use linear-app + customize accent. <strong>Se é "outro Stripe"</strong> (fintech polished), use stripe + customize. <strong>Se é genuinamente diferente</strong> (cliente brasileiro, sustentabilidade, identidade tropical com Caparaó tipográfico), aí faz DESIGN.md novo. <strong class="text-neutral-100">Default: estende. Exception: cria.</strong></p></div>
+        <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-emerald-400 font-semibold mb-2">Por que aprender</h3><p class="text-neutral-300">Designers gostam de criar sistema do zero — é tentador. Mas consome tempo: refletir sobre cor, tipografia, spacing, anti-patterns leva ~4 horas pra fazer bem. <strong>Estender</strong> leva 30 minutos. Reserve criação pra quando estender de verdade não cabe.</p></div>
         <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h3 class="text-emerald-400 font-semibold mb-2">Conceitos-chave</h3>
           <ul class="text-neutral-300 space-y-2 text-sm">
             <li><strong class="text-emerald-400">Estender:</strong> copia DESIGN.md, edita 6 tokens + voice</li>
-            <li><strong class="text-emerald-400">Criar:</strong> 9 seêÂ§êÂµes do zero, anti-patterns prêÂ³prios</li>
-            <li><strong class="text-emerald-400">Brand-spec extraction (M 3.3):</strong> caminho intermediêÂ¡rio ê¢â¬â extrai do site do cliente</li>
+            <li><strong class="text-emerald-400">Criar:</strong> 9 seções do zero, anti-patterns próprios</li>
+            <li><strong class="text-emerald-400">Brand-spec extraction (M 3.3):</strong> caminho intermediário — extrai do site do cliente</li>
             <li><strong class="text-emerald-400">Versionamento:</strong> Git nas branches do sistema (refresh anual normal)</li>
           </ul>
         </div>
@@ -226,16 +198,16 @@
     </section>
 
     <section class="bg-emerald-500/10 border-2 border-emerald-500/30 rounded-xl p-6 sm:p-8">
-      <h2 class="text-2xl font-bold mb-4 flex items-center"><span class="text-3xl mr-3">ê°Å¸âºÂ ê¯Â¸Â</span> Hands-on</h2>
-      <p class="text-neutral-300 mb-4">Escreva um DESIGN.md mêÂ­nimo vêÂ¡lido para uma marca real:</p>
+      <h2 class="text-2xl font-bold mb-4 flex items-center"><span class="text-3xl mr-3">🛠️</span> Hands-on</h2>
+      <p class="text-neutral-300 mb-4">Escreva um DESIGN.md mínimo válido para uma marca real:</p>
       <ol class="text-neutral-300 space-y-3 list-decimal ml-5 mb-5">
-        <li><strong class="text-emerald-400">Escolha:</strong> uma marca que vocêÂª usa (Notion, Spotify, Stripeê¢â¬Â¦) ê¢â¬â nêÂ£o invente.</li>
+        <li><strong class="text-emerald-400">Escolha:</strong> uma marca que você usa (Notion, Spotify, Stripe…) — não invente.</li>
         <li><strong class="text-emerald-400">Extraia:</strong> abra o site, pegue HEX da cor de marca; converta para OKLch em <a href="https://oklch.com" target="_blank" class="text-sky-400 hover:text-sky-300">oklch.com</a>.</li>
-        <li><strong class="text-emerald-400">Escreva 9 seêÂ§êÂµes:</strong> use o template abaixo; mêÂ­nimo 3-5 linhas por seêÂ§êÂ£o.</li>
-        <li><strong class="text-emerald-400">Compare:</strong> abra <code>design-systems/linear-app/DESIGN.md</code> do repo OD e veja se seu DESIGN.md tem o mesmo nêÂ­vel de detalhe.</li>
+        <li><strong class="text-emerald-400">Escreva 9 seções:</strong> use o template abaixo; mínimo 3-5 linhas por seção.</li>
+        <li><strong class="text-emerald-400">Compare:</strong> abra <code>design-systems/linear-app/DESIGN.md</code> do repo OD e veja se seu DESIGN.md tem o mesmo nível de detalhe.</li>
       </ol>
       <div class="bg-dark-800 border border-emerald-500/30 rounded-lg p-4">
-        <p class="text-xs text-emerald-400 font-semibold mb-2">Skeleton mêÂ­nimo</p>
+        <p class="text-xs text-emerald-400 font-semibold mb-2">Skeleton mínimo</p>
         <pre class="code-block"># DESIGN: notion-fork
 
 ## color
@@ -245,26 +217,26 @@
 ...
 
 ## typography
-- display: "SêÂ¶hne", system-ui
+- display: "Söhne", system-ui
 - body: system-ui, -apple-system
 ...
 
 ## anti-patterns
-- ê¢ÂÅ gradient backgrounds
-- ê¢ÂÅ rounded buttons &gt; 8px</pre>
+- ❌ gradient backgrounds
+- ❌ rounded buttons &gt; 8px</pre>
       </div>
     </section>
 
     <section class="bg-dark-800 border border-dark-600 rounded-xl p-6 sm:p-8">
-      <h2 class="text-2xl font-bold mb-4 flex items-center"><span class="text-3xl mr-3">ê°Å¸âÅ¡</span> Fontes</h2>
+      <h2 class="text-2xl font-bold mb-4 flex items-center"><span class="text-3xl mr-3">📚</span> Fontes</h2>
       <div class="grid md:grid-cols-2 gap-4">
-        <div><h3 class="text-emerald-400 font-semibold mb-2 text-sm">No repositêÂ³rio</h3><ul class="text-neutral-300 space-y-1 text-sm">
+        <div><h3 class="text-emerald-400 font-semibold mb-2 text-sm">No repositório</h3><ul class="text-neutral-300 space-y-1 text-sm">
           <li><code class="text-emerald-400">design-systems/README.md</code></li>
-          <li><code class="text-emerald-400">design-systems/linear-app/DESIGN.md</code> (canêÂ´nico)</li>
+          <li><code class="text-emerald-400">design-systems/linear-app/DESIGN.md</code> (canônico)</li>
           <li><code class="text-emerald-400">scripts/sync-design-systems.ts</code></li>
         </ul></div>
         <div><h3 class="text-emerald-400 font-semibold mb-2 text-sm">Externas</h3><ul class="text-neutral-300 space-y-1 text-sm">
-          <li><a href="https://evilmartians.com/chronicles/oklch-in-css-why-quit-rgb-hsl" target="_blank" class="text-sky-400 hover:text-sky-300">evilmartians.com ê¢â¬â OKLCH in CSS</a></li>
+          <li><a href="https://evilmartians.com/chronicles/oklch-in-css-why-quit-rgb-hsl" target="_blank" class="text-sky-400 hover:text-sky-300">evilmartians.com — OKLCH in CSS</a></li>
           <li>oklch.com (paleta + conversor)</li>
           <li>github.com/awesome-design-md (upstream)</li>
         </ul></div>
@@ -272,26 +244,26 @@
     </section>
 
     <section class="bg-gradient-to-br from-emerald-900/30 via-dark-800 to-dark-800 border border-emerald-500/30 rounded-xl p-6 sm:p-8">
-      <h2 class="text-2xl font-bold mb-4 flex items-center"><span class="text-3xl mr-3">ê°Å¸âÅ</span> Resumo do MêÂ³dulo</h2>
+      <h2 class="text-2xl font-bold mb-4 flex items-center"><span class="text-3xl mr-3">📌</span> Resumo do Módulo</h2>
       <div class="space-y-3 text-neutral-300">
-        <p><strong class="text-emerald-400">1.</strong> DESIGN.md tem 9 seêÂ§êÂµes obrigatêÂ³rias na ordem ê¢â¬â ABI estêÂ¡vel para o agente.</p>
+        <p><strong class="text-emerald-400">1.</strong> DESIGN.md tem 9 seções obrigatórias na ordem — ABI estável para o agente.</p>
         <p><strong class="text-emerald-400">2.</strong> OKLch &gt; HSL/HEX por uniformidade perceptual, P3 e WCAG mecanico.</p>
-        <p><strong class="text-emerald-400">3.</strong> 72 sistemas curados em 7 categorias ê¢â¬â antes de criar, cheque.</p>
-        <p><strong class="text-emerald-400">4.</strong> 6 tokens canêÂ´nicos (--bg, --surface, --fg, --muted, --border, --accent) sêÂ£o o contrato com SKILL.</p>
-        <p><strong class="text-emerald-400">5.</strong> Daemon faz pruning de seêÂ§êÂµes via <code>design_system_sections</code> ê¢â¬â economiza tokens.</p>
-        <p><strong class="text-emerald-400">6.</strong> Sync com <code>awesome-design-md</code> mantêÂ©m coleêÂ§êÂ£o viva.</p>
-        <p><strong class="text-emerald-400">7.</strong> Default êÂ© estender; criar do zero sêÂ³ quando estender nêÂ£o cabe.</p>
+        <p><strong class="text-emerald-400">3.</strong> 72 sistemas curados em 7 categorias — antes de criar, cheque.</p>
+        <p><strong class="text-emerald-400">4.</strong> 6 tokens canônicos (--bg, --surface, --fg, --muted, --border, --accent) são o contrato com SKILL.</p>
+        <p><strong class="text-emerald-400">5.</strong> Daemon faz pruning de seções via <code>design_system_sections</code> — economiza tokens.</p>
+        <p><strong class="text-emerald-400">6.</strong> Sync com <code>awesome-design-md</code> mantém coleção viva.</p>
+        <p><strong class="text-emerald-400">7.</strong> Default é estender; criar do zero só quando estender não cabe.</p>
       </div>
-      <div class="mt-6 pt-6 border-t border-emerald-500/30"><p class="text-sm text-neutral-400 mb-2">PrêÂ³ximo mêÂ³dulo:</p><a href="modulo-1-6.html" class="inline-flex items-center text-emerald-400 hover:text-emerald-300 font-semibold">MêÂ³dulo 1.6 êÂ· Junior-Designer Mode ê¢â â</a></div>
+      <div class="mt-6 pt-6 border-t border-emerald-500/30"><p class="text-sm text-neutral-400 mb-2">Próximo módulo:</p><a href="modulo-1-6.html" class="inline-flex items-center text-emerald-400 hover:text-emerald-300 font-semibold">Módulo 1.6 · Junior-Designer Mode →</a></div>
     </section>
 
     <div class="flex flex-col sm:flex-row gap-4 mt-12">
-      <a href="modulo-1-4.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">ê¢â Â MêÂ³dulo 1.4</a>
-      <a href="modulo-1-6.html" class="flex-1 text-center px-6 py-3 bg-emerald-600 text-white rounded-lg font-semibold hover:bg-emerald-500 transition-colors">MêÂ³dulo 1.6 ê¢â â</a>
+      <a href="modulo-1-4.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">← Módulo 1.4</a>
+      <a href="modulo-1-6.html" class="flex-1 text-center px-6 py-3 bg-emerald-600 text-white rounded-lg font-semibold hover:bg-emerald-500 transition-colors">Módulo 1.6 →</a>
     </div>
   </main>
 
-  <footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>Curso Open Design êÂ· Trilha 1 êÂ· MêÂ³dulo 1.5 êÂ· 2026 êÂ· <a href="https://linnoff88-dev.github.io/arckhe-ai/" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a></p></div></footer>
+  <footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>Curso Open Design · Trilha 1 · Módulo 1.5 · 2026 · <a href="https://linnoff88-dev.github.io/arckhe-curso-od" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI.CLUB</a></p></div></footer>
 
   <script>
     const themeToggle = document.getElementById('theme-toggle');
